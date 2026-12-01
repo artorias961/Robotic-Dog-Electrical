@@ -130,6 +130,9 @@ The firmware sets one limit per board: the joint's current limit, in either dire
 - **Pull ALRT up to 3.3 V, never 5 V.** The pin can't go above the board's VIN + 0.3 V.
 - **Pins 7 and 8 are also Serial2.** The firmware's console runs over USB, so they're free. Any free pin works if that changes.
 
+> [!NOTE]
+> **Nothing is sent to the ALRT pin.** It's an output only: the INA228 drives it and the Teensy only reads it. The alert setup goes over I²C to each board's address: U2 tilt `0x40`, U3 hip `0x41`, U4 knee `0x44`. At boot the firmware writes the current limits (`SOVL`/`SUVL`: ±3 A tilt, ±4 A hip and knee) and `DIAG_ALRT` (latched, active-low). After a trip it reads `DIAG_ALRT`, which releases the pin. Every 100 ms it checks the setup and writes it again if a board lost power.
+
 ## Teensy power
 
 The Teensy's VIN connects straight to the 5 V supply (`PowerSupply1+`). C1 (100 µF) sits across the supply at the Teensy, from +5 V to GND.
