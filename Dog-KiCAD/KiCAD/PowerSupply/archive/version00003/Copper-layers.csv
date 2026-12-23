@@ -1,0 +1,33 @@
+Order,KiCad layer,Use
+1,F.Cu,Top routing + ground
+2,In1.Cu,GND
+3,In2.Cu,BUS24
+4,In3.Cu,GND
+5,In4.Cu,V5
+6,In5.Cu,GND
+7,In6.Cu,V12
+8,In7.Cu,GND
+9,In8.Cu,V3V3
+10,In9.Cu,GND
+11,In10.Cu,V5
+12,In11.Cu,GND
+13,In12.Cu,BUS24
+14,In13.Cu,GND
+15,In14.Cu,V12
+16,In15.Cu,GND
+17,In16.Cu,GND
+18,In17.Cu,V12
+19,In18.Cu,GND
+20,In19.Cu,BUS24
+21,In20.Cu,GND
+22,In21.Cu,V5
+23,In22.Cu,GND
+24,In23.Cu,V3V3
+25,In24.Cu,GND
+26,In25.Cu,V12
+27,In26.Cu,GND
+28,In27.Cu,V5
+29,In28.Cu,GND
+30,In29.Cu,BUS24
+31,In30.Cu,GND
+32,B.Cu,Bottom routing + ground

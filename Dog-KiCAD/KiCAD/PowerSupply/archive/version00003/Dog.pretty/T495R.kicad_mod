@@ -1,0 +1,157 @@
+(footprint "T495R"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -7 0 0)
+		(layer "F.SilkS")
+		(uuid "5feb1f7b-f15c-4b58-a42c-f79fdfe7a996")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "T495R"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9bffc4b-f1f4-48d0-8b7e-e2bf5681adae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69f03f6a-34d8-445d-a649-ee7de1c7077e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c16b1c91-c5bb-44e8-bb5b-a43321790d76")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 4.85 -1.9)
+		(end 3 -1.9)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f712c828-a0f7-4b52-94b9-e611e1b4d31e")
+	)
+	(fp_line
+		(start 4.85 -1.9)
+		(end 4.85 1.9)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dee523dd-1fe7-42d5-aaef-943ab9928cdc")
+	)
+	(fp_line
+		(start 4.85 1.9)
+		(end 3 1.9)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9465a1e7-0bea-4147-9785-104e7281adf9")
+	)
+	(fp_line
+		(start 5.3 0)
+		(end 6.6 0)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "087ce0b3-6d81-4cda-a9b1-ecfdbf241968")
+	)
+	(fp_line
+		(start 5.95 -0.65)
+		(end 5.95 0.65)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73de67fb-6e9d-4236-8a29-199be89c1470")
+	)
+	(fp_line
+		(start -4.7 -2.55)
+		(end 4.7 -2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "2f9b94eb-d041-4b69-9e2b-a64f09bfee15")
+	)
+	(fp_line
+		(start -4.7 2.55)
+		(end -4.7 -2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f6a69fb7-9fba-40e5-b96e-5237b2e60487")
+	)
+	(fp_line
+		(start 4.7 -2.55)
+		(end 4.7 2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "76dc8422-cdc0-4a87-aa4b-e215e76dec91")
+	)
+	(fp_line
+		(start 4.7 2.55)
+		(end -4.7 2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a092913-82ba-4575-926d-e4d270fab098")
+	)
+	(pad "1" smd rect
+		(at 3.1 0)
+		(size 2.7 2.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "451a33ad-ac23-4932-9ba0-c10423b439f9")
+	)
+	(pad "2" smd rect
+		(at -3.1 0)
+		(size 2.7 2.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "12a357ee-6fc2-4f2d-bd26-d16e52136144")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 180)))
+)

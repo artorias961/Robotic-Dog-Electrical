@@ -1,0 +1,22 @@
+﻿References,Brand,MPN,LCSC Part #,Qty per PCB,JLC catalog stock,Loss number,Minimum placement,Package,JLCPCB link,Checked,Notes
+"C17, C18, C19",KEMET,T495D476K025ATE100,C1954903,3,6,0,0,2917,https://jlcpcb.com/partdetail/C1954903,2026-12-23,Replacement
+U3,Texas Instruments,LM2678S-3.3/NOPB,C1356419,1,8,0,0,DDPAK(TO-263-7),https://jlcpcb.com/partdetail/C1356419,2026-12-23,Retained
+"C27, C28, C29, C37, C38, C39",KEMET,T495D107K010ATE100,C122321,6,69,0,0,CASE-D-7343-31(mm),https://jlcpcb.com/partdetail/C122321,2026-12-23,Confirm allocation. Detail page and search counts differ.
+"C40, C41, C13, C14, C15, C16, C23, C24, C25, C26, C33, C34, C35, C36",KEMET,T495D475K050ATE300,C452768,14,257,0,0,CASE-D-7343,https://jlcpcb.com/partdetail/C452768,2026-12-23,Retained
+L1,BOURNS,SRP1770TA-330M,C2041355,1,32,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C2041355,2026-12-23,Retained
+U1,Texas Instruments,LM2678SX-12/NOPB,C2071222,1,37,0,0,DDPAK(TO-263-7),https://jlcpcb.com/partdetail/C2071222,2026-12-23,Replacement
+"L2, L3",KOHERelec,MDA1870-220M,C2847590,2,264,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C2847590,2026-12-23,Replacement
+U2,Texas Instruments,LM2678SX-5.0/NOPB,C544694,1,357,0,0,TO-263-7,https://jlcpcb.com/partdetail/C544694,2026-12-23,Replacement
+D1,Littelfuse,SMCJ26CA,C151280,1,366,0,2,DO-214AB,https://jlcpcb.com/partdetail/C151280,2026-12-23,Retained
+Q1,Vishay Intertech,SUM110P06-07L-E3,C500636,1,1770,0,0,TO-263(D2PAK),https://jlcpcb.com/partdetail/C500636,2026-12-23,Retained
+"F4, F5, F6, F7, F11",Littelfuse,0451001.MRL,C3099,5,9029,2,5,2410,https://jlcpcb.com/partdetail/C3099,2026-12-23,Retained
+"J2, J3, J4, J5, J6, J7, J8",Changzhou Amass Elec,XT60-F,C98734,7,18368,0,2,-,https://jlcpcb.com/partdetail/C98734,2026-12-23,Secondary assembly. Check fit.
+D5,Diodes Incorporated,BZT52C12-7-F,C124196,1,2797,8,5,SOD-123,https://jlcpcb.com/partdetail/C124196,2026-12-23,Retained
+"F1, F2",Littelfuse,0451007.MRL,C99548,2,5670,2,5,2410,https://jlcpcb.com/partdetail/C99548,2026-12-23,Retained
+"F3, F8, F9",Littelfuse,0451004.MRL,C27515,3,7070,2,5,2410,https://jlcpcb.com/partdetail/C27515,2026-12-23,Retained
+J1,Changzhou Amass Elec,XT60-M.,C98733,1,8400,0,2,-,https://jlcpcb.com/partdetail/C98733,2026-12-23,Secondary assembly. Check fit.
+"D2, D3, D4",MDD(Microdiode Semiconductor),SK86C,C64338,3,29604,1,2,SMC(DO-214AB),https://jlcpcb.com/partdetail/C64338,2026-12-23,Replacement
+"C12, C22, C32",Murata Electronics,GRM21BR71H104KA01L,C77082,3,233161,10,20,0805,https://jlcpcb.com/partdetail/C77082,2026-12-23,Retained
+"C11, C21, C31",YAGEO,CC0805KRX7R9BB103,C83170,3,615256,10,20,0805,https://jlcpcb.com/partdetail/C83170,2026-12-23,Replacement
+R1,YAGEO,RC1206FR-074K7L,C137262,1,345216,10,15,1206,https://jlcpcb.com/partdetail/C137262,2026-12-23,Retained
+F10,Littelfuse,0451002.MRL,C99547,1,8183,2,5,2410,https://jlcpcb.com/partdetail/C99547,2026-12-23,New converter input fuse

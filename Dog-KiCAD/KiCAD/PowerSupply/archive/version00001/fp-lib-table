@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Dog") (type "KiCad") (uri "${KIPRJMOD}/Dog.pretty") (options "") (descr "Robot power"))
+)
