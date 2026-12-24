@@ -1,0 +1,127 @@
+(footprint "NANO2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.7 0)
+		(layer "F.SilkS")
+		(uuid "a8747b36-8071-4d6b-a7af-c52e538d96a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NANO2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd821559-0b24-45a2-8d32-6ad2a1a7db81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1cf5eb8-e1e4-43cd-8855-da7c44d36d6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d032f570-995a-4559-af9e-b18675026f0b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.1 -1.6)
+		(end 1.1 -1.6)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ecf86d51-56dd-45aa-b5b7-143721cc2f7c")
+	)
+	(fp_line
+		(start -1.1 1.6)
+		(end 1.1 1.6)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "acee212f-88a7-4f2f-9ecd-8cc383f2cc0e")
+	)
+	(fp_line
+		(start -3.69 -1.85)
+		(end 3.69 -1.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "af0ee42b-7121-4531-b2d7-0f1d0fe8cbd2")
+	)
+	(fp_line
+		(start -3.69 1.85)
+		(end -3.69 -1.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "cdfc8407-de93-468f-b59d-911da6a761c3")
+	)
+	(fp_line
+		(start 3.69 -1.85)
+		(end 3.69 1.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3ee01df8-2ef9-40da-879d-7f20278b7d1e")
+	)
+	(fp_line
+		(start 3.69 1.85)
+		(end -3.69 1.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6462984a-4abf-4c4b-a1e4-267179ec8bcc")
+	)
+	(pad "1" smd rect
+		(at -2.455 0)
+		(size 1.96 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dde642b1-4c8d-42f5-8649-2d3a4f1b43bd")
+	)
+	(pad "2" smd rect
+		(at 2.455 0)
+		(size 1.96 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1c995b36-5e23-475f-a4cf-ed86f2208106")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/NANO2.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

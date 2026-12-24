@@ -1,0 +1,19 @@
+switch,load,uF,PG_ms,peak_after_1p1ms_A,final_V,min_after_85ms_V,status
+U15,defer,2200,34.35,4.97,11.9585,11.9585,PG high
+U15,resistive,2200,,46.965,0.0,0.0,PG low
+U15,short,470,34.349,526.925,0.0,0.0,PG low
+U15,overload,470,34.352,159.184,0.0,0.0,PG low
+U15,defer,470,34.352,4.97,11.9585,11.9585,PG high
+U15,defer,0,34.351,4.974,11.9585,11.9585,PG high
+U12,defer,2200,41.587,2.969,5.0394,5.0394,PG high
+U12,resistive,2200,41.311,3.396,5.0395,5.0395,PG high
+U12,short,470,41.594,121.283,0.0,0.0,PG low
+U12,overload,470,41.592,4.082,4.0467,4.0467,PG low
+U12,defer,470,41.592,2.969,5.0394,5.0394,PG high
+U12,defer,0,41.592,2.972,5.0394,5.0394,PG high
+U17,defer,2200,33.543,2.95,3.3238,3.3238,PG high
+U17,resistive,2200,33.266,3.359,3.3238,3.3238,PG high
+U17,short,470,33.554,9.966,0.0,-0.0014,PG low
+U17,overload,470,33.557,3.466,3.3132,,INCOMPLETE 80.0199 ms
+U17,defer,470,33.55,2.95,3.3238,3.3238,PG high
+U17,defer,0,33.543,2.954,3.3238,3.3238,PG high

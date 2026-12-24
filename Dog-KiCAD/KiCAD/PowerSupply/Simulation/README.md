@@ -1,9 +1,6 @@
-# B1.15 targeted checks
+# B1.18 targeted checks
 
-Open [Review.txt](B115/Results/Review.txt) and [the engineering hold](../Pre-order-review.md). One ngspice case did not converge. Only B115/Results represents this board. Older directories retain historical results.
+1. Open [Review.txt](B118/Results/Review.txt) and [the order hold](../Pre-order-review.md).
+2. Run Run.cmd on this PC with KiCad 10 and the existing KiPI Python environment. The script checks the board revision, runs ERC and DRC, then runs the supervisor, leg startup, load step, thermal and copper screens in parallel. It takes about a minute.
 
-To repeat the targeted checks, close KiCad editors and run Run.cmd on this PC. This uses KiCad 10, KiPI Python, NumPy, SciPy, matplotlib, PyAMG and the TI model cache or download. Check.py verifies design hashes first. A completed script does not release the board.
-
-Bare.csv omits load-side storage. Dynamic.csv and Slew.csv include the external banks in Load-BOM.csv at minimum capacitance, lumped ESR 15 mΩ and 0.15 µH line inductance. U13 uses a four-leg equivalent with 1.3 µH including branch inductors. The averaged loop assumes 10–60 kHz bandwidth, 0.8 damping and 30–60% effective board capacitance. Filter.py checks individual legs separately. Start.csv uses external_uF for additional load beyond the modeled onboard bank and fixed PC/J8 bank allowances. J2 external_uF includes the whole off-board capacitance.
-
-Start and FaultCheck use the TI TPS259830L macro, a behavioral comparator and simplified switches. A short present at startup differs from a live fault. KiPI and thermal calculations assume the specified copper, chassis and cooling contact. The thermal model covers steady operation only.
+Read [Dynamic.csv](B118/Results/Dynamic.csv), [LegLC.csv](B118/Results/LegLC.csv) and [Supervisor.csv](B118/Results/Supervisor.csv). Earlier version folders are historical. The capacitor short-circuit sweep in [B117](B117/Results/Pulse.csv) still applies. No EMI, vendor eFuse or loop-gain rerun.

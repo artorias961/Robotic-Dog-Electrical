@@ -9,3 +9,5 @@ H6,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1
 H7,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,15,76,6,6,External
 Mounts,4,7 mm insulating standoff with M3 hardware. Check compression and board deflection.,,,,,External
 Sink,1,Chassis or cooled sink. Combined adapter to ambient <=1.5 K/W.,,,,,External
+M5,1,Insulating M3 standoff on chassis extension. Max 5 mm bearing diameter. Verify stack height.,58.5,119,5,5,External
+M6,1,Insulating M3 standoff on chassis extension. Max 5 mm bearing diameter. Verify stack height.,98.9,121.5,5,5,External

@@ -1,6 +1,6 @@
 ** Drc report for PowerSupply.kicad_pcb **
-** Created on 2026-12-24T00:02:54 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-24T11:06:41 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 
@@ -9,7 +9,6 @@
 ** Found 0 Footprint errors **
 
 ** Ignored checks **
-    - Footprint has no courtyard defined
     - Track endpoint not centered on via
     - Tuning profile track geometries
     - Footprint doesn't match symbol's footprint filters

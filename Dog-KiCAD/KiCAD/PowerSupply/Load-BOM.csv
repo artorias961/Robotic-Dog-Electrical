@@ -1,5 +1,5 @@
-Port,Quantity per port,Proposed nominal per unit,Minimum voltage,Minimum total effective per port,Placement
-J2,1,1500 uF,25 V,1200 uF,At load
-J3,2,1500 uF,10 V,2400 uF,At load
-J4-J7,1,560 uF,10 V,448 uF,At each leg load
-J8,3,1500 uF,10 V,3600 uF,At load
+Onboard B1.18,Port,MPN,LCSC,Quantity,Do not duplicate in harness
+C126-C128,J2,SPT1CM561F12OR,C556225,3,Included in BOM.csv and Secondary-BOM.csv
+C129-C130,J3,PA10V1500M10X12,C53446723,2,Included in BOM.csv and Secondary-BOM.csv
+C131-C133,J8,PA10V1500M10X12,C53446723,3,Included in BOM.csv and Secondary-BOM.csv
+C134-C137,J4-J7,JBLE2221M016D090RLM 220UF 16V,C19270644,4,Included in BOM.csv and Secondary-BOM.csv

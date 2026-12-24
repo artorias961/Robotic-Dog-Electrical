@@ -1,0 +1,21 @@
+TPS259830L startup
+.include tps.lib
+V1 src 0 5.1
+Rs src vin 0.02
+V2 en 0 pwl(0 0 1m 0 1.01m 2.8)
+V3 logic 0 3.3
+Rpg logic pg 10k
+Ril il 0 412
+Rim im 0 1000
+C1 dv 0 22n
+Resr o co 0.02
+C2 co 0 2601u
+Vsense o port 0
+Rshunt port 0 1meg
+Rl port 0 1.7
+Rit it 0 1g
+Rnr nr 0 1g
+X1 dv en 0 il im vin vin vin vin it nr o o o o o o o o 0 pg 0 TPS259830LNRGE
+.options method=gear reltol=.003 itl4=100
+.tran 10u 120m
+.end

@@ -1,0 +1,5 @@
+Onboard B1.16,Port,MPN,LCSC,Quantity,Do not duplicate in harness
+C126-C128,J2,16SEPF560M,C417330,3,Included in BOM.csv and Secondary-BOM.csv
+C129-C130,J3,6SEPC1500M,C178378,2,Included in BOM.csv and Secondary-BOM.csv
+C131-C133,J8,6SEPC1500M,C178378,3,Included in BOM.csv and Secondary-BOM.csv
+C134-C137,J4-J7,6SEPC560MX,C128501,4,Included in BOM.csv and Secondary-BOM.csv

@@ -1,0 +1,89 @@
+Ref,Layer,Pin 1 function,Net,X mm from KiCad origin,Y mm down from KiCad origin,Pad 1 relative to footprint center in top view
+C13,F,+,VIN1,53.35,38.0,left
+U1,F,pin 1,EN open,44.6,60.75,upper left
+U14,F,pin 1,EN4,106.1,81.3,upper left
+D26,F,K,AUX12,83.3,13.5,left
+D10,F,K,EN2,59.225,78.0,left
+C14,F,+,VIN1,53.35,44.0,left
+C36,F,+,VIN3,145.35,56.0,left
+U8,F,pin 1,OFF,96.3,16.19,upper left
+C35,F,+,VIN3,145.35,50.0,left
+Q3,F,Gate,PG2,86.925,79.05,upper left
+Q6,F,Gate,J2PG,34.58,91.01,upper left
+C24,F,+,VIN2,99.35,44.0,left
+D1,F,K (D1 bidirectional),PRE24,26.75,17.0,left
+J3,F,GND / bevel,GND,81.4,101.0,center
+D18,F,K,EN3,122.45,78.0,left
+D20,F,K,LED3,150.15,84.0,left
+J2,F,GND fixed,GND,24.4,104.15,center
+J7,F,GND / bevel,GND,119.4,101.0,center
+D11,F,K,OV2,59.225,81.0,left
+J1,F,GND / bevel,GND,19.0,47.0,center
+U6,F,pin 1,EN2,74.025,81.3,upper left
+J5,F,GND / bevel,GND,43.4,101.0,center
+J4,F,GND / bevel,GND,62.4,101.0,center
+C34,F,+,VIN3,145.35,44.0,left
+U13,F,pin 1,EN open,132.6,43.25,upper left
+Q1,F,Gate,GATE,40.0,37.04,lower right
+C16,F,+,VIN1,53.35,56.0,left
+U9,F,pin 1,VREF,84.0,20.05,upper left
+D12,F,K,LED2,86.925,84.0,left
+D7,F,K,FLT,29.9,27.0,left
+Q5,F,Gate,GATE12,23.66,91.77,upper left
+U2,F,pin 1,EN open,90.6,60.75,upper left
+D27,F,K,OFF,114.2,20.0,left
+U7,F,pin 1,EN3,137.25,81.3,upper left
+D5,F,K,PRE24,47.5,33.85,upper center
+J6,F,GND / bevel,GND,100.4,101.0,center
+J8,F,GND fixed,GND,138.4,101.0,center
+C33,F,+,VIN3,145.35,38.0,left
+D6,F,K,FLT,20.0,20.0,left
+C23,F,+,VIN2,99.35,38.0,left
+C15,F,+,VIN1,53.35,50.0,left
+Q7,F,Gate,HOLD12,38.42,91.01,upper left
+C25,F,+,VIN2,99.35,50.0,left
+C41,F,+,VIN1,46.1,48.35,right
+U5,F,pin 1,EN1,23.25,81.3,upper left
+D19,F,K,OV3,122.45,81.0,left
+Q2,F,Gate,PG1,36.15,79.05,upper left
+C40,F,+,VIN1,46.1,42.95,right
+U4,F,pin 1,PRE24,50.0875,14.25,upper left
+D8,F,K,LED1,36.15,84.0,left
+D22,F,K,BUS24,68.0,21.0,left
+U3,F,pin 1,EN open,136.6,60.75,upper left
+Q4,F,Gate,PG3,150.15,79.05,upper left
+C26,F,+,VIN2,99.35,56.0,left
+D35,F,K,RAMP12,26.1,99.65,left
+D32,B,K,LIMOUT5,52.75,93.57,left
+D13,B,K,OUT3,88.6,96.0,left
+D17,B,K,OUT7,126.6,96.75,left
+D23,B,K,P12,24.4,85.1,left
+D14,B,K,OUT4,69.6,96.75,left
+D34,B,K,LIMOUT7,128.75,93.57,left
+U10,B,pin 1,PG1,23.25,81.65,lower left
+U16,B,pin 1,PG3,137.25,81.65,lower left
+U19,B,pin 1,PLEG,46.995,92.45,lower left
+U15,B,pin 1,SEQ12,26.0875,94.05,lower left
+D9,B,K,OUT2,34.65,97.7,left
+U20,B,pin 1,PLEG,103.995,92.45,lower left
+D30,B,K,V3V3,114.725,72.35,left
+U12,B,pin 1,P5,83.0875,92.75,lower left
+D25,B,K,P33,138.4,85.1,left
+D29,B,K,V5,68.725,72.35,left
+D24,B,K,P5,75.175,85.1,left
+U22,B,pin 1,TESTREF,55.36,81.75,lower left
+U21,B,pin 1,PLEG,122.995,92.45,lower left
+D28,B,K,V12,22.725,72.35,left
+U18,B,pin 1,PLEG,65.995,92.45,lower left
+U11,B,pin 1,PG2,74.025,81.65,lower left
+D16,B,K,OUT6,107.6,96.75,left
+D21,B,K,OUT8,147.6,96.0,left
+D31,B,K,LIMOUT4,71.75,93.57,left
+U17,B,pin 1,P33,140.0875,92.75,lower left
+D15,B,K,OUT5,50.6,96.75,left
+D33,B,K,LIMOUT6,109.75,93.57,left
+L5,B,Nonpolar vertical axis,/LIMOUT4,75.5,100.05,upper center
+L6,B,Nonpolar vertical axis,/LIMOUT5,56.5,100.05,upper center
+L7,B,Nonpolar vertical axis,/LIMOUT6,113.5,100.05,upper center
+L8,B,Nonpolar vertical axis,/LIMOUT7,132.5,100.05,upper center
+L9,F,Nonpolar vertical axis,/OUT2,36.6,103.5,lower center

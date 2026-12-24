@@ -1,0 +1,6 @@
+ILPC and channel breaker A 3.6536893203883496 3.1752380952380954
+['typical', 5.1, 28.2, 25, 4.0939, 2.7, 1.7, 3, 0, 11.4939, 5.02322, True, True]
+['hot allocated', 5.005805, 45, 80, 4.9617, 5.5, 2.5, 4, 30, 16.9617, 4.85742, True, True]
+['contact degradation', 5.005805, 45, 80, 4.9617, 5.5, 2.5, 10, 30, 22.9617, 4.83942, False, True]
+['excessive path', 5.005805, 45, 80, 4.9617, 5.5, 12, 15, 30, 37.4617, 4.79592, False, True]
+examples [0.1, 0, 0.5, 0, 'bus below 4.75 V', np.float64(1.472), np.float64(2.822), np.float64(2.172), '', np.float64(1.472)] [1.1, 0, 0.5, 25, 'no event in window', 45, '', '', '', '']

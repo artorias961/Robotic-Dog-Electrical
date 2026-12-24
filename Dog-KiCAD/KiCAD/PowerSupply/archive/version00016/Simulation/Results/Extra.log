@@ -1,0 +1,3 @@
+['U15', 'resistive', 470, '', np.float64(2.442), np.float64(5.3585), '', 'INCOMPLETE 15.3631 ms']
+['U15', 'resistive', 0, '', np.float64(118.069), np.float64(0.0), np.float64(0.0), 'PG low']
+['U17', 'overload', 470, np.float64(33.539), np.float64(4.058), np.float64(2.6861), np.float64(2.6861), 'PG low']

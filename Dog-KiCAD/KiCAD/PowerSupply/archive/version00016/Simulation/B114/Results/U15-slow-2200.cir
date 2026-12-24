@@ -1,0 +1,37 @@
+TPS259830L startup
+.include tps.lib
+V1 src 0 12.06
+Rs src vin 0.042
+V2 en 0 pwl(0 0 1m 0 1.01m 2.8)
+Vbias supply 0 23.76
+R91 o pg 33k
+R92 pg 0 10k
+Ril il 0 249
+Rim im 0 511
+C1 dv 0 1n
+Resr o co 0.02
+C2 co 0 1u
+R93 supply hold 100k
+R94 hold 0 33k
+R95 supply gate 68k
+R96 gate 0 220k
+R97 gate reset 1k
+C109 gate 0 242n
+C110 gate 0 242n
+M6 hold pg 0 0 ctrl
+M7 reset hold 0 0 ctrl
+.model ctrl nmos(level=1 vto=1.1 kp=5 rd=.04)
+Vsense o d 0
+M5 d gate port port fet
+.model fet nmos(level=1 vto=3 kp=40 rd=.006)
+Cgs gate port 4n
+Cgd gate d 0.4n
+Rw port load .012
+Cport load 0 2244u
+Rl load 0 2.412
+Rit it 0 1g
+Rnr nr 0 1g
+X1 dv en 0 il im vin vin vin vin it nr o o o o o o o o 0 pg 0 TPS259830LNRGE
+.options method=gear reltol=.01 itl4=500 abstol=1n vntol=10u
+.tran 25u 245m
+.end

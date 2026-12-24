@@ -1,0 +1,88 @@
+References,Brand,MPN,LCSC Part #,Qty per PCB,JLC catalog stock,Loss number,Minimum placement,Package,JLCPCB link,Checked,Notes
+J1,Changzhou Amass Elec,XT60-M.,C98733,1,8364,0,2,-,https://jlcpcb.com/partdetail/C98733,"Cached catalog, recheck",Secondary operation
+"F1, F2",Littelfuse,0451007.MRL,C99548,2,5603,2,5,2410,https://jlcpcb.com/partdetail/C99548,"Cached catalog, recheck",Catalog snapshot only
+Q1,Vishay Intertech,SUM110P06-07L-E3,C500636,1,1768,0,0,TO-263(D2PAK),https://jlcpcb.com/partdetail/C500636,"Cached catalog, recheck",Catalog snapshot only
+"D5, D26",Diodes Incorporated,BZT52C12-7-F,C124196,2,2560,8,5,SOD-123,https://jlcpcb.com/partdetail/C124196,"Cached catalog, recheck",Catalog snapshot only
+R1,YAGEO,RC1206FR-074K7L,C137262,1,339058,10,15,1206,https://jlcpcb.com/partdetail/C137262,"Cached catalog, recheck",Catalog snapshot only
+D1,Littelfuse,SMCJ26CA,C151280,1,364,0,2,DO-214AB,https://jlcpcb.com/partdetail/C151280,"Cached catalog, recheck",Catalog snapshot only
+"C40, C41, C13, C14, C15, C16, C23, C24, C25, C26, C33, C34, C35, C36",KEMET,T495D475K050ATE300,C452768,14,337,0,0,CASE-D-7343,https://jlcpcb.com/partdetail/C452768,"Cached catalog, recheck",Catalog snapshot only
+L1,KOHERelec,MDA1870-6R8M,C3015593,1,193,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015593,"Cached catalog, recheck",Catalog snapshot only
+"L2, L4",KOHERelec,MDA1870-3R3M,C3015591,2,60,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015591,"Cached catalog, recheck",Catalog snapshot only
+L3,KOHERelec,MDA1870-2R2M,C3015590,1,52,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015590,"Cached catalog, recheck",Catalog snapshot only
+"J3, J4, J5, J6, J7",Changzhou Amass Elec,XT60-F,C98734,5,18303,0,2,-,https://jlcpcb.com/partdetail/C98734,"Cached catalog, recheck",Secondary operation
+F9,Littelfuse,0451004.MRL,C27515,1,6990,2,5,2410,https://jlcpcb.com/partdetail/C27515,"Cached catalog, recheck",Catalog snapshot only
+"F10, F12",Littelfuse,0451002.MRL,C99547,2,11749,2,5,2410,https://jlcpcb.com/partdetail/C99547,"Cached catalog, recheck",Catalog snapshot only
+F11,Littelfuse,0451001.MRL,C3099,1,8859,2,5,2410,https://jlcpcb.com/partdetail/C3099,"Cached catalog, recheck",Catalog snapshot only
+U4,Texas Instruments,TPS26630RGER,C1850276,1,1258,0,0,VQFN-24(4x4),https://jlcpcb.com/partdetail/C1850276,"Cached catalog, recheck",Catalog snapshot only
+R2,UNI-ROYAL(Uniroyal Elec),0603WAF1603T5E,C22813,1,67954,10,20,0603,https://jlcpcb.com/partdetail/C22813,"Cached catalog, recheck",Catalog snapshot only
+"R3, R8, R11, R13, R15, R20, R22, R24, R26, R31, R33, R37, R41, R49, R52, R54, R56, R72, R74, R76, R92, R103, R104",UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,C25804,23,41995480,10,20,0603,https://jlcpcb.com/partdetail/C25804,"Cached catalog, recheck",Catalog snapshot only
+R4,YAGEO,RT0603BRD07200KL,C728585,1,192186,8,20,0603,https://jlcpcb.com/partdetail/C728585,"Cached catalog, recheck",Catalog snapshot only
+"R5, R35",YAGEO,RT0603BRD0710KL,C95204,2,1691708,10,20,0603,https://jlcpcb.com/partdetail/C95204,"Cached catalog, recheck",Catalog snapshot only
+"C42, C43, C45, C48, C51, C62, C63, C76, C77, C79, C80, C91, C92, C93, C94, C95, C96, C103",Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,18,11620597,10,20,0603,https://jlcpcb.com/partdetail/C15849,"Cached catalog, recheck",Catalog snapshot only
+C44,Murata Electronics,GRM21BR71H104KA01L,C77082,1,233073,10,20,0805,https://jlcpcb.com/partdetail/C77082,"Cached catalog, recheck",Catalog snapshot only
+R6,UNI-ROYAL(Uniroyal Elec),0603WAF3091T5E,C22992,1,41258,10,20,0603,https://jlcpcb.com/partdetail/C22992,"Cached catalog, recheck",Catalog snapshot only
+"R7, R101",UNI-ROYAL(Uniroyal Elec),0603WAF1503T5E,C22807,2,979694,10,20,0603,https://jlcpcb.com/partdetail/C22807,"Cached catalog, recheck",Catalog snapshot only
+"R9, R21, R45, R71",UNI-ROYAL(Uniroyal Elec),0603WAF2202T5E,C31850,4,2153750,10,20,0603,https://jlcpcb.com/partdetail/C31850,"Cached catalog, recheck",Catalog snapshot only
+"D6, D27",Hubei KENTO Elec,KT-0603R,C2286,2,9073533,10,20,0603,https://jlcpcb.com/partdetail/C2286,"Cached catalog, recheck",Catalog snapshot only
+D7,"Jiangsu Changjing Electronics Technology Co., Ltd.",1N4148WS,C2128,1,3956203,12,20,SOD-323,https://jlcpcb.com/partdetail/C2128,"Cached catalog, recheck",Catalog snapshot only
+"U5, U6, U7, U10, U11, U14, U16",Texas Instruments,TPS259474LRPWR,C2864845,7,6878,0,0,VQFN-10-HR(2x2),https://jlcpcb.com/partdetail/C2864845,"Cached catalog, recheck",Catalog snapshot only
+"C46, C49, C52",Murata Electronics,GRM21BR61H106KE43L,C440198,3,1625841,3,5,0805,https://jlcpcb.com/partdetail/C440198,"Cached catalog, recheck",Catalog snapshot only
+"R10, R46, R95",UNI-ROYAL(Uniroyal Elec),0603WAF6802T5E,C23231,3,728432,10,20,0603,https://jlcpcb.com/partdetail/C23231,"Cached catalog, recheck",Catalog snapshot only
+"R12, R42, R47, R60, R62, R81, R93",UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,C25803,7,16362081,10,20,0603,https://jlcpcb.com/partdetail/C25803,"Cached catalog, recheck",Catalog snapshot only
+R14,UNI-ROYAL(Uniroyal Elec),0603WAF8062T5E,C23249,1,44013,10,20,0603,https://jlcpcb.com/partdetail/C23249,"Cached catalog, recheck",Catalog snapshot only
+"RT1, RT2, RT3",Murata Electronics,NCP18WF104J03RB,C22682,3,9713,4,5,0603,https://jlcpcb.com/partdetail/C22682,"Cached catalog, recheck",Catalog snapshot only
+"R16, R38, R59, R80",UNI-ROYAL(Uniroyal Elec),0603WAF9530T5E,C93622,4,9728,10,20,0603,https://jlcpcb.com/partdetail/C93622,"Cached catalog, recheck",Catalog snapshot only
+"C47, C50, C53",YAGEO,CC0805KRX7R9BB103,C83170,3,600892,10,20,0805,https://jlcpcb.com/partdetail/C83170,"Cached catalog, recheck",Catalog snapshot only
+"R17, R18, R44",UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,C23162,3,21787100,10,20,0603,https://jlcpcb.com/partdetail/C23162,"Cached catalog, recheck",Catalog snapshot only
+"D8, D12, D20",Hubei KENTO Elec,KT-0805G,C2297,3,3132949,10,20,0805,https://jlcpcb.com/partdetail/C2297,"Cached catalog, recheck",Catalog snapshot only
+"Q2, Q3, Q4, Q6, Q7",Alpha & Omega Semicon,AO3400A,C20917,5,1256732,4,5,SOT-23,https://jlcpcb.com/partdetail/C20917,"Cached catalog, recheck",Catalog snapshot only
+"R19, R91, R94",UNI-ROYAL(Uniroyal Elec),0603WAF3302T5E,C4216,3,1817336,10,20,0603,https://jlcpcb.com/partdetail/C4216,"Cached catalog, recheck",Catalog snapshot only
+"D9, D28",RUILON(Shenzhen Ruilongyuan Elec),SMAJ13A,C10764,2,3122,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10764,"Cached catalog, recheck",Catalog snapshot only
+"R23, R73",UNI-ROYAL(Uniroyal Elec),0603WAF3572T5E,C23027,2,28045,10,20,0603,https://jlcpcb.com/partdetail/C23027,"Cached catalog, recheck",Catalog snapshot only
+"R25, R75",UNI-ROYAL(Uniroyal Elec),0603WAF2612T5E,C23356,2,46239,10,20,0603,https://jlcpcb.com/partdetail/C23356,"Cached catalog, recheck",Catalog snapshot only
+"D10, D11, D18, D19","Jiangsu Changjing Electronics Technology Co., Ltd.",BZT52C4V7,C2116,4,29392,8,15,SOD-123,https://jlcpcb.com/partdetail/C2116,"Cached catalog, recheck",Catalog snapshot only
+"R27, R61",UNI-ROYAL(Uniroyal Elec),0603WAF1051T5E,C22832,2,47376,10,20,0603,https://jlcpcb.com/partdetail/C22832,"Cached catalog, recheck",Catalog snapshot only
+"R28, R29, R39, R50, R64, R83, R97",UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,C21190,7,30072648,10,20,0603,https://jlcpcb.com/partdetail/C21190,"Cached catalog, recheck",Catalog snapshot only
+R30,UNI-ROYAL(Uniroyal Elec),0603WAF6801T5E,C23212,1,1328468,10,20,0603,https://jlcpcb.com/partdetail/C23212,"Cached catalog, recheck",Catalog snapshot only
+"D13, D14, D15, D16, D17, D29",RUILON(Shenzhen Ruilongyuan Elec),SMAJ6.0A,C10683,6,17229,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10683,"Cached catalog, recheck",Catalog snapshot only
+R32,UNI-ROYAL(Uniroyal Elec),0603WAF1202T5E,C22790,1,1362232,10,20,0603,https://jlcpcb.com/partdetail/C22790,"Cached catalog, recheck",Catalog snapshot only
+R34,YAGEO,RT0603BRD0719K6L,C861185,1,2013,8,20,0603,https://jlcpcb.com/partdetail/C861185,"Cached catalog, recheck",Catalog snapshot only
+R36,UNI-ROYAL(Uniroyal Elec),0603WAF1372T5E,C22793,1,154446,10,20,0603,https://jlcpcb.com/partdetail/C22793,"Cached catalog, recheck",Catalog snapshot only
+R40,UNI-ROYAL(Uniroyal Elec),0603WAF3300T5E,C23138,1,3793950,10,20,0603,https://jlcpcb.com/partdetail/C23138,"Cached catalog, recheck",Catalog snapshot only
+D21,KUU,KPESD3V3S1UL,C2891607,1,18791,4,5,DFN1006-2,https://jlcpcb.com/partdetail/C2891607,"Cached catalog, recheck",Catalog snapshot only
+"D22, D23, D24, D25, D31, D32, D33, D34, D35",MDD(Microdiode Semiconductor),SS54,C22452,9,1491217,4,5,SMA(DO-214AC),https://jlcpcb.com/partdetail/C22452,"Cached catalog, recheck",Catalog snapshot only
+U8,Texas Instruments,LM339BIDR,C22416291,1,968,0,0,SOIC-14,https://jlcpcb.com/partdetail/C22416291,"Cached catalog, recheck",Catalog snapshot only
+U9,Texas Instruments,LM4040A25IDBZR,C9421,1,2006,0,0,SOT-23,https://jlcpcb.com/partdetail/C9421,"Cached catalog, recheck",Catalog snapshot only
+R43,UNI-ROYAL(Uniroyal Elec),1206W4F2201T5E,C17948,1,162057,4,15,1206,https://jlcpcb.com/partdetail/C17948,"Cached catalog, recheck",Catalog snapshot only
+"C54, C21, C22, C11, C12, C31, C32, C70, C71, C104, C109, C125",YAGEO,CC0603KRX7R9BB104,C14663,12,32528647,15,20,0603,https://jlcpcb.com/partdetail/C14663,"Cached catalog, recheck",Catalog snapshot only
+R48,UNI-ROYAL(Uniroyal Elec),0603WAF1102T5E,C25950,1,150738,10,20,0603,https://jlcpcb.com/partdetail/C25950,"Cached catalog, recheck",Catalog snapshot only
+C55,FH (Guangdong Fenghua Advanced Tech),0603B103K500NT,C57112,1,3921408,10,20,0603,https://jlcpcb.com/partdetail/C57112,"Cached catalog, recheck",Catalog snapshot only
+R51,UNI-ROYAL(Uniroyal Elec),0603WAF4422T5E,C23056,1,135164,10,20,0603,https://jlcpcb.com/partdetail/C23056,"Cached catalog, recheck",Catalog snapshot only
+"C56, C57, C58, C78",Samsung Electro-Mechanics,CL10B102KB8NNNC,C1588,4,2849380,10,20,0603,https://jlcpcb.com/partdetail/C1588,"Cached catalog, recheck",Catalog snapshot only
+R53,UNI-ROYAL(Uniroyal Elec),0603WAF1242T5E,C22865,1,118140,10,20,0603,https://jlcpcb.com/partdetail/C22865,"Cached catalog, recheck",Catalog snapshot only
+D30,RUILON(Shenzhen Ruilongyuan Elec),SMAJ5.0A,C10758,1,7898,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10758,"Cached catalog, recheck",Catalog snapshot only
+R55,UNI-ROYAL(Uniroyal Elec),0603WAF4751T5E,C25972,1,1982,10,20,0603,https://jlcpcb.com/partdetail/C25972,"Cached catalog, recheck",Catalog snapshot only
+"R57, R69",YAGEO,RT0603BRB077K5L,C860514,2,5606,2,5,0603,https://jlcpcb.com/partdetail/C860514,"Cached catalog, recheck",Catalog snapshot only
+"R58, R66, R68, R70",YAGEO,RT0603BRB071KL,C728580,4,27223,2,5,0603,https://jlcpcb.com/partdetail/C728580,"Cached catalog, recheck",Catalog snapshot only
+"U2, U1, U3, U13",Texas Instruments,TPS56637RPAR,C841386,4,2819,0,0,VQFN-10-HR(3x3),https://jlcpcb.com/partdetail/C841386,"Cached catalog, recheck",Catalog snapshot only
+"C27, C28, C29, C17, C18, C19, C37, C38, C39, C72, C73, C74, C89, C100, C101, C102, C123, C124",Murata Electronics,GRM32ER71E226KE15L,C21397,18,133728,0,5,1210,https://jlcpcb.com/partdetail/C21397,"Cached catalog, recheck",Catalog snapshot only
+"C59, C60, C64, C65, C66, C67, C68, C69, C81, C82, C83, C84, C85, C86, C87, C88, C97, C98, C99",Murata Electronics,GRM32ER71H106KA12L,C77102,19,129510,0,5,1210,https://jlcpcb.com/partdetail/C77102,"Cached catalog, recheck",Catalog snapshot only
+"U12, U15, U17",Texas Instruments,TPS259830LNRGER,C20607218,3,3711,0,0,VQFN-24,https://jlcpcb.com/partdetail/C20607218,"Cached catalog, recheck",Catalog snapshot only
+"R63, R82",UNI-ROYAL(Uniroyal Elec),0603WAF4120T5E,C23051,2,6772,10,20,0603,https://jlcpcb.com/partdetail/C23051,"Cached catalog, recheck",Catalog snapshot only
+"C61, C75, C90",Samsung Electro-Mechanics,CL10B223KB8NNNC,C21122,3,1206306,10,20,0603,https://jlcpcb.com/partdetail/C21122,"Cached catalog, recheck",Catalog snapshot only
+R65,YAGEO,RT0603BRD0719K1L,C861184,1,277,8,20,0603,https://jlcpcb.com/partdetail/C861184,"Cached catalog, recheck",Catalog snapshot only
+R67,YAGEO,RT0603BRD074K64L,C861444,1,4402,8,20,0603,https://jlcpcb.com/partdetail/C861444,"Cached catalog, recheck",Catalog snapshot only
+R77,UNI-ROYAL(Uniroyal Elec),0603WAF1151T5E,C22834,1,5384,10,20,0603,https://jlcpcb.com/partdetail/C22834,"Cached catalog, recheck",Catalog snapshot only
+"R78, R102",UNI-ROYAL(Uniroyal Elec),0603WAF2490T5E,C22919,2,71537,10,20,0603,https://jlcpcb.com/partdetail/C22919,"Cached catalog, recheck",Catalog snapshot only
+R79,UNI-ROYAL(Uniroyal Elec),0603WAF5110T5E,C23195,1,14641,10,20,0603,https://jlcpcb.com/partdetail/C23195,"Cached catalog, recheck",Catalog snapshot only
+"U18, U19, U20, U21",Texas Instruments,TPS2553DBVR-1,C111738,4,8473,0,5,SOT-23-6,https://jlcpcb.com/partdetail/C111738,"Cached catalog, recheck",Catalog snapshot only
+"R84, R85, R86, R87",UNI-ROYAL(Uniroyal Elec),0603WAF4022T5E,C12447,4,283416,10,20,0603,https://jlcpcb.com/partdetail/C12447,"Cached catalog, recheck",Catalog snapshot only
+"L5, L6, L7, L8",Sunlord,MWSA0503S-4R7MT,C408410,4,17904,2,5,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C408410,"Cached catalog, recheck",Catalog snapshot only
+"C105, C106, C107, C108, C111, C112, C113, C114, C115, C116, C117, C118, C119, C120, C121, C122",Murata Electronics,GRM32ER61A107ME20L,C84455,16,11318,0,5,1210,https://jlcpcb.com/partdetail/C84455,"Cached catalog, recheck",Catalog snapshot only
+"R88, R89, R90",UNI-ROYAL(Uniroyal Elec),1206W4F150KT5E,C17899,3,53142,4,15,1206,https://jlcpcb.com/partdetail/C17899,"Cached catalog, recheck",Catalog snapshot only
+Q5,Alpha & Omega Semicon,AOD4184A,C99124,1,36608,0,2,TO-252,https://jlcpcb.com/partdetail/C99124,"Cached catalog, recheck",Catalog snapshot only
+R96,UNI-ROYAL(Uniroyal Elec),0603WAF2203T5E,C22961,1,553544,10,20,0603,https://jlcpcb.com/partdetail/C22961,"Cached catalog, recheck",Catalog snapshot only
+C110,FH (Guangdong Fenghua Advanced Tech),0603B224K500NT,C83626,1,83008,10,20,0603,https://jlcpcb.com/partdetail/C83626,"Cached catalog, recheck",Catalog snapshot only
+L9,Sunlord,MWSA0503S-1R0MT,C408355,1,1333,2,5,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C408355,"Cached catalog, recheck",Catalog snapshot only
+U22,Texas Instruments,TL331BIDBVR,C2877827,1,9361,0,5,SOT-23-5,https://jlcpcb.com/partdetail/C2877827,"Cached catalog, recheck",Catalog snapshot only
+"R98, R99, R100",UNI-ROYAL(Uniroyal Elec),1206W4F1001T5E,C4410,3,1509670,4,15,1206,https://jlcpcb.com/partdetail/C4410,"Cached catalog, recheck",Catalog snapshot only

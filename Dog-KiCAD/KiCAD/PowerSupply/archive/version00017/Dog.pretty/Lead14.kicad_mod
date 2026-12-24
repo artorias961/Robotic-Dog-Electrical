@@ -1,0 +1,20 @@
+(footprint "Lead14"(version 20260206)(generator "pcbnew")(layer "F.Cu")(attr through_hole exclude_from_pos_files)		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 6 6)
+			(drill 2.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			
+			
+		)
+		(pad "2" thru_hole circle
+			(at 7.2 0)
+			(size 6 6)
+			(drill 2.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			
+			
+		)
+		(embedded_fonts no)
+)

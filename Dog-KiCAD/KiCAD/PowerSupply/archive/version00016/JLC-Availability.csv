@@ -1,0 +1,95 @@
+References,Brand,MPN,LCSC Part #,Qty per PCB,JLC catalog stock,Loss number,Minimum placement,Package,JLCPCB link,Checked,Notes
+J1,Changzhou Amass Elec,XT60-M.,C98733,1,8679,0,2,-,https://jlcpcb.com/partdetail/C98733,2026-12-24,Secondary operation | check before order
+"F1, F2",Littelfuse,0451007.MRL,C99548,2,5507,2,5,2410,https://jlcpcb.com/partdetail/C99548,2026-12-24,SMT | check before order
+Q1,Vishay Intertech,SUM110P06-07L-E3,C500636,1,2008,0,0,TO-263(D2PAK),https://jlcpcb.com/partdetail/C500636,2026-12-24,SMT | check before order
+"D5, D26, D39",Diodes Incorporated,BZT52C12-7-F,C124196,3,2498,8,5,SOD-123,https://jlcpcb.com/partdetail/C124196,2026-12-24,SMT | check before order
+R1,YAGEO,RC1206FR-074K7L,C137262,1,336858,10,15,1206,https://jlcpcb.com/partdetail/C137262,2026-12-24,SMT | check before order
+D1,Littelfuse,SMCJ26CA,C151280,1,354,0,2,DO-214AB,https://jlcpcb.com/partdetail/C151280,2026-12-24,SMT | check before order
+"C40, C41, C13, C14, C15, C16, C23, C24, C25, C26, C33, C34, C35, C36",KEMET,T495D475K050ATE300,C452768,14,327,0,0,CASE-D-7343,https://jlcpcb.com/partdetail/C452768,2026-12-24,SMT | check before order
+L1,KOHERelec,MDA1870-6R8M,C3015593,1,193,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015593,2026-12-24,SMT | check before order
+"L2, L4",KOHERelec,MDA1870-3R3M,C3015591,2,60,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015591,2026-12-24,SMT | check before order
+L3,KOHERelec,MDA1870-2R2M,C3015590,1,52,0,0,"SMD,17.8x16.9mm",https://jlcpcb.com/partdetail/C3015590,2026-12-24,SMT | check before order
+J2,JST,B2P-VH-B(LF)(SN),C265114,1,5912,1,2,"Plugin,P=3.96mm",https://jlcpcb.com/partdetail/C265114,2026-12-24,Secondary operation | check before order
+"J3, J4, J5, J6, J7",Changzhou Amass Elec,XT60-F,C98734,5,18299,0,2,-,https://jlcpcb.com/partdetail/C98734,2026-12-24,Secondary operation | check before order
+J8,MOLEX,39281023,C234186,1,9039,1,2,"Plugin,P=4.2mm",https://jlcpcb.com/partdetail/C234186,2026-12-24,Secondary operation | check before order
+F9,Littelfuse,0451004.MRL,C27515,1,6448,2,5,2410,https://jlcpcb.com/partdetail/C27515,2026-12-24,SMT | check before order
+"F10, F12",Littelfuse,0451002.MRL,C99547,2,11715,2,5,2410,https://jlcpcb.com/partdetail/C99547,2026-12-24,SMT | check before order
+F11,Littelfuse,0451001.MRL,C3099,1,8746,2,5,2410,https://jlcpcb.com/partdetail/C3099,2026-12-24,SMT | check before order
+U4,Texas Instruments,TPS26630RGER,C1850276,1,1268,0,0,VQFN-24(4x4),https://jlcpcb.com/partdetail/C1850276,2026-12-24,SMT | check before order
+R2,UNI-ROYAL(Uniroyal Elec),0603WAF1603T5E,C22813,1,66929,10,20,0603,https://jlcpcb.com/partdetail/C22813,2026-12-24,SMT | check before order
+"R3, R8, R11, R13, R15, R20, R22, R24, R26, R31, R33, R37, R41, R49, R52, R54, R56, R72, R74, R76, R92, R103, R104, R106, R109",UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,C25804,25,45368215,10,20,0603,https://jlcpcb.com/partdetail/C25804,2026-12-24,SMT | check before order
+R4,YAGEO,RT0603BRD07200KL,C728585,1,193995,8,20,0603,https://jlcpcb.com/partdetail/C728585,2026-12-24,SMT | check before order
+"R5, R35",YAGEO,RT0603BRD0710KL,C95204,2,1685212,10,20,0603,https://jlcpcb.com/partdetail/C95204,2026-12-24,SMT | check before order
+"C42, C43, C45, C48, C51, C62, C63, C76, C77, C79, C80, C91, C92, C93, C94, C95, C96, C103",Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,18,12244356,10,20,0603,https://jlcpcb.com/partdetail/C15849,2026-12-24,SMT | check before order
+C44,Murata Electronics,GRM21BR71H104KA01L,C77082,1,232645,10,20,0805,https://jlcpcb.com/partdetail/C77082,2026-12-24,SMT | check before order
+R6,UNI-ROYAL(Uniroyal Elec),0603WAF3091T5E,C22992,1,41178,10,20,0603,https://jlcpcb.com/partdetail/C22992,2026-12-24,SMT | check before order
+"R7, R101",UNI-ROYAL(Uniroyal Elec),0603WAF1503T5E,C22807,2,969428,10,20,0603,https://jlcpcb.com/partdetail/C22807,2026-12-24,SMT | check before order
+"R9, R21, R45, R71",UNI-ROYAL(Uniroyal Elec),0603WAF2202T5E,C31850,4,2132948,10,20,0603,https://jlcpcb.com/partdetail/C31850,2026-12-24,SMT | check before order
+"D6, D27",Hubei KENTO Elec,KT-0603R,C2286,2,9019951,10,20,0603,https://jlcpcb.com/partdetail/C2286,2026-12-24,SMT | check before order
+D7,"Jiangsu Changjing Electronics Technology Co., Ltd.",1N4148WS,C2128,1,4009156,12,20,SOD-323,https://jlcpcb.com/partdetail/C2128,2026-12-24,SMT | check before order
+"U5, U6, U7, U10, U11, U14, U16",Texas Instruments,TPS259474LRPWR,C2864845,7,6710,0,0,VQFN-10-HR(2x2),https://jlcpcb.com/partdetail/C2864845,2026-12-24,SMT | check before order
+"C46, C49, C52",Murata Electronics,GRM21BR61H106KE43L,C440198,3,1604091,3,5,0805,https://jlcpcb.com/partdetail/C440198,2026-12-24,SMT | check before order
+"R10, R46, R95",UNI-ROYAL(Uniroyal Elec),0603WAF6802T5E,C23231,3,720739,10,20,0603,https://jlcpcb.com/partdetail/C23231,2026-12-24,SMT | check before order
+"R12, R42, R47, R60, R62, R81, R93",UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,C25803,7,16189374,10,20,0603,https://jlcpcb.com/partdetail/C25803,2026-12-24,SMT | check before order
+R14,UNI-ROYAL(Uniroyal Elec),0603WAF8062T5E,C23249,1,43783,10,20,0603,https://jlcpcb.com/partdetail/C23249,2026-12-24,SMT | check before order
+"RT1, RT2, RT3, RT4",Murata Electronics,NCP18WF104J03RB,C22682,4,9713,4,5,0603,https://jlcpcb.com/partdetail/C22682,2026-12-24,SMT | check before order
+"R16, R38, R59, R80",UNI-ROYAL(Uniroyal Elec),0603WAF9530T5E,C93622,4,8728,10,20,0603,https://jlcpcb.com/partdetail/C93622,2026-12-24,SMT | check before order
+"C47, C50, C53",YAGEO,CC0805KRX7R9BB103,C83170,3,1461054,10,20,0805,https://jlcpcb.com/partdetail/C83170,2026-12-24,SMT | check before order
+"R17, R18, R44, R107",UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,C23162,4,21586276,10,20,0603,https://jlcpcb.com/partdetail/C23162,2026-12-24,SMT | check before order
+"D8, D12, D20",Hubei KENTO Elec,KT-0805G,C2297,3,3128268,10,20,0805,https://jlcpcb.com/partdetail/C2297,2026-12-24,SMT | check before order
+"Q2, Q3, Q4, Q6, Q7",Alpha & Omega Semicon,AO3400A,C20917,5,1249591,4,5,SOT-23,https://jlcpcb.com/partdetail/C20917,2026-12-24,SMT | check before order
+"R19, R91, R94",UNI-ROYAL(Uniroyal Elec),0603WAF3302T5E,C4216,3,1796815,10,20,0603,https://jlcpcb.com/partdetail/C4216,2026-12-24,SMT | check before order
+"D9, D28",RUILON(Shenzhen Ruilongyuan Elec),SMAJ13A,C10764,2,3122,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10764,2026-12-24,SMT | check before order
+"R23, R73, R108",UNI-ROYAL(Uniroyal Elec),0603WAF3572T5E,C23027,3,28025,10,20,0603,https://jlcpcb.com/partdetail/C23027,2026-12-24,SMT | check before order
+"R25, R75",UNI-ROYAL(Uniroyal Elec),0603WAF2612T5E,C23356,2,46239,10,20,0603,https://jlcpcb.com/partdetail/C23356,2026-12-24,SMT | check before order
+"D10, D11, D18, D19, D37, D38","Jiangsu Changjing Electronics Technology Co., Ltd.",BZT52C4V7,C2116,6,29327,8,15,SOD-123,https://jlcpcb.com/partdetail/C2116,2026-12-24,SMT | check before order
+"R27, R61",UNI-ROYAL(Uniroyal Elec),0603WAF1051T5E,C22832,2,47356,10,20,0603,https://jlcpcb.com/partdetail/C22832,2026-12-24,SMT | check before order
+"R28, R29, R39, R50, R64, R83, R97",UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,C21190,7,29804435,10,20,0603,https://jlcpcb.com/partdetail/C21190,2026-12-24,SMT | check before order
+R30,UNI-ROYAL(Uniroyal Elec),0603WAF6801T5E,C23212,1,1315603,10,20,0603,https://jlcpcb.com/partdetail/C23212,2026-12-24,SMT | check before order
+"D13, D14, D15, D16, D17, D29, D36",RUILON(Shenzhen Ruilongyuan Elec),SMAJ6.0A,C10683,7,17229,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10683,2026-12-24,SMT | check before order
+R32,UNI-ROYAL(Uniroyal Elec),0603WAF1202T5E,C22790,1,1355962,10,20,0603,https://jlcpcb.com/partdetail/C22790,2026-12-24,SMT | check before order
+R34,YAGEO,RT0603BRD0719K6L,C861185,1,1873,8,20,0603,https://jlcpcb.com/partdetail/C861185,2026-12-24,SMT | check before order
+R36,UNI-ROYAL(Uniroyal Elec),0603WAF1372T5E,C22793,1,153806,10,20,0603,https://jlcpcb.com/partdetail/C22793,2026-12-24,SMT | check before order
+"R40, R110",UNI-ROYAL(Uniroyal Elec),0603WAF3300T5E,C23138,2,3723972,10,20,0603,https://jlcpcb.com/partdetail/C23138,2026-12-24,SMT | check before order
+D21,KUU,KPESD3V3S1UL,C2891607,1,18791,4,5,DFN1006-2,https://jlcpcb.com/partdetail/C2891607,2026-12-24,SMT | check before order
+"D22, D23, D24, D25, D31, D32, D33, D34, D35",MDD(Microdiode Semiconductor),SS54,C22452,9,1481814,4,5,SMA(DO-214AC),https://jlcpcb.com/partdetail/C22452,2026-12-24,SMT | check before order
+U8,Texas Instruments,LM339BIDR,C22416291,1,974,0,0,SOIC-14,https://jlcpcb.com/partdetail/C22416291,2026-12-24,SMT | check before order
+U9,Texas Instruments,LM4040A25IDBZR,C9421,1,2001,0,0,SOT-23,https://jlcpcb.com/partdetail/C9421,2026-12-24,SMT | check before order
+R43,UNI-ROYAL(Uniroyal Elec),1206W4F2201T5E,C17948,1,171745,4,15,1206,https://jlcpcb.com/partdetail/C17948,2026-12-24,SMT | check before order
+"C54, C21, C22, C11, C12, C31, C32, C70, C71, C104, C109, C125, C138",YAGEO,CC0603KRX7R9BB104,C14663,13,32439304,15,20,0603,https://jlcpcb.com/partdetail/C14663,2026-12-24,SMT | check before order
+R48,UNI-ROYAL(Uniroyal Elec),0603WAF1102T5E,C25950,1,148808,10,20,0603,https://jlcpcb.com/partdetail/C25950,2026-12-24,SMT | check before order
+C55,FH (Guangdong Fenghua Advanced Tech),0603B103K500NT,C57112,1,5095431,10,20,0603,https://jlcpcb.com/partdetail/C57112,2026-12-24,SMT | check before order
+R51,UNI-ROYAL(Uniroyal Elec),0603WAF4422T5E,C23056,1,134018,10,20,0603,https://jlcpcb.com/partdetail/C23056,2026-12-24,SMT | check before order
+"C56, C57, C58, C78",Samsung Electro-Mechanics,CL10B102KB8NNNC,C1588,4,2787262,10,20,0603,https://jlcpcb.com/partdetail/C1588,2026-12-24,SMT | check before order
+"R53, R105",UNI-ROYAL(Uniroyal Elec),0603WAF1242T5E,C22865,2,117212,10,20,0603,https://jlcpcb.com/partdetail/C22865,2026-12-24,SMT | check before order
+D30,RUILON(Shenzhen Ruilongyuan Elec),SMAJ5.0A,C10758,1,7888,4,5,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10758,2026-12-24,SMT | check before order
+R55,UNI-ROYAL(Uniroyal Elec),0603WAF4751T5E,C25972,1,1782,10,20,0603,https://jlcpcb.com/partdetail/C25972,2026-12-24,SMT | check before order
+"R57, R69",YAGEO,RT0603BRB077K5L,C860514,2,5606,2,5,0603,https://jlcpcb.com/partdetail/C860514,2026-12-24,SMT | check before order
+"R58, R66, R68, R70",YAGEO,RT0603BRB071KL,C728580,4,27213,2,5,0603,https://jlcpcb.com/partdetail/C728580,2026-12-24,SMT | check before order
+"U2, U1, U3, U13",Texas Instruments,TPS56637RPAR,C841386,4,2778,0,0,VQFN-10-HR(3x3),https://jlcpcb.com/partdetail/C841386,2026-12-24,SMT | check before order
+"C27, C28, C29, C17, C18, C19, C37, C38, C39, C72, C73, C74, C89, C100, C101, C102, C123, C124",Murata Electronics,GRM32ER71E226KE15L,C21397,18,133192,0,5,1210,https://jlcpcb.com/partdetail/C21397,2026-12-24,SMT | check before order
+"C59, C60, C64, C65, C66, C67, C68, C69, C81, C82, C83, C84, C85, C86, C87, C88, C97, C98, C99",Murata Electronics,GRM32ER71H106KA12L,C77102,19,128154,0,5,1210,https://jlcpcb.com/partdetail/C77102,2026-12-24,SMT | check before order
+"U12, U15, U17",Texas Instruments,TPS259830LNRGER,C20607218,3,3846,0,0,VQFN-24,https://jlcpcb.com/partdetail/C20607218,2026-12-24,SMT | check before order
+"R63, R82",UNI-ROYAL(Uniroyal Elec),0603WAF4120T5E,C23051,2,6772,10,20,0603,https://jlcpcb.com/partdetail/C23051,2026-12-24,SMT | check before order
+"C61, C90",Samsung Electro-Mechanics,CL10B473KB8NNNC,C1622,2,1475699,10,20,0603,https://jlcpcb.com/partdetail/C1622,2026-12-24,SMT | check before order
+R65,YAGEO,RT0603BRD0719K1L,C861184,1,277,8,20,0603,https://jlcpcb.com/partdetail/C861184,2026-12-24,SMT | check before order
+R67,YAGEO,RT0603BRD074K64L,C861444,1,4402,8,20,0603,https://jlcpcb.com/partdetail/C861444,2026-12-24,SMT | check before order
+R77,UNI-ROYAL(Uniroyal Elec),0603WAF1151T5E,C22834,1,5324,10,20,0603,https://jlcpcb.com/partdetail/C22834,2026-12-24,SMT | check before order
+C75,Samsung Electro-Mechanics,CL10B223KB8NNNC,C21122,1,1195678,10,20,0603,https://jlcpcb.com/partdetail/C21122,2026-12-24,SMT | check before order
+"R78, R102",UNI-ROYAL(Uniroyal Elec),0603WAF2490T5E,C22919,2,71437,10,20,0603,https://jlcpcb.com/partdetail/C22919,2026-12-24,SMT | check before order
+R79,UNI-ROYAL(Uniroyal Elec),0603WAF5110T5E,C23195,1,14621,10,20,0603,https://jlcpcb.com/partdetail/C23195,2026-12-24,SMT | check before order
+"U18, U19, U20, U21",Texas Instruments,TPS2553DBVR-1,C111738,4,8235,0,5,SOT-23-6,https://jlcpcb.com/partdetail/C111738,2026-12-24,SMT | check before order
+"R84, R85, R86, R87",UNI-ROYAL(Uniroyal Elec),0603WAF4022T5E,C12447,4,264622,10,20,0603,https://jlcpcb.com/partdetail/C12447,2026-12-24,SMT | check before order
+"L5, L6, L7, L8",Sunlord,MWSA0503S-4R7MT,C408410,4,17842,2,5,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C408410,2026-12-24,SMT | check before order
+"C105, C106, C107, C108, C111, C112, C113, C114, C115, C116, C117, C118, C119, C120, C121, C122",Murata Electronics,GRM32ER61A107ME20L,C84455,16,11293,0,5,1210,https://jlcpcb.com/partdetail/C84455,2026-12-24,SMT | check before order
+"R88, R89, R90",UNI-ROYAL(Uniroyal Elec),1206W4F150KT5E,C17899,3,53008,4,15,1206,https://jlcpcb.com/partdetail/C17899,2026-12-24,SMT | check before order
+Q5,Alpha & Omega Semicon,AOD4184A,C99124,1,36336,0,2,TO-252,https://jlcpcb.com/partdetail/C99124,2026-12-24,SMT | check before order
+R96,UNI-ROYAL(Uniroyal Elec),0603WAF6803T5E,C25822,1,803485,10,20,0603,https://jlcpcb.com/partdetail/C25822,2026-12-24,SMT | check before order
+C110,FH (Guangdong Fenghua Advanced Tech),0603B224K500NT,C83626,1,82718,10,20,0603,https://jlcpcb.com/partdetail/C83626,2026-12-24,SMT | check before order
+L9,Sunlord,MWSA0503S-1R0MT,C408355,1,1327,2,5,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C408355,2026-12-24,SMT | check before order
+"U22, U23",Texas Instruments,TL331BIDBVR,C2877827,2,9361,0,5,SOT-23-5,https://jlcpcb.com/partdetail/C2877827,2026-12-24,SMT | check before order
+"R98, R99, R100",UNI-ROYAL(Uniroyal Elec),1206W4F1001T5E,C4410,3,1688529,4,15,1206,https://jlcpcb.com/partdetail/C4410,2026-12-24,SMT | check before order
+"C126, C127, C128",PANASONIC,16SEPF560M,C417330,3,19,0,0,"Plugin,D8xL12mm",https://jlcpcb.com/partdetail/C417330,2026-12-24,Secondary operation | low stock
+"C129, C130, C131, C132, C133",PANASONIC,6SEPC1500M,C178378,5,147,0,0,"Plugin,D10xL13mm",https://jlcpcb.com/partdetail/C178378,2026-12-24,Secondary operation | check before order
+"C134, C135, C136, C137",PANASONIC,6SEPC560MX,C128501,4,105,0,0,"Plugin,D8xL9mm",https://jlcpcb.com/partdetail/C128501,2026-12-24,Secondary operation | check before order
+"R111, R112, R113",Vishay Intertech,WSL2512R3300FEA,C2073866,3,566,0,5,2512,https://jlcpcb.com/partdetail/C2073866,2026-12-24,SMT | check before order

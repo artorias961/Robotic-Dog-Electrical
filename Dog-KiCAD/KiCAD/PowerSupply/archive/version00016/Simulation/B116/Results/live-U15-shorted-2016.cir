@@ -1,0 +1,70 @@
+TPS259830L startup
+.include tps.lib
+V1 src 0 12.06
+Rs src pre 0.042
+Ltrace pre vin 30n
+Cc vin 0 10u
+V2 en 0 pwl(0 0 1m 0 1.01m 2.8)
+Vbias supply 0 24
+R91 o pg 33k
+R92 pg 0 10k
+Ril il 0 249
+Rim im 0 511
+C1 dv 0 1n
+Resr o co 0.02
+C2 co 0 1u
+R98 o port 1k
+R99 o port 1k
+R100 o port 1k
+R101 o ref 150k
+R102 ref 0 249
+R103 port plus 10k
+R104 plus 0 10k
+C125 o 0 100n
+* TL331B open collector approximation, ~1 us input filter
+Ebuf buffer 0 plus 0 1
+Rflt buffer flt 1k
+Cflt flt 0 1n
+Bpull pg 0 I=V(pg)*0.02*(0.5+0.5*tanh((V(ref)-V(flt))/.0005))
+R93 supply hold 100k
+R94 hold 0 33k
+R95 supply gate 68k
+R96 gate 0 680k
+D39 before gate clamp
+.model clamp d(bv=12 ibv=5m rs=3)
+R107 port 0 4.7k
+RMON port 0 45.7k
+R97 gate reset 1k
+R110 gate slew 330
+C109 slew 0 100n
+C110 slew 0 220n
+M6 hold pg 0 0 ctrl
+M7 reset hold 0 0 ctrl
+.model ctrl nmos(level=1 vto=1.1 kp=5 rd=.04)
+Vsense o d 0
+M5 d gate before before fet
+.model fet nmos(level=1 vto=2.2 kp=40 rd=.006)
+Cgs gate before 4n
+Cgd gate d 0.4n
+D35 0 before schott
+.model schott D(Is=2u Rs=.022 N=1.1)
+Coss before d 500p
+Rloss before series 50
+L9 before series 1u
+Rdcr series port .017
+Rw port jack .012
+Cin jack 0 44u
+Lwire jack lead .5u
+Rlead lead load .012
+Vtrip ctl 0 PWL(0 0 80m 0 80.0001m 5)
+Sfault load 0 ctl 0 swx
+.model swx SW(Ron=.02 Roff=1e9 Vt=2.5 Vh=.01)
+Rbank jack bank .116
+Cport bank 0 2016u
+Rl load 0 2.412
+Rit it 0 1g
+Rnr nr 0 1g
+X1 dv en 0 il im vin vin vin vin it nr o o o o o o o o 0 pg 0 TPS259830LNRGE
+.options method=gear reltol=.01 itl4=500 abstol=1n vntol=10u
+.tran 3u 110m
+.end
