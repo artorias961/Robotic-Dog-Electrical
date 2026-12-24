@@ -1,0 +1,2 @@
+IC,case,bank_or_extra_uF,PG_ms,peak_source_A,Vport_final,max_Q5_W,energy_Q5_J,peak_Q5_A,duration_ms,wire_peak_A,Vgs_max,Vgs_min,solve
+U15,shorted,2016,5.876,33.9149,0.0,25.27,0.3338,35.248,110.0,114.292,12.084,0.305,complete

@@ -1,0 +1,5 @@
+Connector,Use,Hardware,Pin 1,Pin 2,Assembly
+J1,24 V IN,AMASS XT60-M,/GND,/RAW,THT / secondary
+J2,12V JST VH,B2P-VH-B(LF)(SN),/GND,/OUT2,THT / secondary
+J3,5V OUT,AMASS XT60-F,/GND,/OUT3,THT / secondary
+J8,3V3 Mini-Fit,39281023,/GND,/OUT8,THT / secondary

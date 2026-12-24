@@ -1,0 +1,13 @@
+Reference,Quantity,Description,Center X mm,Center Y down mm,Width mm,Height mm,Supply
+HS1,1,Aluminum chassis adapter per B112-spreader.step. Attach to verified heat sink.,85,60,150,100,Custom
+H1,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,46,61.5,16,16,External
+H2,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,92,61.5,16,16,External
+H3,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,138,61.5,16,16,External
+H4,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,52,17,16,10,External
+H5,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,134,45,14,10,External
+H6,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,39,79,14,14,External
+H7,1,Electrically insulating gap pad. 1 mm compressed. Installed conductance >=1000 W/m2K.,15,76,6,6,External
+Mounts,4,7 mm insulating standoff with M3 hardware. Check compression and board deflection.,,,,,External
+Sink,1,Chassis or cooled sink. Combined adapter to ambient <=1.5 K/W.,,,,,External
+M5,1,Insulating M3 standoff on chassis extension. Max 5 mm bearing diameter. Verify stack height.,58.5,119,5,5,External
+M6,1,Insulating M3 standoff on chassis extension. Max 5 mm bearing diameter. Verify stack height.,98.9,121.5,5,5,External

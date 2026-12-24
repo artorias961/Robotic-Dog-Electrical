@@ -1,0 +1,4 @@
+Board port,Use,DC,Label color,Wiring,Board or source connector,Mating housing,Positive cavity,Ground cavity,Unwired cavities
+J2,12V spare,12 V,Orange,Fit rated contacts and strain relief,JST B2P-VH-B(LF)(SN),VHR-2N,pad 2,pad 1,
+J3,"5 V output, 5 A total",5 V,Blue,XT60-M to off-board splitter. Fuse each branch for its own wire,AMASS XT60-F,XT60-M,pad 2,pad 1,
+J8,Sensor option,3.3 V,White,Short low-resistance pair. Check at load,Molex 39-28-1023,39-01-2020,pad 2,pad 1,

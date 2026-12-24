@@ -1,0 +1,8 @@
+B1.14 targeted run finished. HOLD. See Review.txt and Simulation/README.md.
+{
+  "PowerSupply.kicad_pcb": "fec058ac80bbbd7e74dc5db880d75eca85052d4b082eaff24ac74f7e6601195a",
+  "PowerSupply.kicad_sch": "036ff99dba895c7582ade55faa34d1c08a6b212c202c594c71b80e058463928d",
+  "BOM.csv": "c10d8f407e09698ffa182bb1e80186e9c3986fe8b988c5d91e917d97b232a0af",
+  "JLC-BOM.csv": "a2c0beb95dc28160cd7ac258b23f760aefede2ede499a7f7ce0d7f9b1da25b60",
+  "JLC-CPL.csv": "e32fed71fc4df5ba38826f2e85bb7029d62ddc67daef31c3ac2e4c17c7bb554f"
+}

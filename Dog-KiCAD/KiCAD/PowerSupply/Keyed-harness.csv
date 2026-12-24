@@ -1,8 +1,4 @@
 Board port,Use,DC,Label color,Wiring,Board or source connector,Mating housing,Positive cavity,Ground cavity,Unwired cavities
-J2,12V spare,12 V,Orange,Fit rated contacts and strain relief,JST B2P-VH-B(LF)(SN),VHR-2N,pad 2,pad 1,
-J3,LattePanda Gen 1 CN2 direct,5 V,Blue,"XT60-M to CN2, 14 AWG copper, 100 mm max per conductor",None,None,CN2 5V,CN2 GND,No intermediate plug
-J4,Leg 1,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
-J5,Leg 2,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
-J6,Leg 3,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
-J7,Leg 4,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
-J8,Sensor option,3.3 V,White,Short low-resistance pair. Check at load,Molex 39-28-1023,39-01-2020,pad 2,pad 1,
+J2,"12 V spare, 5 A",12 V,Orange,"XT60-M. Same plug as J3 and J8, so label it 12 V",AMASS XT60-F,XT60-M,pad 2,pad 1,
+J3,"5 V output, 5 A total",5 V,Blue,XT60-M to off-board splitter. Fuse each branch for its own wire. Label it 5 V,AMASS XT60-F,XT60-M,pad 2,pad 1,
+J8,"Sensor option, 3 A",3.3 V,White,"XT60-M. Same plug as J2 and J3, so label it 3.3 V",AMASS XT60-F,XT60-M,pad 2,pad 1,

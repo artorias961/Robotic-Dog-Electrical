@@ -1,0 +1,26 @@
+B1.17 engineering hold. Numerical screens only.
+Assumed 2.50 V reference, ideal comparators, no external load capacitance.
+U1 averaged ngspice envelope 11.5828 to 12.1764 V. Assumed bandwidth, no loop margin claim.
+U2 averaged ngspice envelope 4.9131 to 5.1771 V. Assumed bandwidth, no loop margin claim.
+U3 averaged ngspice envelope 3.2283 to 3.4221 V. Assumed bandwidth, no loop margin claim.
+U13 averaged ngspice envelope 4.8074 to 5.1627 V. Assumed bandwidth, no loop margin claim.
+Branch LC step, 182-291 uF, 0 to 0.50 A, no cable. 4.7633 to 5.2191 V.
+Leg startup with 0.000 A immediate load at 291 uF, 0.586 A limit and 5.18 V takes 2.572 ms vs 3 ms minimum. Under
+Leg startup with 0.025 A immediate load at 291 uF, 0.586 A limit and 5.18 V takes 2.687 ms vs 3 ms minimum. Under
+Leg startup with 0.050 A immediate load at 291 uF, 0.586 A limit and 5.18 V takes 2.812 ms vs 3 ms minimum. Under
+Leg startup with 0.100 A immediate load at 291 uF, 0.586 A limit and 5.18 V takes 3.102 ms vs 3 ms minimum. Over
+Leg startup with 0.200 A immediate load at 291 uF, 0.586 A limit and 5.18 V takes 3.905 ms vs 3 ms minimum. Over
+U14 first-order trip 3.503 A. Assuming -10% plus 1% resistor, 0.241 A above 4 x 0.720 A. Verify common rail inrush, breaker spread and timing.
+SLEG 5.10 to 5.70 V, RC crossing 9.92 us plus comparator, latch and disconnect delays.
+SLEG 5.10 to 6.00 V, RC crossing 4.49 us plus comparator, latch and disconnect delays.
+SLEG 5.10 to 8.00 V, RC crossing 1.05 us plus comparator, latch and disconnect delays.
+RT hot below 22.94 kohm (~59.3 C for 4250 K), cold/open above 3115.0 kohm. 100 nF bypass.
+J8 UV 3.034 V. At 2.69 V U26 sees 2.216 V vs 2.50 V. Common latch expected after arming.
+CHECK low 0.00 V, U27 arming 298.5 ms from a discharged 10 uF at nominal C. No thermal/UV action during blanking.
+CHECK low 0.40 V, U27 arming 406.9 ms from a discharged 10 uF at nominal C. No thermal/UV action during blanking.
+Stored charge only. Linear RLC, copper/contact/short R swept 10-50 mOhm, bank C at +20%, no source contribution. Not a device or harness rating.
+J2 peak 70.6 to 191.8 A. Max per resistor 45.74 mJ with equal sharing.
+J3 peak 68.8 to 262.9 A.
+J8 peak 49.4 to 197.4 A.
+J4-J7 each peak 34.0 to 116.6 A.
+Hold for pulse ratings, startup sequencing, latch and thermal tests. See Pre-order-review.md.

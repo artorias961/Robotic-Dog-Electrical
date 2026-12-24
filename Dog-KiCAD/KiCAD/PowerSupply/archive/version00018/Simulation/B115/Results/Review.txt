@@ -1,0 +1,19 @@
+B1.15 • Engineering hold. Check regulation, short pulses and Q5 SOA on hardware.
+Bare step outside rail band in 17 of 24 surrogate cases
+Bare boot outside rail band in 1 of 6 surrogate cases
+Dynamic step outside rail band in 0 of 24 surrogate cases
+Dynamic boot outside rail band in 0 of 6 surrogate cases
+Slew slew outside rail band in 0 of 24 surrogate cases
+Slew 1ms outside rail band in 0 of 24 surrogate cases
+Nominal shared fast trip threshold crossings 0/648
+U15 loaded 2200uF complete Vport=11.7158 peak source A=5.1957
+U15 loaded 470uF complete Vport=11.7158 peak source A=4.8342
+U15 loaded 0uF INCOMPLETE Vport=0.087 peak source A=0.0415
+U15 fast 2200uF complete Vport=11.7204 peak source A=5.7538
+U15 slow 2200uF complete Vport=11.7078 peak source A=5.0332
+U15 shorted 2200uF complete Vport=0.0012 peak source A=0.0418
+U17 overload 470uF complete Vport=2.6882 peak source A=3.8124
+U17 loaded 0uF complete Vport=3.3238 peak source A=3.6939
+U12 loaded 0uF complete Vport=5.0395 peak source A=3.6939
+U15 shorted 2200uF complete Vport=0.0041 peak source A=0.0417
+Do not use shorted peak current or energy estimates for part ratings.

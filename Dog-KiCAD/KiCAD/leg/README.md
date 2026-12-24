@@ -8,7 +8,7 @@ The servo pins come from the legs firmware's `app.overlay`, the I²C pins from Z
 > **Power the INA228 boards from the Teensy's 3.3V pin, not 5 V.** The boards have no regulator or level shifter. Their 10 kΩ SDA and SCL pull-ups go straight to VIN, so at 5 V the I²C lines would sit at 5 V, and the Teensy 4.1's pins can't take that.
 
 > [!CAUTION]
-> **Use separate supplies.** Feed LEG_5V from one B1.12 leg output (J4–J7). Feed BT1 from a separate 5 V servo source. Connect their grounds at the signal reference. Keep motor return currents away from logic leads.
+> **Use separate supplies.** Feed LEG_5V from its own fused branch of the [power board](../PowerSupply/README.md)'s single 5 V output (J3, version B1.19). Feed BT1 from a separate 5 V servo source. Connect their grounds at the signal reference. Keep motor return currents away from logic leads.
 
 > [!IMPORTANT]
 > **The firmware's INA228 support hasn't run on hardware yet.** The legs firmware drives the servos on pins 4, 5 and 6, reads each board's current at 1 kHz and its VBUS, power, energy and charge at 10 Hz, and cuts the servos when an ALRT pin on 7, 8 or 9 trips. It builds, but none of this has been tested on a Teensy.
@@ -68,7 +68,8 @@ V_SERVO in this figure is PowerSupply1+. Connect each VBUS to its servo measurem
 | `Vout` (`+3.3V`) | Teensy 3.3V | VIN on U2, U3 and U4, and R1, R2 and R3 |
 | `GND` | Teensy GND | GND on U2, U3 and U4, every servo ground wire, BT1 −, and C1 |
 | `PowerSupply1+` (servo 5 V) | BT1 + | VIN+ and VBUS on U2, U3 and U4 |
-| LEG_5V | One of J4–J7 | U1 VIN pin 48 and C1 |
+| LEG_5V | Power board J3 +, through a splitter and this leg's fuse (about 1 A) | U1 VIN pin 48 and C1 |
+| `GND` (LEG_5V return) | Power board J3 −, through the splitter | Teensy GND |
 | Servo + ×3 | VIN− on U2, U3 and U4 | The + (red) wire of M1, M2 and M3 |
 | `ALRT0` | U2 ALRT | Teensy pin 7, and R1 |
 | `ALRT1` | U3 ALRT | Teensy pin 8, and R2 |
@@ -136,8 +137,9 @@ The firmware sets one limit per board: the joint's current limit, in either dire
 
 ## Teensy power
 
-Connect LEG_5V to U1 VIN pin 48 and C1 positive. C1 negative goes to GND. Remove the old connection to BT1 positive first. Check isolation with power disconnected. Keep INA228 logic and pull-ups on the Teensy 3.3 V rail. Leave J8 disconnected.
+Connect LEG_5V to U1 VIN pin 48 and C1 positive. C1 negative goes to GND. Remove the old connection to BT1 positive first. Check isolation with power disconnected. Keep INA228 logic and pull-ups on the Teensy 3.3 V rail. Leave the power board's 3.3 V output (J8) disconnected.
 
+- **Give each leg its own fuse, about 1 A.** The power board has one 5 V port (J3) for all four legs, so split it off the board. J3 only limits at about 6 A, which can overheat thin wire. A short on one leg can still turn off 5 V for all of them.
 - **VIN takes 3.6–5.5 V,** so the supply must stay at or below 5.5 V.
 - **Cut the VIN–VUSB pad if USB and the supply can be connected at the same time.** The Teensy 4.1 joins VIN and VUSB through a pad on its underside. With the pad intact, the 5 V supply would feed back into the computer's USB port. Once it's cut, the Teensy runs only from VIN, and USB still carries data.
 

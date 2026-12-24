@@ -1,0 +1,4 @@
+switch,load,uF,PG_ms,peak_after_1p1ms_A,final_V,min_after_85ms_V,status
+U15,resistive,470,,2.442,5.3585,,INCOMPLETE 15.3631 ms
+U15,resistive,0,,118.069,0.0,0.0,PG low
+U17,overload,470,33.539,4.058,2.6861,2.6861,PG low

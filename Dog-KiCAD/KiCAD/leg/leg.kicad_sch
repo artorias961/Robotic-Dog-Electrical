@@ -4828,7 +4828,7 @@
 	(global_label "LEG_5V" (shape input) (at 109.22 50.8 90)
   (effects (font (size 1.27 1.27)) (justify left))
   (uuid "87680f01-f120-4d18-a418-46ec1247cebf"))
-  (text "J4-J7   LOGIC ONLY\nReturn to GND" (at 131 44 0) (effects(font(size 1.2 1.2))(justify left bottom))(uuid "24e6ce0f-0d75-46aa-8d81-318e409d5e35"))
+  (text "J3 VIA FUSE   LOGIC ONLY\nReturn to GND" (at 131 44 0) (effects(font(size 1.2 1.2))(justify left bottom))(uuid "24e6ce0f-0d75-46aa-8d81-318e409d5e35"))
 	(symbol
 		(lib_id "Adafruit_Modules:Adafruit_INA228_Breakout")
 		(at 146.05 109.22 270)

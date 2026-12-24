@@ -1,0 +1,8 @@
+stderr Warning: can't find the initialization file spinit.
+startup 0.0001 2.566 2.566 -
+startup 0.01 2.566 2.566 -
+startup 0.1 2.566 2.566 -
+s12 2.566 0.092 13.853
+s5 2.566 0.092 5.702
+s33 2.566 0.092 3.741
+OFF 2.566 0.048 -
