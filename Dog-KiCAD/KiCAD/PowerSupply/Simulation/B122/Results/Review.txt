@@ -1,0 +1,110 @@
+B1.22 engineering hold. Numerical screens only.
+ERC 0, DRC 0, unconnected 0, schematic differences 0.
+B1.18 supervisor, normal starts, dips and interruptions: 3024 of 3024 runs end with every output on.
+B1.22 supervisor, normal starts, dips and interruptions: 3024 of 3024 runs end with every output on.
+J8 short: main supply on 48, J8 on 0, J2 on 48 of 48.
+J8 overload 2.69 V: main supply on 48, J8 on 0, J2 on 48 of 48.
+J2 overload 8 V: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT1 hot then cool: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 open: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 shorted: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+J3 limits, B1.18 412 / 1050 ohm: limiter 3.607 A, breaker pair 6.35 A nominal. Lowest with tolerances 3.285 A. Carries 5 A in 0.0 % of draws, limiter acts first in 100.0 %.
+J3 limits, B1.19 249 / 953 ohm: limiter 5.968 A, breaker pair 6.997 A nominal. Lowest with tolerances 5.12 A. Carries 5 A in 100.0 % of draws, limiter acts first in 81.8 %.
+J3 TI model, start no load: PG at 87.572 ms, peak while starting 0.335 A, final 0.005 A at 5.1 V, PG high.
+J3 TI model, start into 5 A: PG at 86.562 ms, peak while starting 5.255 A, final 4.998 A at 4.998 V, PG high.
+J3 TI model, step to 5 A: PG at 87.572 ms, peak while starting 0.335 A, final 5.003 A at 4.998 V, PG high.
+J3 TI model, overload 6.5 A: PG at 87.567 ms, peak while starting 0.335 A, final 6.013 A at 4.622 V, PG low.
+J3 TI model, overload 7.75 A: PG at 87.579 ms, peak while starting 0.335 A, final 0.0 A at 0.007 V, PG low.
+J3 TI model, overload 10 A: PG at 87.572 ms, peak while starting 0.335 A, final 0.0 A at 0.0 V, PG low.
+J3 TI model, short 20 mohm: PG at 87.586 ms, peak while starting 0.335 A, final 0.0 A at 0.0 V, PG low.
+J3 TI model, B1.18 setting, step to 5 A: PG at 87.572 ms, peak while starting 0.335 A, final 3.694 A at 3.69 V, PG low.
+U1 averaged load-step envelope 11.583 to 12.176 V.
+U2 averaged load-step envelope 4.789 to 5.229 V.
+U3 averaged load-step envelope 3.228 to 3.422 V.
+Copper /V5 to U6 at 2.5 A: 6.9695 mV, busiest via 1.0158 A.
+Copper /V5 to U11 at 2.5 A: 6.4424 mV, busiest via 1.0158 A.
+Copper /P5 to U12 at 5 A: 5.3799 mV, busiest via 1.1357 A.
+Copper /OUT3 to J3 at 5 A: 1.7031 mV, busiest via 0.0 A.
+Copper /OUT8 to J8 at 3 A: 4.0094 mV, busiest via 0.0949 A.
+Copper /OUT2 to F21 at 0.5 A: 1.5916 mV, busiest via 0.3315 A.
+Copper /OUT2 to F22 at 0.5 A: 2.7687 mV, busiest via 0.3315 A.
+Copper /OUT2 to F23 at 0.5 A: 3.2977 mV, busiest via 0.3315 A.
+Copper /OUT2 to F24 at 0.5 A: 2.6464 mV, busiest via 0.3315 A.
+Copper /OUT2 to F25 at 0.5 A: 3.6527 mV, busiest via 0.3315 A.
+Copper /FAN1 to J21 at 0.5 A: 0.037 mV, busiest via 0.0 A.
+Copper /FAN2 to J22 at 0.5 A: 0.037 mV, busiest via 0.0 A.
+Copper /FAN3 to J23 at 0.5 A: 0.037 mV, busiest via 0.0 A.
+Copper /FAN4 to J24 at 0.5 A: 0.037 mV, busiest via 0.0 A.
+Copper /FAN5 to J25 at 0.5 A: 0.037 mV, busiest via 0.0 A.
+Copper /GND to J21 at -0.5 A: -2.6205 mV, busiest via 0.4303 A.
+Copper /GND to J22 at -0.5 A: -5.4679 mV, busiest via 0.4303 A.
+Copper /GND to J23 at -0.5 A: -5.204 mV, busiest via 0.4303 A.
+Copper /GND to J24 at -0.5 A: -3.8427 mV, busiest via 0.4303 A.
+Copper /GND to J25 at -0.5 A: -4.6237 mV, busiest via 0.4303 A.
+Copper /GND to J3 at -5 A: -4.547 mV, busiest via 0.4303 A.
+Copper /GND to J8 at -3 A: -3.6394 mV, busiest via 0.4303 A.
+Copper /GND to U1 at 1.28 A: -0.193 mV, busiest via 0.4303 A.
+Copper /GND to U2 at 3.9375 A: -0.5269 mV, busiest via 0.4303 A.
+Copper /GND to U3 at 2.577 A: -0.6813 mV, busiest via 0.4303 A.
+40 C, full: 5 V 5 A, 3.3 V 3 A, five 0.5 A fans, sink 1.5 K/W, h 10: loss 6.33 W, peak 95.14 C, RT1-RT4 48.71 51.43 49.86 57.03 C, trips none.
+40 C, high-loss full, sink 1.5 K/W, h 10: loss 7.84 W, peak 112.62 C, RT1-RT4 50.64 54.29 52.05 61.85 C, trips none.
+40 C, light + five 0.2 A fans, sink 1.5 K/W, h 10: loss 2.03 W, peak 54.82 C, RT1-RT4 42.98 43.45 43.1 44.76 C, trips none.
+40 C, light + five 0.5 A fans, sink 1.5 K/W, h 10: loss 2.96 W, peak 64.57 C, RT1-RT4 45.38 44.99 43.91 45.65 C, trips none.
+40 C, 5V 5 A only, sink 1.5 K/W, h 10: loss 3.92 W, peak 92.59 C, RT1-RT4 44.46 48.19 45.86 54.44 C, trips none.
+40 C, high 5V 5 A only, sink 1.5 K/W, h 10: loss 4.81 W, peak 109.46 C, RT1-RT4 45.28 50.14 47.17 58.64 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink 1.5 K/W, h 10: loss 4.9 W, peak 93.7 C, RT1-RT4 45.33 49.15 48.65 55.65 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink 1.5 K/W, h 10: loss 5.94 W, peak 110.72 C, RT1-RT4 46.26 51.23 50.41 60.0 C, trips none.
+40 C, 5V 3 A only, sink 1.5 K/W, h 10: loss 2.49 W, peak 68.58 C, RT1-RT4 43.07 44.79 43.81 48.19 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink 1.5 K/W, h 10: loss 1.74 W, peak 53.62 C, RT1-RT4 42.34 42.93 42.85 44.46 C, trips none.
+40 C, no load, sink 1.5 K/W, h 10: loss 1.52 W, peak 50.58 C, RT1-RT4 42.15 42.61 42.42 43.66 C, trips none.
+40 C, full: 5 V 5 A, 3.3 V 3 A, five 0.5 A fans, sink 5 K/W, h 10: loss 6.33 W, peak 104.48 C, RT1-RT4 55.34 58.67 56.54 66.08 C, trips none.
+40 C, high-loss full, sink 5 K/W, h 10: loss 7.84 W, peak 124.33 C, RT1-RT4 58.79 63.28 60.21 73.19 C, trips none.
+40 C, light + five 0.2 A fans, sink 5 K/W, h 10: loss 2.03 W, peak 57.71 C, RT1-RT4 45.29 45.87 45.19 47.49 C, trips none.
+40 C, light + five 0.5 A fans, sink 5 K/W, h 10: loss 2.96 W, peak 69.12 C, RT1-RT4 49.34 48.55 46.54 49.15 C, trips none.
+40 C, 5V 5 A only, sink 5 K/W, h 10: loss 3.92 W, peak 99.61 C, RT1-RT4 48.05 52.91 49.99 61.2 C, trips none.
+40 C, high 5V 5 A only, sink 5 K/W, h 10: loss 4.81 W, peak 118.32 C, RT1-RT4 49.6 55.98 52.31 67.16 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink 5 K/W, h 10: loss 4.9 W, peak 101.77 C, RT1-RT4 49.52 54.62 54.48 63.51 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink 5 K/W, h 10: loss 5.94 W, peak 120.76 C, RT1-RT4 51.26 57.92 57.46 69.78 C, trips none.
+40 C, 5V 3 A only, sink 5 K/W, h 10: loss 2.49 W, peak 72.74 C, RT1-RT4 45.49 47.76 46.43 52.21 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink 5 K/W, h 10: loss 1.74 W, peak 56.16 C, RT1-RT4 44.13 44.93 44.76 46.94 C, trips none.
+40 C, no load, sink 5 K/W, h 10: loss 1.52 W, peak 52.74 C, RT1-RT4 43.8 44.38 44.01 45.76 C, trips none.
+40 C, full: 5 V 5 A, 3.3 V 3 A, five 0.5 A fans, sink none K/W, h 10: loss 6.33 W, peak 109.75 C, RT1-RT4 57.92 61.92 59.11 71.05 C, trips none.
+40 C, high-loss full, sink none K/W, h 10: loss 7.84 W, peak 131.01 C, RT1-RT4 61.95 67.3 63.22 79.46 C, trips none.
+40 C, light + five 0.2 A fans, sink none K/W, h 10: loss 2.03 W, peak 59.65 C, RT1-RT4 46.43 47.08 45.94 48.9 C, trips none.
+40 C, light + five 0.5 A fans, sink none K/W, h 10: loss 2.96 W, peak 72.57 C, RT1-RT4 51.67 50.5 47.06 50.67 C, trips none.
+40 C, 5V 5 A only, sink none K/W, h 10: loss 3.92 W, peak 104.1 C, RT1-RT4 49.18 55.05 51.53 65.42 C, trips none.
+40 C, high 5V 5 A only, sink none K/W, h 10: loss 4.81 W, peak 124.09 C, RT1-RT4 50.88 58.63 54.28 72.6 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink none K/W, h 10: loss 4.9 W, peak 106.74 C, RT1-RT4 50.3 56.73 57.42 68.3 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink none K/W, h 10: loss 5.94 W, peak 127.07 C, RT1-RT4 52.16 60.54 60.97 75.84 C, trips none.
+40 C, 5V 3 A only, sink none K/W, h 10: loss 2.49 W, peak 75.31 C, RT1-RT4 46.38 49.14 47.42 54.62 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink none K/W, h 10: loss 1.74 W, peak 57.6 C, RT1-RT4 44.84 45.86 45.58 48.3 C, trips none.
+40 C, no load, sink none K/W, h 10: loss 1.52 W, peak 53.92 C, RT1-RT4 44.54 45.24 44.6 46.87 C, trips none.
+40 C, full: 5 V 5 A, 3.3 V 3 A, five 0.5 A fans, sink none K/W, h 5: loss 6.33 W, peak 128.76 C, RT1-RT4 76.48 80.8 77.3 89.9 C, trips RT1,RT2,RT3,RT4.
+40 C, high-loss full, sink none K/W, h 5: loss 7.84 W, peak 154.54 C, RT1-RT4 84.98 90.73 85.65 102.79 C, trips RT1,RT2,RT3,RT4.
+40 C, light + five 0.2 A fans, sink none K/W, h 5: loss 2.03 W, peak 65.89 C, RT1-RT4 52.55 53.18 51.67 54.89 C, trips none.
+40 C, light + five 0.5 A fans, sink none K/W, h 5: loss 2.96 W, peak 82.11 C, RT1-RT4 61.4 59.58 54.86 59.08 C, trips none.
+40 C, 5V 5 A only, sink none K/W, h 5: loss 3.92 W, peak 116.29 C, RT1-RT4 60.12 66.81 62.98 77.5 C, trips none.
+40 C, high 5V 5 A only, sink none K/W, h 5: loss 4.81 W, peak 139.13 C, RT1-RT4 64.21 73.09 68.41 87.5 C, trips RT4.
+40 C, 5V 5 A + 3V3 3 A, sink none K/W, h 5: loss 4.9 W, peak 121.87 C, RT1-RT4 63.34 71.0 72.42 83.39 C, trips RT4.
+40 C, high 5V 5 A + 3V3 3 A, sink none K/W, h 5: loss 5.94 W, peak 145.45 C, RT1-RT4 67.89 77.85 79.13 94.17 C, trips RT2,RT3,RT4.
+40 C, 5V 3 A only, sink none K/W, h 5: loss 2.49 W, peak 82.95 C, RT1-RT4 53.44 56.58 54.64 62.19 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink none K/W, h 5: loss 1.74 W, peak 62.84 C, RT1-RT4 49.82 50.99 50.64 53.5 C, trips none.
+40 C, no load, sink none K/W, h 5: loss 1.52 W, peak 58.48 C, RT1-RT4 49.01 49.77 48.94 51.38 C, trips none.
+Fan speed at 10.5 V: 2.51e+04 Hz nominal, 2.219e+04 to 2.766e+04 Hz with tolerances. Duty 27.8 % at minimum (21.1 to 33.8 %), 49.0 % at a quarter turn, 70.5 % at half, 100 % from about three quarters. Lowest maximum 100.0 %.
+Fan speed at 11.58 V: 2.51e+04 Hz nominal, 2.22e+04 to 2.781e+04 Hz with tolerances. Duty 27.9 % at minimum (21.1 to 33.2 %), 49.1 % at a quarter turn, 70.5 % at half, 100 % from about three quarters. Lowest maximum 100.0 %.
+Fan speed at 12 V: 2.51e+04 Hz nominal, 2.231e+04 to 2.765e+04 Hz with tolerances. Duty 27.9 % at minimum (21.6 to 33.7 %), 49.1 % at a quarter turn, 70.6 % at half, 100 % from about three quarters. Lowest maximum 100.0 %.
+Fan speed at 12.18 V: 2.51e+04 Hz nominal, 2.224e+04 to 2.762e+04 Hz with tolerances. Duty 27.9 % at minimum (21.7 to 33.7 %), 49.1 % at a quarter turn, 70.6 % at half, 100 % from about three quarters. Lowest maximum 100.0 %.
+Fan speed at 13.2 V: 2.51e+04 Hz nominal, 2.217e+04 to 2.767e+04 Hz with tolerances. Duty 28.0 % at minimum (22.3 to 33.9 %), 49.1 % at a quarter turn, 70.6 % at half, 100 % from about three quarters. Lowest maximum 100.0 %.
+Fan ngspice at 11.58 V, 0 pF crosstalk: 25094 Hz, duty 27.7 49.1 70.6 93.6 100.0 %, PWM low 0.33 V.
+Fan ngspice at 12.18 V, 0 pF crosstalk: 25094 Hz, duty 27.7 49.1 70.6 93.6 100.0 %, PWM low 0.33 V.
+Fan ngspice at 12.18 V, 5 pF crosstalk: 23917 Hz, duty 27.4 48.6 70.2 93.3 100.0 %, PWM low 0.31 V.
+Hold for bench tests. See Pre-order-review.md.

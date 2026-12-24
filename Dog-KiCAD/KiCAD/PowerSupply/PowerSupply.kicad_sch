@@ -3,13 +3,16 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "ff8d70bf-d800-45cb-ba01-bc9388b132ea")
-	(paper "User" 3030 594)
+	(paper "User" 3400 594)
 	(title_block
 		(title "Logic power distribution")
-		(rev "B1.20")
+		(rev "B1.22")
 		(company "Robotic Dog")
 	)
 	(lib_symbols
+(symbol "Dog:FAN4"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "J"(at 0 14 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN4"(at 0 12 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "FAN4_0_1"(rectangle(start -7.62 10)(end 7.62 -10)(stroke(width 0.25)(type default))(fill(type background))))(symbol "FAN4_1_1"(pin passive line(at -11.43 7.62 0)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -11.43 2.54 0)(length 3.81)(name "12V"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -11.43 -2.54 0)(length 3.81)(name "TACH"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -11.43 -7.62 0)(length 3.81)(name "PWM"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "Dog:POT3362P"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "RV"(at 0 9.08 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "POT3362P"(at 0 7.08 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "POT3362P_0_1"(rectangle(start -7.62 5.08)(end 7.62 -5.08)(stroke(width 0.25)(type default))(fill(type background))))(symbol "POT3362P_1_1"(pin passive line(at -11.43 2.54 0)(length 3.81)(name "CCW"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -11.43 -2.54 0)(length 3.81)(name "CW"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 11.43 0 180)(length 3.81)(name "WIPER"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "Dog:F1206"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "F"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "F1206"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "F1206_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "F1206_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
 (symbol "Dog:Poly8"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "C"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "Poly8"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:Poly8"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "Poly8_0_1"(text "+"(at -1.8 1.5 0)(effects(font(size 1 1)(thickness 0.15))))(polyline(pts(xy -3.81 0)(xy -0.6 0)(xy -0.6 1.6)(xy -0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none)))(polyline(pts(xy 3.81 0)(xy 0.6 0)(xy 0.6 1.6)(xy 0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none))))(symbol "Poly8_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "+"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "-"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
 (symbol "Dog:Poly10"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "C"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "Poly10"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:Poly10"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "Poly10_0_1"(text "+"(at -1.8 1.5 0)(effects(font(size 1 1)(thickness 0.15))))(polyline(pts(xy -3.81 0)(xy -0.6 0)(xy -0.6 1.6)(xy -0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none)))(polyline(pts(xy 3.81 0)(xy 0.6 0)(xy 0.6 1.6)(xy 0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none))))(symbol "Poly10_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "+"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "-"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
 (symbol "Dog:WSL2512"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "R"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "WSL2512"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:WSL2512"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "WSL2512_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "WSL2512_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
@@ -2237,7 +2240,7 @@
 		)
 		(uuid "71c8221f-dab2-48d0-9e89-7ec4e4d7692f")
 	)
-	(text "ROBOTIC DOG    /    LOGIC SUPPLY     B1.20"
+	(text "ROBOTIC DOG    /    LOGIC SUPPLY     B1.22"
 		(exclude_from_sim no)
 		(at 22 19 0)
 		(effects
@@ -2992,16 +2995,7 @@
 		)
 		(uuid "c099fcb9-2c77-4d61-b1bc-22646d3187d6")
 	)
-	(wire
-		(pts
-			(xy 543.56 101.6) (xy 548.64 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0e92813-4441-45cb-badd-0609c98967fb")
-	)
+	
 
 
 
@@ -3111,16 +3105,7 @@
 		)
 		(uuid "d05cb2bb-35a2-4c94-9b7c-46272c40f1c4")
 	)
-	(wire
-		(pts
-			(xy 523.24 101.6) (xy 518.16 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d190345d-06ac-41e7-b7d1-6681537b4b83")
-	)
+	
 	(wire
 		(pts
 			(xy 30.48 320.04) (xy 30.48 340.36)
@@ -3502,16 +3487,7 @@
 	)
 
 
-	(label "OUT2"
-		(at 518.16 101.6 180)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify right bottom)
-		)
-		(uuid "58e610cf-a600-490a-84b1-c7c5d1b757c7")
-	)
+	
 	(label "VIN1"
 		(at 91.44 86.36 180)
 		(effects
@@ -3753,16 +3729,7 @@
 		)
 		(uuid "b8427e89-d83b-44df-bb84-fffc058aa6b5")
 	)
-	(label "GND"
-		(at 548.64 101.6 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b91a1f70-4a41-44ce-8d79-7462303b557f")
-	)
+	
 
 	(label "V3V3"
 		(at 332.74 322.58 0)
@@ -4145,112 +4112,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Dog:XT60_F")
-		(at 533.4 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0512d418-f0e7-463e-a8b6-dafb5776a722")
-		(property "Reference" "J2"
-			(at 533.4 94.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "12V OUT"
-			(at 533.4 96.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Dog:XT60_F"
-			(at 533.4 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 533.4 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 533.4 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "AMASS XT60-F"
-			(at 533.4 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C98734"
-			(at 533.4 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07ff48b8-73e9-4a2f-b2a2-1fa34957c757")
-		)
-		(pin "2"
-			(uuid "31ceb489-e411-4742-ae59-9dfcada2139c")
-		)
-		(instances
-			(project "PowerSupply"
-				(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 
 	(symbol
 		(lib_id "Dog:T495R")
@@ -5883,7 +5745,7 @@
 				)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "1k5"
 			(at 304.8 51.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5928,7 +5790,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC1206FR-074K7L"
+		(property "MPN" "RC1206FR-071K5L"
 			(at 304.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5940,7 +5802,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137262"
+		(property "LCSC" "C114929"
 			(at 304.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7150,7 +7012,7 @@
 (wire(pts(xy 96.52000000000001 355.6)(xy 91.44000000000001 355.6))(stroke(width 0)(type default))(uuid "d175fab8-9875-445f-ac19-24d1f267ec78"))(label "BUS24"(at 91.44000000000001 355.6 180)(effects(font(size 1.1 1.1))(justify right bottom))(uuid "7a559597-a682-4f90-9e06-0f0b5f031bbf"))
 (wire(pts(xy 116.84 355.6)(xy 121.92 355.6))(stroke(width 0)(type default))(uuid "ddc68ed1-2bc2-4497-9334-5277218caf86"))(label "VIN3"(at 121.92 355.6 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "0ff626ed-1f1b-4053-b4b4-2b867ef5e258"))
 	(text "04    INPUT PROTECTION     /     24 V regulated supply     /     OFF low latches shutdown until power cycle"(at 22 437 0)(effects(font(size 2.3 2.3))(justify left bottom))(uuid "6d6e9de5-8702-4a46-a77d-d244c0d76fb5"))
-(text "FLT is active low through D7. Use an external 3.3 V pull-up on the diode-coupled test pad. Power-good outputs are open drain."(at 22 562 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "f87db600-0897-42bb-9b50-34aabfe66f1d"))
+(text "FLT is active low through D7. Use an external 3.3 V pull-up on the diode-coupled test pad. Power-good outputs are open drain. TP3 (PG24) is for a meter only: a pull-up there latches OFF."(at 22 562 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "f87db600-0897-42bb-9b50-34aabfe66f1d"))
 (text "Prototype only. Validate fault response, thermal soak and cable transients before connecting computing hardware."(at 22 569 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "24238ae3-b6e3-485a-89a4-737da9495629"))
 (wire(pts(xy 57.15 472.44)(xy 54.61 472.44))(stroke(width 0)(type default))(uuid "b4f1f595-7b97-4637-a25a-e29e998e9155"))(label "PRE24"(at 54.61 472.44 180)(effects(font(size 1 1))(justify right bottom))(uuid "5f7c88a2-1eed-4fab-a2d0-ff4e9a399f00"))
 (wire(pts(xy 57.15 477.52)(xy 54.61 477.52))(stroke(width 0)(type default))(uuid "829a9d98-91f3-4c4a-921d-615557c37d8c"))(label "PRE24"(at 54.61 477.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "21e41832-214b-4009-a8d3-5f86840a21cc"))
@@ -7176,7 +7038,7 @@
 (symbol(lib_id "Dog:R0603")(at 245.11 454.66 0)(unit 1)(in_bom yes)(on_board yes)(uuid "c85bb4c2-8d5d-49f3-a570-9a44bf619cb5")(property "Reference" "R3"(at 245.11 449.39 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 245.11 451.49 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 245.11 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF1002T5E"(at 245.11 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C25804"(at 245.11 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "556155cd-c9c4-4bf4-be10-a30888613983"))(pin "2"(uuid "4c244737-b849-4a6b-95fa-f37628739422"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R3")(unit 1)))))
 (wire(pts(xy 323.85 454.66)(xy 321.31 454.66))(stroke(width 0)(type default))(uuid "cacf7785-eb7d-4f58-adaa-ed39bc09134a"))(label "PRE24"(at 321.31 454.66 180)(effects(font(size 1 1))(justify right bottom))(uuid "6f572397-b968-434e-9ee9-c83fb41b6811"))
 (wire(pts(xy 339.09 454.66)(xy 341.63 454.66))(stroke(width 0)(type default))(uuid "e6595a25-5e91-4b9b-8833-8fa46b009c68"))(label "OV"(at 341.63 454.66 0)(effects(font(size 1 1))(justify left bottom))(uuid "715fccce-1038-4789-973b-7abd64c85487"))
-(symbol(lib_id "Dog:R0603")(at 331.47 454.66 0)(unit 1)(in_bom yes)(on_board yes)(uuid "26f3fbdf-e0e7-4261-9ffa-a002b7370f3b")(property "Reference" "R4"(at 331.47 449.39 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "200k 0.1%"(at 331.47 451.49 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "RT0603BRD07200KL"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C728585"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "3e68954e-896f-42d8-affb-015bf6b357cb"))(pin "2"(uuid "e58b9f5c-0088-419f-bf0f-a35ab984a84d"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R4")(unit 1)))))
+(symbol(lib_id "Dog:R0603")(at 331.47 454.66 0)(unit 1)(in_bom yes)(on_board yes)(uuid "26f3fbdf-e0e7-4261-9ffa-a002b7370f3b")(property "Reference" "R4"(at 331.47 449.39 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "215k 0.1%"(at 331.47 451.49 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "RT0603BRD07215KL"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C861226"(at 331.47 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "3e68954e-896f-42d8-affb-015bf6b357cb"))(pin "2"(uuid "e58b9f5c-0088-419f-bf0f-a35ab984a84d"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R4")(unit 1)))))
 (wire(pts(xy 408.94 454.66)(xy 406.4 454.66))(stroke(width 0)(type default))(uuid "455d2e43-9b45-43b4-aa22-2cb620d3acae"))(label "GND"(at 406.4 454.66 180)(effects(font(size 1 1))(justify right bottom))(uuid "5029e700-9bb5-4748-b10b-19c3115ba94e"))
 (wire(pts(xy 424.18 454.66)(xy 426.72 454.66))(stroke(width 0)(type default))(uuid "31c361e2-47f7-4e02-9f6e-a91bbeede8ea"))(label "OV"(at 426.72 454.66 0)(effects(font(size 1 1))(justify left bottom))(uuid "955cdaa5-3000-44cf-94fb-7a997e6aa982"))
 (symbol(lib_id "Dog:R0603")(at 416.56 454.66 0)(unit 1)(in_bom yes)(on_board yes)(uuid "fbd7ebc9-b846-4869-be00-c328cf271fff")(property "Reference" "R5"(at 416.56 449.39 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k 0.1%"(at 416.56 451.49 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 416.56 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "RT0603BRD0710KL"(at 416.56 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C95204"(at 416.56 454.66 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "cf48b580-cbae-475a-8d9e-ffebd143a913"))(pin "2"(uuid "0643fc93-f816-4e3e-9a87-649794484be7"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R5")(unit 1)))))
@@ -7567,7 +7429,7 @@
 (symbol(lib_id "Dog:R0603")(at 363.22 426.72 0)(unit 1)(in_bom yes)(on_board yes)(uuid "bd739d85-de1d-4942-98b3-2cc620a0e28c")(property "Reference" "R56"(at 363.22 421.45 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 363.22 423.55 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 363.22 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF1002T5E"(at 363.22 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C25804"(at 363.22 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "425f7de9-6a47-4963-8cef-b10c2d052af5"))(pin "2"(uuid "85497e4c-d59c-45fa-b664-70178032cef1"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R56")(unit 1)))))
 (wire(pts(xy 405.13 426.72)(xy 402.59 426.72))(stroke(width 0)(type default))(uuid "04238610-040a-4edf-b03a-28854f38b773"))(label "S33"(at 402.59 426.72 180)(effects(font(size 1 1))(justify right bottom))(uuid "9b7656b7-baac-4fd0-9dff-f04e5ff53036"))
 (wire(pts(xy 420.37 426.72)(xy 422.91 426.72))(stroke(width 0)(type default))(uuid "7009f5e8-f038-4e46-b82d-fe6d896efee3"))(label "GND"(at 422.91 426.72 0)(effects(font(size 1 1))(justify left bottom))(uuid "fe321018-cdce-4411-b251-f85a6d06bd5d"))
-(symbol(lib_id "Dog:C0603")(at 412.75 426.72 0)(unit 1)(in_bom yes)(on_board yes)(uuid "f3c19fd1-4f01-4899-a0e0-d5c75458c421")(property "Reference" "C58"(at 412.75 421.45 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1n 50V"(at 412.75 423.55 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CL10B102KB8NNNC"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C1588"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "0ed4a247-aee6-4680-9f54-22a0cb024f4e"))(pin "2"(uuid "cac61587-57c7-41f0-927f-5aea0f65d892"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C58")(unit 1)))))
+(symbol(lib_id "Dog:C0603")(at 412.75 426.72 0)(unit 1)(in_bom yes)(on_board yes)(uuid "f3c19fd1-4f01-4899-a0e0-d5c75458c421")(property "Reference" "C58"(at 412.75 421.45 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "4n7 50V"(at 412.75 423.55 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CL10B472KB8NNNC"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C1621"(at 412.75 426.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "0ed4a247-aee6-4680-9f54-22a0cb024f4e"))(pin "2"(uuid "cac61587-57c7-41f0-927f-5aea0f65d892"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C58")(unit 1)))))
 
 (text "08    /    5.100 V regulator feedback"(at 846 26 0)(effects(font(size 2 2))(justify left bottom))(uuid "49663006-8bd7-4845-899c-453cb82b355f"))
 (text "Sense V5 before the protected switches. Use 0.1% parts."(at 846 71 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "76a88a5a-71ba-427b-903e-97b1f705aac9"))
@@ -7933,9 +7795,9 @@
 (wire(pts(xy 1791.97 420.37)(xy 1789.43 420.37))(stroke(width 0)(type default))(uuid "253fe869-b0cb-46d1-ae9c-63af28c0f924"))(label "READY3"(at 1789.43 420.37 180)(effects(font(size 1 1))(justify right bottom))(uuid "8e3272ea-4e7d-4417-bace-ed1d80df2a7c"))
 (wire(pts(xy 1807.21 420.37)(xy 1809.75 420.37))(stroke(width 0)(type default))(uuid "0b1f24d9-6d05-4d45-a513-a7a9b870c001"))(label "GND"(at 1809.75 420.37 0)(effects(font(size 1 1))(justify left bottom))(uuid "f7373f62-5ddf-4768-aa50-16fc443d0922"))
 (symbol(lib_id "Dog:C0603")(at 1799.59 420.37 0)(unit 1)(in_bom yes)(on_board yes)(uuid "7f6f076f-bd74-45ba-8e0f-4545c3675df2")(property "Reference" "C104"(at 1799.59 415.1 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 1799.59 417.2 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 1799.59 420.37 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 1799.59 420.37 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 1799.59 420.37 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "2b601142-ab4c-4b47-ba77-9a4e1d6207d8"))(pin "2"(uuid "f6445844-d315-43cb-b935-df9c04b1ca8c"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C104")(unit 1)))))
-(text "J2, J3 and J8 are identical XT60 sockets at different voltages. Label every plug. Pin 1 GND, pin 2 positive. Mate only with power removed."(at 1680 454 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "2bc798f9-12a6-46e8-9287-6f773140fc9c"))
+(text "J3 (5 V) and J8 (3.3 V) are identical XT60 sockets. Label every plug. Pin 1 GND, pin 2 positive. Mate only with power removed."(at 1680 454 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "2bc798f9-12a6-46e8-9287-6f773140fc9c"))
 (text "J3 starts on READY2. READY3 and READY1 have independent RC delays."(at 1680 466 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "479ba8e2-4530-4926-a2c0-6590e9953fc6"))
-(text "TP17 combines the short check with the intermediate rail status. Verify the voltage at J2 separately."(at 1680 478 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "66f106dc-f3af-4f68-bb6c-bb016832030f"))
+(text "TP17 combines the short check with the intermediate rail status. Verify the 12 V fan supply separately. J2 names mean this supply."(at 1680 478 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "66f106dc-f3af-4f68-bb6c-bb016832030f"))
 
 (text "24    /    12 V controlled ramp after U15 power good"(at 2010 32 0)(effects(font(size 2 2))(justify left bottom))(uuid "669fe51b-d86d-4b1c-886d-bf528ea23b32"))
 (text "Q6 releases the gate clamp Q7 after J2PG rises. Q5 limits the voltage slew at J2."(at 2010 44 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "cf57fa91-93cd-4026-86eb-ee8cc8a5f7c0"))
@@ -8023,7 +7885,7 @@
 (wire(pts(xy 2127.25 227.33)(xy 2129.79 227.33))(stroke(width 0)(type default))(uuid "993b6380-a2a5-4993-b1e3-186763c9b98f"))(label "GND"(at 2129.79 227.33 0)(effects(font(size 1 1))(justify left bottom))(uuid "f70ac700-cfaa-4e98-b6bf-b57ea5a576cd"))
 (symbol(lib_id "Dog:SMA")(at 2119.63 227.33 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e55cb02c-6ac3-4c1a-89eb-ca4b2c92cd72")(property "Reference" "D35"(at 2119.63 222.06 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "SS54"(at 2119.63 224.16 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SMA"(at 2119.63 227.33 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "SS54"(at 2119.63 227.33 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C22452"(at 2119.63 227.33 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "1df5647b-a699-4787-96d6-4434a17c3c61"))(pin "2"(uuid "459a92fd-3c7b-4fb9-b8b0-a80d9f46cb45"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "D35")(unit 1)))))
 (text "L9 slows fault current rise. D35 provides the freewheel path."(at 2170 226 0)(effects(font(size 1.15 1.15))(justify left bottom))(uuid "4cdf80c0-0b4d-45a6-8bec-3488943d671a"))
-(text "B1.20    /    Onboard polarized storage C126-C133. See section 26."(at 2010 475 0)(effects(font(size 1.45 1.45))(justify left bottom))(uuid "7c9100a2-e6ac-4d39-99f2-018414d46df8"))
+(text "B1.22    /    Onboard polarized storage C126-C133. See section 26."(at 2010 475 0)(effects(font(size 1.45 1.45))(justify left bottom))(uuid "7c9100a2-e6ac-4d39-99f2-018414d46df8"))
 
 (wire(pts(xy 2043.43 524.51)(xy 2040.89 524.51))(stroke(width 0)(type default))(uuid "edf51afa-74a7-47ca-84a5-8ce05cf38aea"))(label "TESTREF"(at 2040.89 524.51 180)(effects(font(size 1 1))(justify right bottom))(uuid "c1210b31-ba8a-42b0-96a2-cb8faac323ad"))
 (wire(pts(xy 2043.43 529.59)(xy 2040.89 529.59))(stroke(width 0)(type default))(uuid "cfc43120-70a9-4d44-914e-da9dd18847b6"))(label "GND"(at 2040.89 529.59 180)(effects(font(size 1 1))(justify right bottom))(uuid "da35dff9-ca19-4068-b55a-b08e9c1d69bd"))
@@ -8121,7 +7983,7 @@
 (symbol(lib_id "Dog:WSL2512")(at 2606.04 487.68 0)(unit 1)(in_bom yes)(on_board yes)(uuid "990454ae-65d3-4b3a-ac3d-82cbf7f2694f")(property "Reference" "R113"(at 2606.04 482.41 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "0.33"(at 2606.04 484.51 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:WSL2512"(at 2606.04 487.68 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "WSL2512R3300FEA"(at 2606.04 487.68 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2073866"(at 2606.04 487.68 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "e65e4f84-da5b-4343-840b-04d989b1a67d"))(pin "2"(uuid "0ea6c58b-4b35-445f-a21e-bf45666e9b30"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R113")(unit 1)))))
 
 (text "30    /    Temperature windows - RT2 to RT4 common, RT1 local"(at 2680 32 0)(effects(font(size 2 2))(justify left bottom))(uuid "e7ef1833-31d9-4c29-9ba8-f2c73426ae83"))
-(text "RT2, RT3 or RT4 open, short or above about 76 C pulls CHECK low and latches OFF. RT1 (71 C) latches J2 only."(at 2680 43 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "7be616eb-7bbb-485f-80b1-a4c587430fb7"))
+(text "RT2, RT3 (76 C) or RT4 (80 C, beside U2) open, short or hot pulls CHECK low and latches OFF. RT1 (71 C) latches J2 only."(at 2680 43 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "7be616eb-7bbb-485f-80b1-a4c587430fb7"))
 (text "J8 below about 2.91 V latches J8 only. J2 below about 10.45 V latches J2 only. Cycle input power to reset."(at 2680 52 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "b2aef2c3-a47c-444d-bf41-106b5b90cbf6"))
 (wire(pts(xy 2713.99 137.16)(xy 2711.45 137.16))(stroke(width 0)(type default))(uuid "5f022914-16be-48b8-86ab-17fc092dcee4"))(label "J2UV"(at 2711.45 137.16 180)(effects(font(size 1 1))(justify right bottom))(uuid "b6a71e45-5d82-4046-b0c7-968765198e49"))
 (wire(pts(xy 2713.99 142.24)(xy 2711.45 142.24))(stroke(width 0)(type default))(uuid "dcb79447-b265-4abc-98ca-50e2e6067ab2"))(label "J2UV"(at 2711.45 142.24 180)(effects(font(size 1 1))(justify right bottom))(uuid "f6cdd846-8708-41ea-9731-fd839f7dd335"))
@@ -8173,7 +8035,7 @@
 (symbol(lib_id "Dog:C0603")(at 2924.81 110.49 0)(unit 1)(in_bom yes)(on_board yes)(uuid "b5fd46bb-cc5e-4768-bc07-1322ba02ca44")(property "Reference" "C141"(at 2924.81 105.22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 2924.81 107.32 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 2924.81 110.49 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 2924.81 110.49 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 2924.81 110.49 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "14f5c08b-8653-4b63-b626-2a9d3cd83c66"))(pin "2"(uuid "7c14367b-e99e-4dcd-a2e9-fde18a44cf73"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C141")(unit 1)))))
 (wire(pts(xy 2917.19 134.62)(xy 2914.65 134.62))(stroke(width 0)(type default))(uuid "3ea5381a-1bc5-4755-8b47-ee3712174e2c"))(label "NT4"(at 2914.65 134.62 180)(effects(font(size 1 1))(justify right bottom))(uuid "6933bc98-6d46-45f0-a715-343dca5894b8"))
 (wire(pts(xy 2932.43 134.62)(xy 2934.97 134.62))(stroke(width 0)(type default))(uuid "3f2b1c8f-1f7a-477a-b943-9d5abf5b30e9"))(label "VREF"(at 2934.97 134.62 0)(effects(font(size 1 1))(justify left bottom))(uuid "7fbd98a8-dff7-432c-86ed-5943e37b8d9c"))
-(symbol(lib_id "Dog:R0603")(at 2924.81 134.62 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e799f9e6-0e83-4bb9-b38d-9d26b3c03d79")(property "Reference" "R116"(at 2924.81 129.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "68k"(at 2924.81 131.45 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF6802T5E"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C23231"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "817d5e99-4faa-48fd-a20b-3216778e0a6a"))(pin "2"(uuid "03951c7b-dc52-4882-a4cf-c700b1d2d76c"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R116")(unit 1)))))
+(symbol(lib_id "Dog:R0603")(at 2924.81 134.62 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e799f9e6-0e83-4bb9-b38d-9d26b3c03d79")(property "Reference" "R116"(at 2924.81 129.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "59k"(at 2924.81 131.45 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF5902T5E"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C23085"(at 2924.81 134.62 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "817d5e99-4faa-48fd-a20b-3216778e0a6a"))(pin "2"(uuid "03951c7b-dc52-4882-a4cf-c700b1d2d76c"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R116")(unit 1)))))
 (wire(pts(xy 2917.19 149.86)(xy 2914.65 149.86))(stroke(width 0)(type default))(uuid "5a961572-47dd-432a-9993-d5d47048297b"))(label "NT4"(at 2914.65 149.86 180)(effects(font(size 1 1))(justify right bottom))(uuid "1cdd00b4-8479-4705-ab7c-26247d1eaa76"))
 (wire(pts(xy 2932.43 149.86)(xy 2934.97 149.86))(stroke(width 0)(type default))(uuid "6d361d84-8934-4fc7-9b21-7e19a37a35bc"))(label "GND"(at 2934.97 149.86 0)(effects(font(size 1 1))(justify left bottom))(uuid "d08d1bcd-d20e-4d3a-92eb-00631f771ce8"))
 (symbol(lib_id "Dog:C0603")(at 2924.81 149.86 0)(unit 1)(in_bom yes)(on_board yes)(uuid "b87b3545-4d78-4d79-bacb-6eaa0df033e5")(property "Reference" "C144"(at 2924.81 144.59 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10n 50V"(at 2924.81 146.69 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 2924.81 149.86 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603B103K500NT"(at 2924.81 149.86 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C57112"(at 2924.81 149.86 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "aecb3b3d-d4d9-4f28-a221-94167a852923"))(pin "2"(uuid "049c0a59-4531-460b-a17c-ce3404b9ba00"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C144")(unit 1)))))
@@ -8272,6 +8134,139 @@
 (wire(pts(xy 2915.92 523.24)(xy 2913.38 523.24))(stroke(width 0)(type default))(uuid "f026358e-a56a-4702-b99f-a22ceee90364"))(label "J8UV"(at 2913.38 523.24 180)(effects(font(size 1 1))(justify right bottom))(uuid "f1b67326-f0dc-4546-924c-e30082cb4a88"))
 (text "31    /    J2 and J8 undervoltage latches, supervisor reset"(at 2680 452 0)(effects(font(size 2 2))(justify left bottom))(uuid "64dccc81-2456-4d4a-b2eb-ae8f40e89134"))
 (text "PG24 holds DELAY low until BUS24 is valid and resets it whenever U4 drops out. U26 and U28 act about 0.4 s later."(at 2680 461 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "cc389cf4-5b3c-44ce-9e4c-34da22bc881e"))
+(symbol(lib_id "Dog:FAN4")(at 3136.9 71.12 0)(unit 1)(in_bom yes)(on_board yes)(uuid "b98071b6-6f30-4414-8bbf-4b9d85f65aaf")(property "Reference" "J21"(at 3136.9 57.12 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN 1"(at 3136.9 59.22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 3136.9 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "470531000"(at 3136.9 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C240840"(at 3136.9 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "ffdf3f6c-bd99-481a-9899-78b2b6306ff9"))(pin "2"(uuid "c284e254-512b-4d70-b019-3866c798a07f"))(pin "3"(uuid "d79b1cf6-dfc7-48c8-9046-ccba5d0e9f9d"))(pin "4"(uuid "4b94e7a2-ebd0-4704-9233-1544d8933961"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "J21")(unit 1)))))
+(wire(pts(xy 3125.47 63.5)(xy 3122.93 63.5))(stroke(width 0)(type default))(uuid "7d0066f4-83ae-4ba4-b776-6ebc2e418267"))(label "GND"(at 3122.93 63.5 180)(effects(font(size 1 1))(justify right bottom))(uuid "29c1c565-4f78-4633-a48a-e9aa7cedea9d"))
+(wire(pts(xy 3125.47 68.58)(xy 3122.93 68.58))(stroke(width 0)(type default))(uuid "8457dfa6-048a-4a0a-850a-2859b3c118ea"))(label "FAN1"(at 3122.93 68.58 180)(effects(font(size 1 1))(justify right bottom))(uuid "ada88f5b-8600-4c24-88c8-59bbf232d023"))
+(no_connect(at 3125.47 73.66)(uuid "b24e5347-4221-4b44-963c-56f4e0d77387"))
+(wire(pts(xy 3125.47 78.74)(xy 3122.93 78.74))(stroke(width 0)(type default))(uuid "2052fda3-8140-4679-a05e-05b85d21d9ba"))(label "PWM1"(at 3122.93 78.74 180)(effects(font(size 1 1))(justify right bottom))(uuid "50e8a9f0-d4fb-48de-aeeb-8c09813ef69d"))
+(symbol(lib_id "Dog:POT3362P")(at 3200.4 71.12 0)(unit 1)(in_bom yes)(on_board yes)(uuid "66dab5f0-b84d-432b-bf67-c17ed019b547")(property "Reference" "RV21"(at 3200.4 62.12 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 3200.4 64.22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 3200.4 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "3362P-1-103LF"(at 3200.4 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C58159"(at 3200.4 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "0b1707c2-caa8-44eb-9803-6b7a40f12e8c"))(pin "3"(uuid "6739a3ed-def0-47a4-b9d5-d8b98540b15d"))(pin "2"(uuid "6ec180d1-2e11-4436-b4e9-96e6024e8d20"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "RV21")(unit 1)))))
+(wire(pts(xy 3188.97 68.58)(xy 3186.43 68.58))(stroke(width 0)(type default))(uuid "5f0f28ec-4944-44f9-a4b1-1a0e1d2569cc"))(label "FANLO"(at 3186.43 68.58 180)(effects(font(size 1 1))(justify right bottom))(uuid "ff25013a-29d2-4979-b328-ebffade1f51c"))
+(wire(pts(xy 3188.97 73.66)(xy 3186.43 73.66))(stroke(width 0)(type default))(uuid "8947bf32-05be-4e83-bfdb-bc42cba973d0"))(label "FANHI"(at 3186.43 73.66 180)(effects(font(size 1 1))(justify right bottom))(uuid "f6e28d51-f6c2-464e-a0ae-2d537386a802"))
+(wire(pts(xy 3211.83 71.12)(xy 3214.37 71.12))(stroke(width 0)(type default))(uuid "f914deaf-40a0-426f-9675-5ed7664e40b3"))(label "DIAL1"(at 3214.37 71.12 0)(effects(font(size 1 1))(justify left bottom))(uuid "7514f727-a015-4299-9871-2db144bcdc5e"))
+(symbol(lib_id "Dog:F1206")(at 3086.1 71.12 0)(unit 1)(in_bom yes)(on_board yes)(uuid "11766438-26a7-4e2d-8778-6f88d75c5db9")(property "Reference" "F21"(at 3086.1 65.85 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1.1A PTC 16V"(at 3086.1 67.95 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 3086.1 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "BSMD1206-110-16V"(at 3086.1 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2803346"(at 3086.1 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "768d727e-67e1-4f4a-a183-24db2094c71e"))(pin "2"(uuid "3d4e14a0-fee4-4507-94bf-9969adf01152"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "F21")(unit 1)))))
+(wire(pts(xy 3078.48 71.12)(xy 3075.94 71.12))(stroke(width 0)(type default))(uuid "bfb6740c-9acd-4d01-bcb4-a612ec349b99"))(label "FAN1"(at 3075.94 71.12 180)(effects(font(size 1 1))(justify right bottom))(uuid "789d7efc-17dd-4369-be7d-5c873dd0a0fd"))
+(wire(pts(xy 3093.72 71.12)(xy 3096.26 71.12))(stroke(width 0)(type default))(uuid "34c4894d-ea31-4a8a-819d-04edaf6e5ccb"))(label "OUT2"(at 3096.26 71.12 0)(effects(font(size 1 1))(justify left bottom))(uuid "7c38ad38-851e-4627-9191-75ffae2c7e73"))
+(symbol(lib_id "Dog:FAN4")(at 3136.9 109.22 0)(unit 1)(in_bom yes)(on_board yes)(uuid "c00d2215-3e7a-49b2-a194-9b165cae4c83")(property "Reference" "J22"(at 3136.9 95.22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN 2"(at 3136.9 97.32 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 3136.9 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "470531000"(at 3136.9 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C240840"(at 3136.9 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "516311ee-9ee2-4f35-8471-c6e3b3978435"))(pin "2"(uuid "c676ed36-5c4b-4e00-a9a7-9e5ec8a35867"))(pin "3"(uuid "c58c0c4d-75bc-42e6-9796-785443056c96"))(pin "4"(uuid "fb5f9299-5354-4f00-9e88-93143045d289"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "J22")(unit 1)))))
+(wire(pts(xy 3125.47 101.6)(xy 3122.93 101.6))(stroke(width 0)(type default))(uuid "4dd220bd-03ec-48f8-9c6e-192b798bfb12"))(label "GND"(at 3122.93 101.6 180)(effects(font(size 1 1))(justify right bottom))(uuid "18c4b1fa-7d25-48ac-8569-ca7cb3aa5bef"))
+(wire(pts(xy 3125.47 106.68)(xy 3122.93 106.68))(stroke(width 0)(type default))(uuid "6414aca7-73ec-4dae-938e-ee48960b6654"))(label "FAN2"(at 3122.93 106.68 180)(effects(font(size 1 1))(justify right bottom))(uuid "ab445903-3811-4fc0-808c-5a6bafbb622c"))
+(no_connect(at 3125.47 111.76)(uuid "76bd3e10-8acf-4c9e-86ef-6a5e6cff8610"))
+(wire(pts(xy 3125.47 116.84)(xy 3122.93 116.84))(stroke(width 0)(type default))(uuid "1145e85c-4fe2-4860-b4b9-93288b053b8f"))(label "PWM2"(at 3122.93 116.84 180)(effects(font(size 1 1))(justify right bottom))(uuid "31de07b2-4d17-4597-9dd9-7ca4fc35f68d"))
+(symbol(lib_id "Dog:POT3362P")(at 3200.4 109.22 0)(unit 1)(in_bom yes)(on_board yes)(uuid "2d6ae8bd-2316-451e-8a64-03413f2844c0")(property "Reference" "RV22"(at 3200.4 100.22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 3200.4 102.32 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 3200.4 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "3362P-1-103LF"(at 3200.4 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C58159"(at 3200.4 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "9154d96f-7a4f-433d-ac59-2b32c0030a3d"))(pin "3"(uuid "12c4cf08-3dcb-4e61-a341-d8d7620da233"))(pin "2"(uuid "56499e8a-3c57-420c-9cf1-571b012bcda1"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "RV22")(unit 1)))))
+(wire(pts(xy 3188.97 106.68)(xy 3186.43 106.68))(stroke(width 0)(type default))(uuid "67052266-f5e9-4867-a089-8a472e911d63"))(label "FANLO"(at 3186.43 106.68 180)(effects(font(size 1 1))(justify right bottom))(uuid "66c58db4-cfb9-4c5a-b0d7-0b6d7c90e8a6"))
+(wire(pts(xy 3188.97 111.76)(xy 3186.43 111.76))(stroke(width 0)(type default))(uuid "d8828ee3-cae0-4f88-be86-edd0226cc1b8"))(label "FANHI"(at 3186.43 111.76 180)(effects(font(size 1 1))(justify right bottom))(uuid "43db0af4-e867-4414-964a-9402d4a5bb00"))
+(wire(pts(xy 3211.83 109.22)(xy 3214.37 109.22))(stroke(width 0)(type default))(uuid "5d6cc422-20e5-40f9-be28-586880a4ef67"))(label "DIAL2"(at 3214.37 109.22 0)(effects(font(size 1 1))(justify left bottom))(uuid "c25e3d57-dcae-4c9b-97c0-7a5237a1ff31"))
+(symbol(lib_id "Dog:F1206")(at 3086.1 109.22 0)(unit 1)(in_bom yes)(on_board yes)(uuid "205fb62d-3e59-4a28-90c2-4e25cfdd22bf")(property "Reference" "F22"(at 3086.1 103.95 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1.1A PTC 16V"(at 3086.1 106.05 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 3086.1 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "BSMD1206-110-16V"(at 3086.1 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2803346"(at 3086.1 109.22 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "dbb4fc8c-1c70-4b06-91ab-5d3aca88d7d3"))(pin "2"(uuid "080adef6-d4d3-4dba-8d25-fe8d9b7c5045"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "F22")(unit 1)))))
+(wire(pts(xy 3078.48 109.22)(xy 3075.94 109.22))(stroke(width 0)(type default))(uuid "af13b6d6-0303-4ee6-bb6e-75d3e36bf835"))(label "FAN2"(at 3075.94 109.22 180)(effects(font(size 1 1))(justify right bottom))(uuid "613ec892-ea25-4901-a51b-124598c67077"))
+(wire(pts(xy 3093.72 109.22)(xy 3096.26 109.22))(stroke(width 0)(type default))(uuid "1f7d2d88-7f5c-4cf4-92ac-4956ed322957"))(label "OUT2"(at 3096.26 109.22 0)(effects(font(size 1 1))(justify left bottom))(uuid "4d51f206-9b0b-4f68-b5f8-9b133a87ae9b"))
+(symbol(lib_id "Dog:FAN4")(at 3136.9 144.78 0)(unit 1)(in_bom yes)(on_board yes)(uuid "26314feb-b3f0-4f4e-9b86-a457e12c6760")(property "Reference" "J23"(at 3136.9 130.78 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN 3"(at 3136.9 132.88 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 3136.9 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "470531000"(at 3136.9 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C240840"(at 3136.9 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "008bc85d-eaa8-4832-833e-ecdd3b6ac11d"))(pin "2"(uuid "c61b5be9-9027-4e59-a7c6-0f1857a06247"))(pin "3"(uuid "a116dc4f-f535-4526-9bf4-eb346653187e"))(pin "4"(uuid "8a33bd1d-ae95-4f73-a95b-c43872239746"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "J23")(unit 1)))))
+(wire(pts(xy 3125.47 137.16)(xy 3122.93 137.16))(stroke(width 0)(type default))(uuid "23de5053-659e-4a76-ad5c-80f4ebf89c07"))(label "GND"(at 3122.93 137.16 180)(effects(font(size 1 1))(justify right bottom))(uuid "115b3cf9-da62-4e7b-bfd0-77a00bd67724"))
+(wire(pts(xy 3125.47 142.24)(xy 3122.93 142.24))(stroke(width 0)(type default))(uuid "03564bfa-3804-4acb-9dd1-eacd1d24cc24"))(label "FAN3"(at 3122.93 142.24 180)(effects(font(size 1 1))(justify right bottom))(uuid "522eda9e-0797-4693-be92-96be9e09ad48"))
+(no_connect(at 3125.47 147.32)(uuid "de6d666a-81f7-4619-8527-c73617c963db"))
+(wire(pts(xy 3125.47 152.4)(xy 3122.93 152.4))(stroke(width 0)(type default))(uuid "19245499-04d6-45ba-a916-197332673075"))(label "PWM3"(at 3122.93 152.4 180)(effects(font(size 1 1))(justify right bottom))(uuid "5145c603-bd38-4d94-92e9-8a6322bea144"))
+(symbol(lib_id "Dog:POT3362P")(at 3200.4 144.78 0)(unit 1)(in_bom yes)(on_board yes)(uuid "f0439630-9e4b-4bb4-b589-3fa735cd4c5c")(property "Reference" "RV23"(at 3200.4 135.78 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 3200.4 137.88 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 3200.4 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "3362P-1-103LF"(at 3200.4 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C58159"(at 3200.4 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "d00a2ebd-af7f-477d-be37-74ed864ecd12"))(pin "3"(uuid "22598c86-0ded-45c8-a723-a3e944e6fe05"))(pin "2"(uuid "db747043-b408-4189-a379-f7cf183629d0"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "RV23")(unit 1)))))
+(wire(pts(xy 3188.97 142.24)(xy 3186.43 142.24))(stroke(width 0)(type default))(uuid "ebec046c-d9f4-4476-b3b3-45a72f28c1b5"))(label "FANLO"(at 3186.43 142.24 180)(effects(font(size 1 1))(justify right bottom))(uuid "37d845f4-a6c5-42e9-9c92-d25e090c4991"))
+(wire(pts(xy 3188.97 147.32)(xy 3186.43 147.32))(stroke(width 0)(type default))(uuid "e7e2649d-9f4a-4923-852b-4a6e64957fd0"))(label "FANHI"(at 3186.43 147.32 180)(effects(font(size 1 1))(justify right bottom))(uuid "21f6637b-25c2-479a-9a61-fe4958f9b0ec"))
+(wire(pts(xy 3211.83 144.78)(xy 3214.37 144.78))(stroke(width 0)(type default))(uuid "91e63359-7a2c-4895-a488-153076e8e2cf"))(label "DIAL3"(at 3214.37 144.78 0)(effects(font(size 1 1))(justify left bottom))(uuid "1d8f141a-1fc4-4525-a7d2-ab249ef3827a"))
+(symbol(lib_id "Dog:F1206")(at 3086.1 144.78 0)(unit 1)(in_bom yes)(on_board yes)(uuid "11537687-8077-4837-91ce-f0497d22395d")(property "Reference" "F23"(at 3086.1 139.51 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1.1A PTC 16V"(at 3086.1 141.61 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 3086.1 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "BSMD1206-110-16V"(at 3086.1 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2803346"(at 3086.1 144.78 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "339ac13d-0e69-4412-b84b-3c8acd5e2796"))(pin "2"(uuid "7689252f-ce97-4ab8-9023-6d9434b84204"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "F23")(unit 1)))))
+(wire(pts(xy 3078.48 144.78)(xy 3075.94 144.78))(stroke(width 0)(type default))(uuid "19999f0c-c7e6-450a-b089-b677dfa48805"))(label "FAN3"(at 3075.94 144.78 180)(effects(font(size 1 1))(justify right bottom))(uuid "9ed729fa-5f14-47f3-ab46-8748f1b39801"))
+(wire(pts(xy 3093.72 144.78)(xy 3096.26 144.78))(stroke(width 0)(type default))(uuid "b4a63fe0-c39c-4846-b1fe-9270afdee227"))(label "OUT2"(at 3096.26 144.78 0)(effects(font(size 1 1))(justify left bottom))(uuid "1a84ff11-2e2b-4a7b-a6e3-9aed707d1621"))
+(symbol(lib_id "Dog:FAN4")(at 3136.9 182.88 0)(unit 1)(in_bom yes)(on_board yes)(uuid "5111f406-bfeb-47e3-b372-02929c6c2dfc")(property "Reference" "J24"(at 3136.9 168.88 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN 4"(at 3136.9 170.98 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 3136.9 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "470531000"(at 3136.9 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C240840"(at 3136.9 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "0b12830d-1dd0-4d07-842a-48b4bceb79d3"))(pin "2"(uuid "2ea660e9-5299-46d9-8f5c-076786a0a563"))(pin "3"(uuid "cd02a044-518a-4bb9-b2a6-64bc11d57af6"))(pin "4"(uuid "8055e0b1-899b-46b5-b12e-1ac89604d948"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "J24")(unit 1)))))
+(wire(pts(xy 3125.47 175.26)(xy 3122.93 175.26))(stroke(width 0)(type default))(uuid "3229f530-4e36-4e39-b43f-ac69e942286f"))(label "GND"(at 3122.93 175.26 180)(effects(font(size 1 1))(justify right bottom))(uuid "d55bd3ec-990e-4a00-855d-94fea2d036ab"))
+(wire(pts(xy 3125.47 180.34)(xy 3122.93 180.34))(stroke(width 0)(type default))(uuid "9f7e4555-5666-4c04-98fa-59ed8c589e77"))(label "FAN4"(at 3122.93 180.34 180)(effects(font(size 1 1))(justify right bottom))(uuid "c85cac24-5148-465a-9e64-17bb1666505c"))
+(no_connect(at 3125.47 185.42)(uuid "96d47bc7-c4d4-48e2-a710-729b9d3313c8"))
+(wire(pts(xy 3125.47 190.5)(xy 3122.93 190.5))(stroke(width 0)(type default))(uuid "d9c3e427-1443-4840-a0eb-3f265c92f8d0"))(label "PWM4"(at 3122.93 190.5 180)(effects(font(size 1 1))(justify right bottom))(uuid "2170eb4f-ab16-49da-bc8b-1c9a49ccd39e"))
+(symbol(lib_id "Dog:POT3362P")(at 3200.4 182.88 0)(unit 1)(in_bom yes)(on_board yes)(uuid "026593f5-a4ad-4a28-a507-b9f0ec4a4b59")(property "Reference" "RV24"(at 3200.4 173.88 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 3200.4 175.98 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 3200.4 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "3362P-1-103LF"(at 3200.4 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C58159"(at 3200.4 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "1208d6bd-7c66-491e-830b-50c8963956c8"))(pin "3"(uuid "c63fa2ae-7b95-45e5-bf22-07823254ca31"))(pin "2"(uuid "7c504097-2a96-4f53-bed4-41e9a8ec1782"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "RV24")(unit 1)))))
+(wire(pts(xy 3188.97 180.34)(xy 3186.43 180.34))(stroke(width 0)(type default))(uuid "dad5522b-568a-457c-adcf-1641da67b1ba"))(label "FANLO"(at 3186.43 180.34 180)(effects(font(size 1 1))(justify right bottom))(uuid "f25bd814-0050-4e55-8359-bef2433a39ea"))
+(wire(pts(xy 3188.97 185.42)(xy 3186.43 185.42))(stroke(width 0)(type default))(uuid "0cd2709d-6091-4b75-a315-cf6efd97f9da"))(label "FANHI"(at 3186.43 185.42 180)(effects(font(size 1 1))(justify right bottom))(uuid "63671b9b-3954-4809-ab52-8c8caf5b18cd"))
+(wire(pts(xy 3211.83 182.88)(xy 3214.37 182.88))(stroke(width 0)(type default))(uuid "931a1e6e-a47f-4946-9a7d-caf1e4034bc4"))(label "DIAL4"(at 3214.37 182.88 0)(effects(font(size 1 1))(justify left bottom))(uuid "dca65f40-cbc7-475c-ab53-1b9a2f5643be"))
+(symbol(lib_id "Dog:F1206")(at 3086.1 182.88 0)(unit 1)(in_bom yes)(on_board yes)(uuid "9650eaa9-c9bb-4735-ac48-c74e40d881ca")(property "Reference" "F24"(at 3086.1 177.61 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1.1A PTC 16V"(at 3086.1 179.71 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 3086.1 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "BSMD1206-110-16V"(at 3086.1 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2803346"(at 3086.1 182.88 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "eab2bdcd-6582-44d8-a993-23468d52bb88"))(pin "2"(uuid "5ef7107a-b48e-4eb8-892c-77099815a36c"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "F24")(unit 1)))))
+(wire(pts(xy 3078.48 182.88)(xy 3075.94 182.88))(stroke(width 0)(type default))(uuid "23695de8-1617-46c5-8fbc-e6fbbfa335a8"))(label "FAN4"(at 3075.94 182.88 180)(effects(font(size 1 1))(justify right bottom))(uuid "bfa292e5-0a42-4b4c-be05-46efe390f365"))
+(wire(pts(xy 3093.72 182.88)(xy 3096.26 182.88))(stroke(width 0)(type default))(uuid "2f286cb7-9335-483d-9946-ad0465a759d4"))(label "OUT2"(at 3096.26 182.88 0)(effects(font(size 1 1))(justify left bottom))(uuid "091ea5ea-7c4b-428a-8c59-eea914cd781a"))
+(symbol(lib_id "Dog:FAN4")(at 3136.9 220.98 0)(unit 1)(in_bom yes)(on_board yes)(uuid "772f16d0-16b9-4587-8522-cb892c61357f")(property "Reference" "J25"(at 3136.9 206.98 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "FAN 5"(at 3136.9 209.08 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:FAN4"(at 3136.9 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "470531000"(at 3136.9 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C240840"(at 3136.9 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "be8ac6cc-d8a7-4394-990d-f19749ec941b"))(pin "2"(uuid "a7922052-c0c7-42c0-aef9-a5ecf3979532"))(pin "3"(uuid "1804766d-5e08-4b30-b78c-2538af297482"))(pin "4"(uuid "a9c5cc45-9bf2-4048-ae52-d07a432e3fdf"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "J25")(unit 1)))))
+(wire(pts(xy 3125.47 213.36)(xy 3122.93 213.36))(stroke(width 0)(type default))(uuid "8304602f-56c7-4718-acfb-e611908c4cd8"))(label "GND"(at 3122.93 213.36 180)(effects(font(size 1 1))(justify right bottom))(uuid "e3958674-5ca1-4c5a-a27a-7a810011a3b6"))
+(wire(pts(xy 3125.47 218.44)(xy 3122.93 218.44))(stroke(width 0)(type default))(uuid "9368d252-5507-4e83-a88c-5241ea0ab4a7"))(label "FAN5"(at 3122.93 218.44 180)(effects(font(size 1 1))(justify right bottom))(uuid "547b50b7-61b3-4e97-9a76-2d022b735053"))
+(no_connect(at 3125.47 223.52)(uuid "452316bc-dd8c-4315-abe4-12716d6ffb96"))
+(wire(pts(xy 3125.47 228.6)(xy 3122.93 228.6))(stroke(width 0)(type default))(uuid "797495d2-c7d4-4799-9848-fe5f2fc4132b"))(label "PWM5"(at 3122.93 228.6 180)(effects(font(size 1 1))(justify right bottom))(uuid "0087d3c7-82ed-446b-ac00-77b563b36295"))
+(symbol(lib_id "Dog:POT3362P")(at 3200.4 220.98 0)(unit 1)(in_bom yes)(on_board yes)(uuid "3550cbc2-f94e-4f14-82f0-f1e22200ed38")(property "Reference" "RV25"(at 3200.4 211.98 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "10k"(at 3200.4 214.08 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:POT3362P"(at 3200.4 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "3362P-1-103LF"(at 3200.4 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C58159"(at 3200.4 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "112b66b4-1b0a-4602-8481-6509f28828e9"))(pin "3"(uuid "68e358a4-f046-45ce-aa86-3b5f57e7c713"))(pin "2"(uuid "e3f81b9f-e002-46fe-9f81-6ced3c9888ac"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "RV25")(unit 1)))))
+(wire(pts(xy 3188.97 218.44)(xy 3186.43 218.44))(stroke(width 0)(type default))(uuid "b29803c2-289e-4fd8-802b-836676f28de4"))(label "FANLO"(at 3186.43 218.44 180)(effects(font(size 1 1))(justify right bottom))(uuid "2a4f97de-4729-48ac-b5ee-f830dfe9c764"))
+(wire(pts(xy 3188.97 223.52)(xy 3186.43 223.52))(stroke(width 0)(type default))(uuid "23f9a7fb-da28-4dd1-a709-12fafb265494"))(label "FANHI"(at 3186.43 223.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "a786b158-b62a-4755-8d09-fae1efa830dd"))
+(wire(pts(xy 3211.83 220.98)(xy 3214.37 220.98))(stroke(width 0)(type default))(uuid "10994a56-4137-43f9-81db-de185e88e6a8"))(label "DIAL5"(at 3214.37 220.98 0)(effects(font(size 1 1))(justify left bottom))(uuid "37fdf8cd-53f5-4616-9a8d-8fbf3d2daf33"))
+(symbol(lib_id "Dog:F1206")(at 3086.1 220.98 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e2154d20-3aa4-4e3f-a02c-9add6678d726")(property "Reference" "F25"(at 3086.1 215.71 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1.1A PTC 16V"(at 3086.1 217.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:F1206"(at 3086.1 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "BSMD1206-110-16V"(at 3086.1 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2803346"(at 3086.1 220.98 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "5606a4d7-b15d-4629-b87d-3038c679a39a"))(pin "2"(uuid "3367d244-b5ba-430f-bbad-126217b5f13e"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "F25")(unit 1)))))
+(wire(pts(xy 3078.48 220.98)(xy 3075.94 220.98))(stroke(width 0)(type default))(uuid "6b3a7b66-3104-449d-92af-1eca7774431d"))(label "FAN5"(at 3075.94 220.98 180)(effects(font(size 1 1))(justify right bottom))(uuid "5e29399c-d1d3-4db9-9986-cb6336da884c"))
+(wire(pts(xy 3093.72 220.98)(xy 3096.26 220.98))(stroke(width 0)(type default))(uuid "819df553-f704-4aed-8da6-d9bec0ed733f"))(label "OUT2"(at 3096.26 220.98 0)(effects(font(size 1 1))(justify left bottom))(uuid "ed158c8b-2e1b-4790-ba3c-38eaf9a96176"))
+(symbol(lib_id "Dog:SO14")(at 3111.5 299.72 0)(unit 1)(in_bom yes)(on_board yes)(uuid "16e421f1-d508-4b90-9bb0-2f0c6cc13378")(property "Reference" "U30"(at 3111.5 277.72 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "LM339B"(at 3111.5 279.82 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SO14"(at 3111.5 299.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "LM339BIDR"(at 3111.5 299.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C22416291"(at 3111.5 299.72 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "7be302b0-02c9-4455-a072-40f04ce02fe8"))(pin "2"(uuid "121f8fd2-bb7e-460f-89a7-abd4b6832c49"))(pin "3"(uuid "c1514848-8d63-4a3c-baaf-92308101721a"))(pin "4"(uuid "25c3dc9c-d5ac-47c1-ae26-b39d3dffb5bd"))(pin "5"(uuid "b53d48fd-df82-48cb-a028-978bb3d1a4cb"))(pin "6"(uuid "bff2e043-57d6-43df-9045-bee7bd6d248b"))(pin "7"(uuid "3525c9bb-0bc5-4b29-a803-1dd324d1bea4"))(pin "8"(uuid "f1d23445-6808-43b6-b33f-197d1b6f1861"))(pin "9"(uuid "bf73c586-2839-4991-b86b-acd3338c80f5"))(pin "10"(uuid "87141188-2a91-44ef-a506-927a0feb032a"))(pin "11"(uuid "5dac91f6-6010-4b1a-bca3-3d4ef99372dd"))(pin "12"(uuid "c77084fc-57d5-46b9-b64b-65b843fd7210"))(pin "13"(uuid "83b81995-af5d-4f02-a1f1-8df3e26b3d8b"))(pin "14"(uuid "190d00e6-3a32-4a01-acdf-763a45b7e02e"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "U30")(unit 1)))))
+(wire(pts(xy 3094.99 284.48)(xy 3092.45 284.48))(stroke(width 0)(type default))(uuid "e0d1d0e3-e88f-4048-b3a1-c989a9a9cecf"))(label "PWM2"(at 3092.45 284.48 180)(effects(font(size 1 1))(justify right bottom))(uuid "327c7370-2f09-4f21-9669-e3a0ca1514f4"))
+(wire(pts(xy 3094.99 289.56)(xy 3092.45 289.56))(stroke(width 0)(type default))(uuid "14fe2a90-6716-4a4b-ac60-bdeb7f860342"))(label "PWM3"(at 3092.45 289.56 180)(effects(font(size 1 1))(justify right bottom))(uuid "80b43c54-4c4a-4fc8-b24d-e81cb9fe8f32"))
+(wire(pts(xy 3094.99 294.64)(xy 3092.45 294.64))(stroke(width 0)(type default))(uuid "2d3b332b-afc6-4cf6-9414-6da519af5c6e"))(label "OUT2"(at 3092.45 294.64 180)(effects(font(size 1 1))(justify right bottom))(uuid "f295629e-793d-4d83-99fb-33347d838bf9"))
+(wire(pts(xy 3094.99 299.72)(xy 3092.45 299.72))(stroke(width 0)(type default))(uuid "0ae085b6-7d3c-4e58-9428-41a29977aeaf"))(label "FANTRI"(at 3092.45 299.72 180)(effects(font(size 1 1))(justify right bottom))(uuid "902272fd-501d-4f02-b931-7b0431603913"))
+(wire(pts(xy 3094.99 304.8)(xy 3092.45 304.8))(stroke(width 0)(type default))(uuid "ff06dd1a-a5dd-4159-9772-f66743c50d79"))(label "DIAL3"(at 3092.45 304.8 180)(effects(font(size 1 1))(justify right bottom))(uuid "c74fb6aa-bd77-4095-a5f6-909c07684d0a"))
+(wire(pts(xy 3094.99 309.88)(xy 3092.45 309.88))(stroke(width 0)(type default))(uuid "9e73619a-3bb0-4b1a-88c9-e3dd519cf83f"))(label "FANTRI"(at 3092.45 309.88 180)(effects(font(size 1 1))(justify right bottom))(uuid "e5bf39d6-5d0d-4b58-afe8-28435b5bb0fb"))
+(wire(pts(xy 3094.99 314.96)(xy 3092.45 314.96))(stroke(width 0)(type default))(uuid "9941fe29-ce9a-4e75-8c11-a4f03158deca"))(label "DIAL2"(at 3092.45 314.96 180)(effects(font(size 1 1))(justify right bottom))(uuid "b2326252-2cc6-4322-9101-204f18387190"))
+(wire(pts(xy 3128.01 284.48)(xy 3130.55 284.48))(stroke(width 0)(type default))(uuid "2fdf1355-6a6d-4f22-a825-0e059a208ff7"))(label "FANTRI"(at 3130.55 284.48 0)(effects(font(size 1 1))(justify left bottom))(uuid "999a98d3-4aac-4ae1-832c-f23e1667a5b1"))
+(wire(pts(xy 3128.01 289.56)(xy 3130.55 289.56))(stroke(width 0)(type default))(uuid "1849f720-0dbe-4542-9a45-84571497ffa5"))(label "DIAL1"(at 3130.55 289.56 0)(effects(font(size 1 1))(justify left bottom))(uuid "841cfa31-8d10-4a14-ae4a-195682362359"))
+(wire(pts(xy 3128.01 294.64)(xy 3130.55 294.64))(stroke(width 0)(type default))(uuid "e330bc1b-5d31-4302-bf65-cf71f1e3c502"))(label "FANTRI"(at 3130.55 294.64 0)(effects(font(size 1 1))(justify left bottom))(uuid "fdd790ff-bbc3-44ed-a310-c5c9d5a1de4d"))
+(wire(pts(xy 3128.01 299.72)(xy 3130.55 299.72))(stroke(width 0)(type default))(uuid "54b2d623-5826-4dba-8082-c26d673803ad"))(label "DIAL4"(at 3130.55 299.72 0)(effects(font(size 1 1))(justify left bottom))(uuid "c53efc52-e3fd-47f8-9d08-e557f45d05ca"))
+(wire(pts(xy 3128.01 304.8)(xy 3130.55 304.8))(stroke(width 0)(type default))(uuid "4c5ad9a9-b9b5-46e7-8b49-3362dc0f9e01"))(label "GND"(at 3130.55 304.8 0)(effects(font(size 1 1))(justify left bottom))(uuid "b63a6168-fca4-4f32-a0c2-d7bd50cf0770"))
+(wire(pts(xy 3128.01 309.88)(xy 3130.55 309.88))(stroke(width 0)(type default))(uuid "1811fa6d-160c-4923-85cb-3bbc3dc4d872"))(label "PWM4"(at 3130.55 309.88 0)(effects(font(size 1 1))(justify left bottom))(uuid "fb4fff80-54a2-4b1c-9ee8-676e10d3493c"))
+(wire(pts(xy 3128.01 314.96)(xy 3130.55 314.96))(stroke(width 0)(type default))(uuid "205659fc-6d87-4b35-92c5-e6475d3b41b0"))(label "PWM1"(at 3130.55 314.96 0)(effects(font(size 1 1))(justify left bottom))(uuid "2722f4bc-ece3-4753-930c-8fd3d2bd464f"))
+(symbol(lib_id "Dog:DBV5B")(at 3187.7 289.56 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e918a3d3-edf4-4eb4-bd20-ed1c75c26917")(property "Reference" "U31"(at 3187.7 271.56 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "TL331B"(at 3187.7 273.66 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:DBV5B"(at 3187.7 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "TL331BIDBVR"(at 3187.7 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2877827"(at 3187.7 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "def4de8b-eb40-46a9-9132-af83466ac8f6"))(pin "2"(uuid "12c4fff8-f830-4e91-85cd-2593040c8b07"))(pin "3"(uuid "7369e97a-b562-4684-a76a-b84b1acf89d5"))(pin "4"(uuid "116dffae-288b-458c-a413-8fd361b6bf97"))(pin "5"(uuid "73f38116-4e90-4f1d-b073-143270c1afc6"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "U31")(unit 1)))))
+(wire(pts(xy 3171.19 284.48)(xy 3168.65 284.48))(stroke(width 0)(type default))(uuid "180f01eb-8166-45fe-9c32-0b98ab3c54bc"))(label "FANTRI"(at 3168.65 284.48 180)(effects(font(size 1 1))(justify right bottom))(uuid "63d9730d-4481-40d9-a81d-259823eea6d9"))
+(wire(pts(xy 3171.19 289.56)(xy 3168.65 289.56))(stroke(width 0)(type default))(uuid "fa0929e4-a972-4106-97cd-1716373a6e73"))(label "GND"(at 3168.65 289.56 180)(effects(font(size 1 1))(justify right bottom))(uuid "64cffb67-1f2d-4442-8bbf-65f351c996e4"))
+(wire(pts(xy 3171.19 294.64)(xy 3168.65 294.64))(stroke(width 0)(type default))(uuid "010d1d16-fa40-416f-b3e1-df5af454dfc8"))(label "FANREF"(at 3168.65 294.64 180)(effects(font(size 1 1))(justify right bottom))(uuid "d2a09d90-37e4-48d9-93a8-68df837a9102"))
+(wire(pts(xy 3204.21 284.48)(xy 3206.75 284.48))(stroke(width 0)(type default))(uuid "895deb28-5687-436b-8902-84bbc0030e42"))(label "FANOSC"(at 3206.75 284.48 0)(effects(font(size 1 1))(justify left bottom))(uuid "019d0635-aa86-4497-85d9-b985cc597760"))
+(wire(pts(xy 3204.21 289.56)(xy 3206.75 289.56))(stroke(width 0)(type default))(uuid "cfe7ebc0-93ac-494e-9c7b-b534bf316980"))(label "OUT2"(at 3206.75 289.56 0)(effects(font(size 1 1))(justify left bottom))(uuid "91aa7f6c-1ef7-4888-af82-9df9af063aea"))
+(symbol(lib_id "Dog:DBV5B")(at 3263.9 289.56 0)(unit 1)(in_bom yes)(on_board yes)(uuid "5fc7b997-76e4-4df9-b8e1-507e9f9d9844")(property "Reference" "U32"(at 3263.9 271.56 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "TL331B"(at 3263.9 273.66 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:DBV5B"(at 3263.9 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "TL331BIDBVR"(at 3263.9 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C2877827"(at 3263.9 289.56 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "7c63bd0c-2f5f-425d-b92d-6cba9efffe69"))(pin "2"(uuid "445a9e65-a5c6-4810-9628-f9aa73ab2376"))(pin "3"(uuid "158ba585-7133-4727-ad87-435a3a6a1151"))(pin "4"(uuid "48d098c7-aaa5-4231-b7d7-7d9b6da79716"))(pin "5"(uuid "e7a9a37a-63d5-45c3-aaeb-3e7d95d3fb20"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "U32")(unit 1)))))
+(wire(pts(xy 3247.39 284.48)(xy 3244.85 284.48))(stroke(width 0)(type default))(uuid "6ca47dc3-faec-4da0-a278-fc6afc61a1ec"))(label "FANTRI"(at 3244.85 284.48 180)(effects(font(size 1 1))(justify right bottom))(uuid "d5794436-4f1c-4010-a70f-4a8f076aae38"))
+(wire(pts(xy 3247.39 289.56)(xy 3244.85 289.56))(stroke(width 0)(type default))(uuid "cf4f2462-1f91-40fb-8705-9329f7250070"))(label "GND"(at 3244.85 289.56 180)(effects(font(size 1 1))(justify right bottom))(uuid "77b09ead-c9dd-4e3c-8a15-f66256c02be4"))
+(wire(pts(xy 3247.39 294.64)(xy 3244.85 294.64))(stroke(width 0)(type default))(uuid "6bd7010c-08e6-4fab-9e0b-d67d5663ed12"))(label "DIAL5"(at 3244.85 294.64 180)(effects(font(size 1 1))(justify right bottom))(uuid "bee68ffa-65c0-4fdd-b817-a179699d4ea0"))
+(wire(pts(xy 3280.41 284.48)(xy 3282.95 284.48))(stroke(width 0)(type default))(uuid "edd49862-583f-4615-b370-25311fe04f5c"))(label "PWM5"(at 3282.95 284.48 0)(effects(font(size 1 1))(justify left bottom))(uuid "3e1f3154-062b-4996-adfd-25f95d00d2bf"))
+(wire(pts(xy 3280.41 289.56)(xy 3282.95 289.56))(stroke(width 0)(type default))(uuid "1d98d5de-27e1-45a1-91be-3cb7f4252cff"))(label "OUT2"(at 3282.95 289.56 0)(effects(font(size 1 1))(justify left bottom))(uuid "d6253348-be4a-4535-8910-843987d91dfe"))
+(symbol(lib_id "Dog:R0603")(at 3086.1 350.52 0)(unit 1)(in_bom yes)(on_board yes)(uuid "64492d3a-259b-4807-9583-ec29bdb429c0")(property "Reference" "R132"(at 3086.1 345.25 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "33k"(at 3086.1 347.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3086.1 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF3302T5E"(at 3086.1 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C4216"(at 3086.1 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "138a4660-b8df-442e-b06f-f3156cc3c4b7"))(pin "2"(uuid "6b9352c6-e31b-4ad7-9682-09b08b263aee"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R132")(unit 1)))))
+(wire(pts(xy 3078.48 350.52)(xy 3075.94 350.52))(stroke(width 0)(type default))(uuid "4aec3a98-22b9-4f14-9294-ca3b43d5a6c6"))(label "OUT2"(at 3075.94 350.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "6591d8ce-7950-420c-a559-131d1db1a504"))
+(wire(pts(xy 3093.72 350.52)(xy 3096.26 350.52))(stroke(width 0)(type default))(uuid "1315ad63-9d97-47c9-b112-1b3449cbf7da"))(label "FANREF"(at 3096.26 350.52 0)(effects(font(size 1 1))(justify left bottom))(uuid "ce99a9dd-de0c-4a3b-b7f0-3355bcffc734"))
+(symbol(lib_id "Dog:R0603")(at 3141.98 350.52 0)(unit 1)(in_bom yes)(on_board yes)(uuid "dbb45f44-668e-4b9d-a739-c81438eef2e9")(property "Reference" "R133"(at 3141.98 345.25 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "33k"(at 3141.98 347.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3141.98 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF3302T5E"(at 3141.98 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C4216"(at 3141.98 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "a46a89da-997f-48b0-98d2-dc27ee01d7a3"))(pin "2"(uuid "08ca1b2f-8a3b-4150-b417-047e6359708c"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R133")(unit 1)))))
+(wire(pts(xy 3134.36 350.52)(xy 3131.82 350.52))(stroke(width 0)(type default))(uuid "4863a906-bae9-41fa-8ece-33f3d8b3315d"))(label "GND"(at 3131.82 350.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "a5b2a2fc-f42b-49b3-af80-e5a2d04cdc71"))
+(wire(pts(xy 3149.6 350.52)(xy 3152.14 350.52))(stroke(width 0)(type default))(uuid "0595e9e3-90f7-4131-a8e4-9b3766b13a99"))(label "FANREF"(at 3152.14 350.52 0)(effects(font(size 1 1))(justify left bottom))(uuid "1c671b3b-56d4-43aa-aac2-9159aed9f4e1"))
+(symbol(lib_id "Dog:R0603")(at 3197.86 350.52 0)(unit 1)(in_bom yes)(on_board yes)(uuid "d9421758-c478-4f9e-963c-ca6865f2b488")(property "Reference" "R134"(at 3197.86 345.25 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "33k"(at 3197.86 347.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3197.86 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF3302T5E"(at 3197.86 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C4216"(at 3197.86 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "ffea553e-df57-4711-a9a7-7ab3d7697358"))(pin "2"(uuid "7787ad9e-feef-4e68-a7c3-84b4dda24823"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R134")(unit 1)))))
+(wire(pts(xy 3190.24 350.52)(xy 3187.7 350.52))(stroke(width 0)(type default))(uuid "258a1cb4-ea0f-4c83-98ca-09951f68552e"))(label "FANOSC"(at 3187.7 350.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "b23b5556-cd72-4db3-8ced-d9011be2afee"))
+(wire(pts(xy 3205.48 350.52)(xy 3208.02 350.52))(stroke(width 0)(type default))(uuid "50dee002-be31-4038-a3c3-aed688e8cc3a"))(label "FANREF"(at 3208.02 350.52 0)(effects(font(size 1 1))(justify left bottom))(uuid "7aec2cd7-eb84-4894-9fa8-1cc0ec667eb9"))
+(symbol(lib_id "Dog:R0603")(at 3253.74 350.52 0)(unit 1)(in_bom yes)(on_board yes)(uuid "8b83af76-2d25-4e9e-bfe5-8b1b7c1a68ec")(property "Reference" "R135"(at 3253.74 345.25 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "4.7k"(at 3253.74 347.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3253.74 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF4701T5E"(at 3253.74 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C23162"(at 3253.74 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "7d2efb09-9e7a-46e3-a8fc-0d6e51b60a37"))(pin "2"(uuid "0e54ac09-1456-4d58-b920-862905b151d8"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R135")(unit 1)))))
+(wire(pts(xy 3246.12 350.52)(xy 3243.58 350.52))(stroke(width 0)(type default))(uuid "2c06ffac-6c2e-460b-875a-bf218282a388"))(label "FANOSC"(at 3243.58 350.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "29c090a0-5d0d-4c93-8563-9080229c2506"))
+(wire(pts(xy 3261.36 350.52)(xy 3263.9 350.52))(stroke(width 0)(type default))(uuid "e84b672b-2b59-488a-a943-0ddc28ecc722"))(label "OUT2"(at 3263.9 350.52 0)(effects(font(size 1 1))(justify left bottom))(uuid "b3acdfb7-beb4-48c5-a38c-375f8c4720d9"))
+(symbol(lib_id "Dog:R0603")(at 3309.62 350.52 0)(unit 1)(in_bom yes)(on_board yes)(uuid "af77c04a-5de5-4c95-8de5-feee66a3f2a2")(property "Reference" "R136"(at 3309.62 345.25 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "26.1k"(at 3309.62 347.35 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3309.62 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF2612T5E"(at 3309.62 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C23356"(at 3309.62 350.52 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "299b0988-c36a-45f0-bfd3-ff9b8b6343d0"))(pin "2"(uuid "df96e58e-7fc9-4122-92f2-487d155259af"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R136")(unit 1)))))
+(wire(pts(xy 3302 350.52)(xy 3299.46 350.52))(stroke(width 0)(type default))(uuid "9949f87d-3863-4889-a033-08cfc5f9cf00"))(label "FANTRI"(at 3299.46 350.52 180)(effects(font(size 1 1))(justify right bottom))(uuid "a2179418-ab0e-43a3-90e3-c05ded1540be"))
+(wire(pts(xy 3317.24 350.52)(xy 3319.78 350.52))(stroke(width 0)(type default))(uuid "c0040f7f-0cdf-40d8-88ae-ccb3691b5959"))(label "FANOSC"(at 3319.78 350.52 0)(effects(font(size 1 1))(justify left bottom))(uuid "5f1ea1a1-9516-400a-9ddb-f850aeaa798c"))
+(symbol(lib_id "Dog:R0603")(at 3086.1 368.3 0)(unit 1)(in_bom yes)(on_board yes)(uuid "384c7641-9acd-4e40-95e9-ac79160f3f73")(property "Reference" "R137"(at 3086.1 363.03 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "2.2k"(at 3086.1 365.13 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3086.1 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF2201T5E"(at 3086.1 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C4190"(at 3086.1 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "bb150388-21fb-4561-b639-709d273530d9"))(pin "2"(uuid "884de95d-6e6d-4bff-8b28-62b851278036"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R137")(unit 1)))))
+(wire(pts(xy 3078.48 368.3)(xy 3075.94 368.3))(stroke(width 0)(type default))(uuid "6ba8c570-6450-406f-af3d-4ddbd0e71be8"))(label "OUT2"(at 3075.94 368.3 180)(effects(font(size 1 1))(justify right bottom))(uuid "37dad395-f3a7-477d-93d2-bfb8256d9912"))
+(wire(pts(xy 3093.72 368.3)(xy 3096.26 368.3))(stroke(width 0)(type default))(uuid "fdab7a05-ff23-4749-92fa-d47510802698"))(label "FANHI"(at 3096.26 368.3 0)(effects(font(size 1 1))(justify left bottom))(uuid "7a81b6df-b994-456e-9c6b-d6b22e19cbef"))
+(symbol(lib_id "Dog:R0603")(at 3141.98 368.3 0)(unit 1)(in_bom yes)(on_board yes)(uuid "efbef8e6-a3d2-46a8-a31e-5b96f9683eb4")(property "Reference" "R138"(at 3141.98 363.03 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "3k"(at 3141.98 365.13 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 3141.98 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "0603WAF3001T5E"(at 3141.98 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C4211"(at 3141.98 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "e15790a2-4698-4d43-b529-1a02f55b83ef"))(pin "2"(uuid "03e372b8-612f-4ab0-ba98-419a69575e49"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "R138")(unit 1)))))
+(wire(pts(xy 3134.36 368.3)(xy 3131.82 368.3))(stroke(width 0)(type default))(uuid "586deecf-af7f-4f99-b028-4f983d5c310e"))(label "GND"(at 3131.82 368.3 180)(effects(font(size 1 1))(justify right bottom))(uuid "aec896a9-c749-487d-a95b-bbb5f4c8750f"))
+(wire(pts(xy 3149.6 368.3)(xy 3152.14 368.3))(stroke(width 0)(type default))(uuid "3254b0f8-c039-40b2-bf14-fd399ea35bbe"))(label "FANLO"(at 3152.14 368.3 0)(effects(font(size 1 1))(justify left bottom))(uuid "b741b2d9-54a5-4e60-89a0-8e02ccc912bf"))
+(symbol(lib_id "Dog:C0603")(at 3197.86 368.3 0)(unit 1)(in_bom yes)(on_board yes)(uuid "fde34e33-d558-4dd9-b786-a3357beed983")(property "Reference" "C153"(at 3197.86 363.03 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "1n 50V C0G"(at 3197.86 365.13 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3197.86 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CL10C102JB8NNNC"(at 3197.86 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C163508"(at 3197.86 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "c8618dcb-ea28-4682-9745-98c62789b9da"))(pin "2"(uuid "70ee060f-f22a-475d-b1dc-ed58c6077907"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C153")(unit 1)))))
+(wire(pts(xy 3190.24 368.3)(xy 3187.7 368.3))(stroke(width 0)(type default))(uuid "c4295e18-6647-4923-8626-4fce96bef014"))(label "FANTRI"(at 3187.7 368.3 180)(effects(font(size 1 1))(justify right bottom))(uuid "41f82cc4-99a6-4f0a-9923-827a9fe433a7"))
+(wire(pts(xy 3205.48 368.3)(xy 3208.02 368.3))(stroke(width 0)(type default))(uuid "a537807e-c34c-4713-8107-b97ac7515ad2"))(label "GND"(at 3208.02 368.3 0)(effects(font(size 1 1))(justify left bottom))(uuid "4722b717-90e2-4d73-a548-944151b94c8b"))
+(symbol(lib_id "Dog:C0603")(at 3253.74 368.3 0)(unit 1)(in_bom yes)(on_board yes)(uuid "05ae26d1-abfd-4d4f-b8d7-d7f0d719ebbf")(property "Reference" "C154"(at 3253.74 363.03 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 3253.74 365.13 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3253.74 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 3253.74 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 3253.74 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "d6203ec6-e9a0-4e87-ba06-6c68b34e3dd9"))(pin "2"(uuid "c2044dd4-3ad9-4703-a4db-0bdff4dd08b1"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C154")(unit 1)))))
+(wire(pts(xy 3246.12 368.3)(xy 3243.58 368.3))(stroke(width 0)(type default))(uuid "982adcdc-dd3b-4219-a41c-00f04f159fac"))(label "OUT2"(at 3243.58 368.3 180)(effects(font(size 1 1))(justify right bottom))(uuid "e596f3b6-c26a-46fe-b96b-8aa57797c8fb"))
+(wire(pts(xy 3261.36 368.3)(xy 3263.9 368.3))(stroke(width 0)(type default))(uuid "43795acc-7921-4ab5-a1de-72f6d36791c5"))(label "GND"(at 3263.9 368.3 0)(effects(font(size 1 1))(justify left bottom))(uuid "ec01d703-9628-4de3-b4bd-8971e2ba6cbe"))
+(symbol(lib_id "Dog:C0603")(at 3309.62 368.3 0)(unit 1)(in_bom yes)(on_board yes)(uuid "19c4957b-0412-4729-a1b1-e7a832f75aa3")(property "Reference" "C155"(at 3309.62 363.03 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 3309.62 365.13 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3309.62 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 3309.62 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 3309.62 368.3 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "07423329-34a8-4866-97d9-9eba52a1f63b"))(pin "2"(uuid "ff86737e-67ed-429c-9f1d-c71783cac968"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C155")(unit 1)))))
+(wire(pts(xy 3302 368.3)(xy 3299.46 368.3))(stroke(width 0)(type default))(uuid "2101b69c-8efb-486d-8228-2be68f3e69c0"))(label "OUT2"(at 3299.46 368.3 180)(effects(font(size 1 1))(justify right bottom))(uuid "efb01238-66ea-48f6-8e68-a71a3ab80fe3"))
+(wire(pts(xy 3317.24 368.3)(xy 3319.78 368.3))(stroke(width 0)(type default))(uuid "bbf096b3-7893-47ea-a791-76c453e89f53"))(label "GND"(at 3319.78 368.3 0)(effects(font(size 1 1))(justify left bottom))(uuid "e5a75807-57a9-46ee-b9f6-69bae67173d2"))
+(symbol(lib_id "Dog:C0603")(at 3086.1 386.08 0)(unit 1)(in_bom yes)(on_board yes)(uuid "3fff35fa-80ca-49e9-89e3-df23ee09b2ee")(property "Reference" "C156"(at 3086.1 380.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 3086.1 382.91 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3086.1 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 3086.1 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 3086.1 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "628ce143-6edb-4a88-bbdb-f0e8233175e0"))(pin "2"(uuid "97368d05-9356-484b-8991-c070db66c741"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C156")(unit 1)))))
+(wire(pts(xy 3078.48 386.08)(xy 3075.94 386.08))(stroke(width 0)(type default))(uuid "503ff9bc-7942-4ce6-9099-4f11dddf5f96"))(label "FANHI"(at 3075.94 386.08 180)(effects(font(size 1 1))(justify right bottom))(uuid "dabb6e5b-ab0e-48b8-96c6-6e5ea1d51a78"))
+(wire(pts(xy 3093.72 386.08)(xy 3096.26 386.08))(stroke(width 0)(type default))(uuid "89a78d26-d695-468b-9d55-823f537a9f9e"))(label "GND"(at 3096.26 386.08 0)(effects(font(size 1 1))(justify left bottom))(uuid "46e107b7-c2cc-4c5e-b06b-95e86aec96dd"))
+(symbol(lib_id "Dog:C0603")(at 3141.98 386.08 0)(unit 1)(in_bom yes)(on_board yes)(uuid "c73e0872-8b36-4fa6-a9c5-cb1640315151")(property "Reference" "C157"(at 3141.98 380.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 3141.98 382.91 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3141.98 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 3141.98 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 3141.98 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "e65331dc-033b-49fa-9aad-b2a32ac75f31"))(pin "2"(uuid "e9497ef2-0608-4d0e-82f6-1e352343ab86"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C157")(unit 1)))))
+(wire(pts(xy 3134.36 386.08)(xy 3131.82 386.08))(stroke(width 0)(type default))(uuid "11c756d6-cd2e-4fc2-86bd-19321cdcd701"))(label "FANLO"(at 3131.82 386.08 180)(effects(font(size 1 1))(justify right bottom))(uuid "fe0afcd4-12c4-4765-beb9-54756e111696"))
+(wire(pts(xy 3149.6 386.08)(xy 3152.14 386.08))(stroke(width 0)(type default))(uuid "33e7776e-5116-4a7a-9bf4-33ded8f2e869"))(label "GND"(at 3152.14 386.08 0)(effects(font(size 1 1))(justify left bottom))(uuid "40dc1ce1-789c-4578-a7f8-ed5e22a6af29"))
+(symbol(lib_id "Dog:C0603")(at 3197.86 386.08 0)(unit 1)(in_bom yes)(on_board yes)(uuid "a74ac761-f639-496e-928b-a2188e58c8de")(property "Reference" "C158"(at 3197.86 380.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "100n 50V"(at 3197.86 382.91 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 3197.86 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CC0603KRX7R9BB104"(at 3197.86 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C14663"(at 3197.86 386.08 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "bfacc1a6-c88f-4dca-a010-30ab29165e5a"))(pin "2"(uuid "9d674f30-bd72-4807-92fd-988e4f6ac024"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C158")(unit 1)))))
+(wire(pts(xy 3190.24 386.08)(xy 3187.7 386.08))(stroke(width 0)(type default))(uuid "ccbd6aff-10ad-41ab-92a8-52e942c7e96d"))(label "OUT2"(at 3187.7 386.08 180)(effects(font(size 1 1))(justify right bottom))(uuid "18fae3c4-fa98-42f8-8b36-bfc0ecfdb936"))
+(wire(pts(xy 3205.48 386.08)(xy 3208.02 386.08))(stroke(width 0)(type default))(uuid "7f99f34e-f217-4402-9b89-21fbefa8f94a"))(label "GND"(at 3208.02 386.08 0)(effects(font(size 1 1))(justify left bottom))(uuid "44e148ac-e437-483d-a1b0-ffa897a51df6"))
+(text "32    /    Five 4-pin fan ports on the 12 V output, one speed dial each"(at 3050 32 0)(effects(font(size 2 2))(justify left bottom))(uuid "eb27387d-dd42-4d05-a0e3-e89538575a40"))
+(text "OUT2 feeds J21 to J25 through F21 to F25. Pin 1 GND, 2 12 V, 3 tachometer (not used), 4 speed signal. 3-pin fans run at full speed."(at 3050 41 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "fd628958-de53-460f-a541-b826b015afff"))
+(text "U31 makes a triangle wave near 25 kHz. U30 and U32 compare it with each dial. Clockwise is faster, about 28 to 100 percent duty."(at 3050 262 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "98edf332-57ce-4211-ad71-80f5815d6d1a"))
+(text "Speed outputs are open collector. A missing signal lets a 4-pin fan run at full speed. Limit each fan to 0.5 A running."(at 3050 270 0)(effects(font(size 1.5 1.5))(justify left bottom))(uuid "72cac85c-0a52-4d1d-afb0-6e5aa62a8bea"))
+	(symbol(lib_id "Dog:C0603")(at 233.68 71.12 0)(unit 1)(in_bom yes)(on_board yes)(uuid "1d0a57be-3d55-480b-93c3-6f0f62f8e63e")(property "Reference" "C159"(at 233.68 65.85 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "47n 50V"(at 233.68 67.95 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 233.68 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "MPN" "CL10B473KB8NNNC"(at 233.68 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "LCSC" "C1622"(at 233.68 71.12 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(pin "1"(uuid "c98c2481-9ec2-444b-b9c5-516a718b5cca"))(pin "2"(uuid "1681e6fb-f88c-46d4-ba99-bef799816212"))(instances(project "PowerSupply"(path "/ff8d70bf-d800-45cb-ba01-bc9388b132ea"(reference "C159")(unit 1)))))
+(wire(pts(xy 226.06 71.12)(xy 223.52 71.12))(stroke(width 0)(type default))(uuid "3bdd3d35-2914-46b3-a378-7c877d4c759f"))(label "GATE"(at 223.52 71.12 180)(effects(font(size 1 1))(justify right bottom))(uuid "e82a84f3-a01c-47d6-8e83-b1ea77b2ae7e"))
+(wire(pts(xy 241.3 71.12)(xy 243.84 71.12))(stroke(width 0)(type default))(uuid "59c0e073-c035-4712-8202-87ff0828cae9"))(label "PRE24"(at 243.84 71.12 0)(effects(font(size 1 1))(justify left bottom))(uuid "0ef64f7e-a855-4f77-b5ab-4b17fc16ea0a"))
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -1,0 +1,3 @@
+setting,limiter_nominal_A,breaker_pair_nominal_A,lowest_A,p1_A,highest_A,carries_5A_pct,carries_3A_pct,limiter_acts_first_pct
+B1.18 412 / 1050,3.607,6.35,3.285,3.313,3.934,0.0,100.0,100.0
+B1.19 249 / 953,5.968,6.997,5.12,5.433,6.507,100.0,100.0,81.8

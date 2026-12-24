@@ -1,0 +1,30 @@
+* buck high side turn on
+L1 vd n1 0.682n
+L2 vd n2 1.614n
+L3 vd n3 2.412n
+K12 L1 L2 0.5204136631523085
+K13 L1 L3 0.4140127176764792
+K23 L2 L3 0.7708835834258454
+R1 n1 m1 0.015
+C1 m1 0 80n IC=24
+R2 n2 m2 4m
+C2 m2 0 5.5u IC=24
+R3 n3 m3 4m
+C3 m3 0 5.5u IC=24
+Lp vd vhs 0.3n
+Rp vd vhs 60
+Vb bst sw 5
+Vg gg sw PULSE(0 5 20n 1n 1n 300n 2u)
+Rg gg gi 4
+MH vhs gi sw sw NH
+.model NH NMOS(LEVEL=1 VTO=1.2 KP=10 LAMBDA=0.01)
+Cgs gi sw 450p
+Cgd vhs gi 35p
+Cds vhs sw 240.0p
+DL 0 sw DB
+.model DB D(IS=1e-12 N=1 RS=5m TT=3n CJO=2160.0p VJ=0.6 M=0.4)
+IL sw 0 1
+.ic v(vd)=24 v(vhs)=24 v(sw)=-0.8 v(gg)=-0.8 v(gi)=-0.8 v(bst)=4.2 
+.options method=gear reltol=1e-4 abstol=1e-9
+.tran 0.02n 150n 0 0.02n uic
+.end

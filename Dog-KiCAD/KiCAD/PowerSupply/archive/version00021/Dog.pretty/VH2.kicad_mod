@@ -1,0 +1,4 @@
+(footprint "VH2"(version 20260206)(generator "pcbnew")(layer "F.Cu")(attr through_hole)(fp_rect(start -2.05 -3.45)(end 6.01 4.2)(stroke(width 0.15)(type default))(fill no)(layer "F.SilkS"))(fp_rect(start -2.08 -3.4)(end 6.04 4.3)(stroke(width .05)(type default))(fill no)(layer "F.CrtYd")(uuid "1e3a1221-17db-4e5d-9a77-2e6f94d61e54"))
+(pad "1" thru_hole rect(at 0.0 0)(size 2.7 2.7)(drill 1.7)(layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole oval(at 3.96 0)(size 2.7 2.7)(drill 1.7)(layers "*.Cu" "*.Mask"))
+(model "${KIPRJMOD}/3D/VH2.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))

@@ -1,0 +1,102 @@
+* Dead short at J8 with 3.3 V running
+* Same circuit as deck 10 with the 3.3 V parts: U7, U16, U17, C115-C119, C131-C133.
+* Component values: board.txt (B1.21). Run in KiCad ngspice: source this file, results print as name = value.
+.param rsh=1m   ; ohm
+.param lsh=20n   ; H
+.param esr8=3.5m   ; three polymer parts in parallel, ASSUMED
+.param ilj8=3.65369   ; 1460/R82+0.11, R82 = 412
+Bsrc 0 v33 I=max(-2,min(8.4,(3.384-V(v33))/8m))
+Cv33 v33 0 {88u*0.95} ic=3.384
+XU7 v33 p33 vx 0 vx pg3 dv3 TPS259474L ilim=3.49843 ton0=1 v0=3.384
+XU16 v33 p33 vx 0 vx pg3b dv16 TPS259474L ilim=3.49843 ton0=1 v0=3.384
+Vx vx 0 2
+C53 dv3 0 1e-08 ic=8.3
+Cd16 dv16 0 1p ic=8.3
+Rpg pg3 vx 10k
+Rpgb pg3b vx 10k
+C52 p33 0 {1.1e-05*0.95} ic=3.384
+D25 0 p33 SS54
+XU17 p33 o8 vx dv8 TPS259830L ilim={ilj8} ton0=1 v0=3.384
+C90 dv8 0 4.7e-08 ic=8.3
+Co8c o8 oc8 {500u*0.75} ic=3.36
+Loc8 oc8 oc8r 0.8n
+Roc8 oc8r 0 1m
+Co8p o8 op8 0.0045 ic=3.36
+Lop8 op8 op8r 3n
+Rop8 op8r 0 {esr8}
+Lsh o8 ls1 {lsh} ic=0
+Rsh ls1 ls2 {rsh+2m}
+Bsw ls2 0 I=V(ls2)*(1m+2000*0.5*(1+tanh((time-20u)/50n)))
+Bi2t 0 i2t I=i(Lsh)*i(Lsh)*1u
+Ci2t i2t 0 1u ic=0
+* ---- TPS259474L (U5-U7, U10, U11, U16), BEHAVIOURAL, not a TI model. SLVSFC9C numbers:
+*  EN and OVLO 1.2/1.09 V, OVLO acts in 1.2 us, circuit breaker latches in 2 us above 1.2x limit with ITIMER open,
+*  fast trip 0.5 us above 2.01x limit, ramp = 2 uA / C(dVdt), 28 mohm, blocks reverse current. PG 12 us.
+.subckt TPS259474L in out en ov pgth pg dv ilim=3.498 ron=28.2m ton0=0 v0=0
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 5n ic={ton0}
+Boq 0 oq I=1m*((V(ov)>(V(oq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(oq))
+Coq oq 0 1.73n ic=0
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(oq))*u(0.5-V(lat))*u(V(in)-2.5)-V(gon))
+Cg gon 0 0.1n ic={ton0}
+Cin dv 0 71p ic={v0+5*ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 2u : 0) : -V(dv)/50
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bst st 0 V=V(in)-V(out)>0.6 ? 1 : 0
+Rst st 0 1meg
+Bch a out I=V(gon)*max(0,V(up)>0.5 ? V(dem) : min(V(dem),{ilim}))
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? 1 : u(0.15-V(in)+V(out)))-V(up))
+Cup up 0 10n ic={ton0}
+Bcb 0 cb I=V(up)>0.5 ? (i(Vs)>{2.01*ilim} ? 1u/0.5u : (i(Vs)>{1.2*ilim} ? 1u/2u : (i(Vs)>{ilim} ? 1u/20u : -V(cb)*1))) : -V(cb)*1
+Ccb cb 0 1u ic=0
+Blat 0 lat I=1m*((V(en)<0.5 ? 0 : (u(V(cb)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 0.1n ic=0
+Bpgo 0 pgo I=1m*(V(up)*u(V(pgth)-(V(pgo)>0.5 ? 1.09 : 1.2))-V(pgo))
+Cpgo pgo 0 17n ic={ton0}
+Bpg pg 0 I=V(pgo)>0.5 ? V(pg)*1e-7 : V(pg)/50
+.ends
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 50n 2m 0 50n uic
+.control
+run
+meas tran i_short_peak max i(lsh)
+meas tran i2t_short max v(i2t)
+meas tran i_u17_peak max i(v.xu17.vs)
+meas tran v33_min min v(v33)
+meas tran j8_min min v(o8)
+meas tran u7_latched max v(xu7.lat)
+.endc
+.end

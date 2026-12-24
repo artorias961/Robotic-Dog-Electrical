@@ -1,0 +1,167 @@
+* Hard short on one fan port with the 12 V fan rail running
+* rl, ll: fan lead. 4 mohm 10 nH = port pins shorted, 80 mohm 0.35 uH = end of a 30 cm 26 AWG lead. lbrd: board loop from C123/C124 to the port.
+* F21-F25 BSMD1206-110-16V: 40 mohm min, 250 mohm max, 100 A fault rating at 16 V. Fuse heating is not modelled, only its I2t and energy.
+* Component values: board.txt (B1.22). Run in KiCad ngspice: source this file, results print as name = value.
+.param rptc=40m   ; fuse resistance 40 to 250 mohm
+.param rl=4m
+.param ll=10n
+.param lbrd=20n   ; board loop, ASSUMED from about 30 mm over the ground plane
+.param rbrd=6m   ; board copper there and back, ASSUMED
+.param esrp=12m   ; ESR of C126-C128, ASSUMED
+.param ilj2=5.97345
+.param on0=1
+.param vo20=12.0
+.param vg0=21.0
+Vin1 vin1 0 24
+Bsrc 0 v12 I=max(-2,min(8.4,(12.06-V(v12))/8m))
+Cv12 v12 0 {88u*0.6} ic=12.06
+XU5 v12 p12 vx 0 vx pg1 dv1 TPS259474L ilim=3.49843 ton0=1 v0=12.06
+XU10 v12 p12 vx 0 vx pg1b dv10 TPS259474L ilim=3.49843 ton0=1 v0=12.06
+Vx vx 0 2
+C47 dv1 0 1e-08 ic=17
+Cd10 dv10 0 1p ic=17
+Rpg pg1 vx 10k
+Rpgb pg1b vx 10k
+C46 p12 0 {1e-05*0.8} ic=12.06
+D23 0 p12 SS54
+RF2 p12 seq12 12m
+C79 seq12 0 0.7u ic=12.06
+XU15 seq12 start12 vx dv15 TPS259830L ilim={ilj2} ton0={on0} v0={vo20}
+C78 dv15 0 1e-09 ic={(vo20+5)*on0}
+R95 vin1 gate12 68000
+R96 gate12 0 680000
+R110 gate12 slew12 330
+C109 slew12 0 3.2e-07 ic={vg0}
+D39 ramp12 gate12 Z12
+XQ5 gate12 start12 ramp12 AOD4184
+L9 ramp12 o2 1u ic=0
+D35 0 ramp12 SS54
+Cst start12 0 1.1e-06 ic={vo20}
+Rpre start12 o2 333.333
+* U22 + J2PG + Q6/Q7: hold the gate low until OUT2 has moved and START12 is up
+Bj2 j2t 0 V=V(o2)*0.5>V(start12)*0.00165725 ? V(start12)*0.232558 : 0
+Rj2 j2t j2pg 7.7k
+Cj2 j2pg 0 200p ic={2.8*vo20/12}
+Bq7 gate12 0 I=V(j2pg)<1.05 ? V(gate12)/1000 : 0
+* OUT2 bank: C126-C128 with R111-R113, C123/C124 22 uF at 12 V bias (ASSUMED 0.6 left), 0.4 uF small parts
+R111 o2 st0 0.33
+C126 st0 se0 0.00056 ic={vo20}
+Rse0 se0 0 {esrp}
+R112 o2 st1 0.33
+C127 st1 se1 0.00056 ic={vo20}
+Rse1 se1 0 {esrp}
+R113 o2 st2 0.33
+C128 st2 se2 0.00056 ic={vo20}
+Rse2 se2 0 {esrp}
+Co2c o2 oc2 {2*2.2e-05*0.6} ic={vo20}
+Roc2 oc2 oc2r 2m
+Loc2 oc2r 0 0.7n
+R107 o2 0 4700
+Rlt o2 0 3k
+XD9 o2 0 SMAJ13A
+
+RF21 o2 fa1 {rptc}
+Lsh fa1 ls1 {lbrd+ll} ic=0
+Rsh ls1 ls2 {rbrd+rl}
+Bsw ls2 0 I=V(ls2)*(1m+2000*0.5*(1+tanh((time-20u)/50n)))
+Bi2t 0 i2t I=i(Lsh)*i(Lsh)*1u
+Ci2t i2t 0 1u ic=0
+Bov100 0 t100 I=i(Lsh)>100 ? 1u : 0
+Ct100 t100 0 1u ic=0
+* ---- TPS259474L (U5-U7, U10, U11, U16), BEHAVIOURAL, not a TI model. SLVSFC9C numbers:
+*  EN and OVLO 1.2/1.09 V, OVLO acts in 1.2 us, circuit breaker latches in 2 us above 1.2x limit with ITIMER open,
+*  fast trip 0.5 us above 2.01x limit, ramp = 2 uA / C(dVdt), 28 mohm, blocks reverse current. PG 12 us.
+.subckt TPS259474L in out en ov pgth pg dv ilim=3.498 ron=28.2m ton0=0 v0=0
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 5n ic={ton0}
+Boq 0 oq I=1m*((V(ov)>(V(oq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(oq))
+Coq oq 0 1.73n ic=0
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(oq))*u(0.5-V(lat))*u(V(in)-2.5)-V(gon))
+Cg gon 0 0.1n ic={ton0}
+Cin dv 0 71p ic={v0+5*ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 2u : 0) : -V(dv)/50
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bst st 0 V=V(in)-V(out)>0.6 ? 1 : 0
+Rst st 0 1meg
+Bch a out I=V(gon)*max(0,V(up)>0.5 ? V(dem) : min(V(dem),{ilim}))
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? 1 : u(0.15-V(in)+V(out)))-V(up))
+Cup up 0 10n ic={ton0}
+Bcb 0 cb I=V(up)>0.5 ? (i(Vs)>{2.01*ilim} ? 1u/0.5u : (i(Vs)>{1.2*ilim} ? 1u/2u : (i(Vs)>{ilim} ? 1u/20u : -V(cb)*1))) : -V(cb)*1
+Ccb cb 0 1u ic=0
+Blat 0 lat I=1m*((V(en)<0.5 ? 0 : (u(V(cb)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 0.1n ic=0
+Bpgo 0 pgo I=1m*(V(up)*u(V(pgth)-(V(pgo)>0.5 ? 1.09 : 1.2))-V(pgo))
+Cpgo pgo 0 17n ic={ton0}
+Bpg pg 0 I=V(pgo)>0.5 ? V(pg)*1e-7 : V(pg)/50
+.ends
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+* ---- AOD4184A (Q5): level-1 NMOS, Vth 2.1 V (1.7-2.6), 5.8 mohm, Ciss 1.5 nF, Crss 0.135 nF, BVDSS 40 V
+.model QN NMOS(LEVEL=1 VTO=2.1 KP=40 LAMBDA=0.01 RD=2.5m RS=0.5m)
+.model DQ5 D(IS=1e-10 N=1.05 RS=5m BV=42 CJO=400p TT=26n)
+.subckt AOD4184 g d s
+M1 d g1 s s QN W=1 L=1
+Rg g g1 3.5
+Cgs g1 s 1.36n
+Cgd g1 d 0.135n
+Dbody s d DQ5
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+* ---- BZT52C12 zener 12 V
+.model Z12 D(IS=1e-12 N=1 RS=5 BV=11.8 IBV=5m CJO=80p)
+* ---- SMAJ13A (D9, D28): unidirectional, pin k = cathode, VBR {vbr} and line to 21.5 V at 18.6 A
+.subckt SMAJ13A k a vbr=14.4
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.3011 : 0)+V(k,a)*1e-7
+D1 a k DF
+.model DF D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 50n 5m 0 50n uic
+.control
+run
+meas tran i_short_peak max i(lsh)
+meas tran us_over_100A max v(t100)
+meas tran i2t max v(i2t)
+meas tran i_u15_peak max i(v.xu15.vs)
+meas tran i_u5_peak max i(v.xu5.vs)
+meas tran i_l9_peak max i(l9)
+meas tran ramp12_min min v(ramp12)
+meas tran start12_max max v(start12)
+meas tran v12_max max v(v12)
+meas tran o2_min min v(o2)
+meas tran i_at_1ms find i(lsh) at=1m
+meas tran i_at_4ms find i(lsh) at=4m
+meas tran u5_latched max v(xu5.lat)
+.endc
+.end

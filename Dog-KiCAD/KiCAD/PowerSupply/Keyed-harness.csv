@@ -1,4 +1,8 @@
 Board port,Use,DC,Label color,Wiring,Board or source connector,Mating housing,Positive cavity,Ground cavity,Unwired cavities
-J2,"12 V spare, 5 A",12 V,Orange,"XT60-M. Same plug as J3 and J8, so label it 12 V",AMASS XT60-F,XT60-M,pad 2,pad 1,
-J3,"5 V output, 5 A total",5 V,Blue,XT60-M to off-board splitter. Fuse each branch for its own wire. Label it 5 V,AMASS XT60-F,XT60-M,pad 2,pad 1,
-J8,"Sensor option, 3 A",3.3 V,White,"XT60-M. Same plug as J2 and J3, so label it 3.3 V",AMASS XT60-F,XT60-M,pad 2,pad 1,
+J3,"5 V output, 5 A total",5 V,Blue,"XT60-M to off-board splitter. Fuse each branch for its own wire. Same plug as J8, so label it 5 V",AMASS XT60-F,XT60-M,pad 2,pad 1,
+J8,"Sensor option, 3 A",3.3 V,White,"XT60-M. Same plug as J3, so label it 3.3 V",AMASS XT60-F,XT60-M,pad 2,pad 1,
+J21,"Fan 1, 0.5 A running",12 V,Black,Standard 4-pin PC fan lead. A 3-pin fan fits but runs at full speed,Molex 47053-1000,Molex 47054-1000 or fan lead,pin 2,pin 1,pin 3 not connected on the board
+J22,"Fan 2, 0.5 A running",12 V,Black,Standard 4-pin PC fan lead. A 3-pin fan fits but runs at full speed,Molex 47053-1000,Molex 47054-1000 or fan lead,pin 2,pin 1,pin 3 not connected on the board
+J23,"Fan 3, 0.5 A running",12 V,Black,Standard 4-pin PC fan lead. A 3-pin fan fits but runs at full speed,Molex 47053-1000,Molex 47054-1000 or fan lead,pin 2,pin 1,pin 3 not connected on the board
+J24,"Fan 4, 0.5 A running",12 V,Black,Standard 4-pin PC fan lead. A 3-pin fan fits but runs at full speed,Molex 47053-1000,Molex 47054-1000 or fan lead,pin 2,pin 1,pin 3 not connected on the board
+J25,"Fan 5, 0.5 A running",12 V,Black,Standard 4-pin PC fan lead. A 3-pin fan fits but runs at full speed,Molex 47053-1000,Molex 47054-1000 or fan lead,pin 2,pin 1,pin 3 not connected on the board

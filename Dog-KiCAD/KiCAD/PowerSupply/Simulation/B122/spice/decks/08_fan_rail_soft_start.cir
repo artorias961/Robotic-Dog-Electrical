@@ -1,0 +1,125 @@
+* 12 V fan rail start: U15, short check, Q5 ramp, OUT2 bank, five fans starting together
+* Each fan is a stalled-motor load that falls from ipk to irun (both at 12 V) with time constant tspin, proportional to voltage.
+* Limits: Q5 40 V, junction rise bound = 3 C/W (junction to case max) x peak power. U15 limit 5.97 A (5.2 to 6.7 with tolerance).
+* DELAY arms the J2 latch about 0.36 s after PG24. This deck shows whether OUT2 is above 10.45 V before that.
+* The AOD4184A SOA curve is a picture in the data sheet and was not digitised.
+* Component values: board.txt (B1.22). Run in KiCad ngspice: source this file, results print as name = value.
+.param nf=5   ; fans
+.param ipk=1   ; A per fan while stalled at 12 V
+.param irun=0.5   ; A per fan running
+.param tspin=0.3   ; s
+.param ilj2=5.97345   ; 1460/R78+0.11, R78 = 249
+.param esrp=12m   ; ESR of C126-C128, ASSUMED
+.param on0=0
+.param vo20=0
+.param vg0=0
+Vin1 vin1 0 24
+Vp12 p12s 0 PWL(0 12.06 1 12.06)
+Rp12 p12s seq12 30m
+Cseq seq12 0 11u ic=12.06
+Vr1 ready1 0 PWL(0 0 1m 0 1.1m 2.5)
+XU15 seq12 start12 ready1 dv15 TPS259830L ilim={ilj2} ton0={on0} v0={vo20}
+C78 dv15 0 1e-09 ic={(vo20+5)*on0}
+R95 vin1 gate12 68000
+R96 gate12 0 680000
+R110 gate12 slew12 330
+C109 slew12 0 3.2e-07 ic={vg0}
+D39 ramp12 gate12 Z12
+XQ5 gate12 start12 ramp12 AOD4184
+L9 ramp12 o2 1u ic=0
+D35 0 ramp12 SS54
+Cst start12 0 1.1e-06 ic={vo20}
+Rpre start12 o2 333.333
+* U22 + J2PG + Q6/Q7: hold the gate low until OUT2 has moved and START12 is up
+Bj2 j2t 0 V=V(o2)*0.5>V(start12)*0.00165725 ? V(start12)*0.232558 : 0
+Rj2 j2t j2pg 7.7k
+Cj2 j2pg 0 200p ic={2.8*vo20/12}
+Bq7 gate12 0 I=V(j2pg)<1.05 ? V(gate12)/1000 : 0
+* OUT2 bank: C126-C128 with R111-R113, C123/C124 22 uF at 12 V bias (ASSUMED 0.6 left), 0.4 uF small parts
+R111 o2 st0 0.33
+C126 st0 se0 0.00056 ic={vo20}
+Rse0 se0 0 {esrp}
+R112 o2 st1 0.33
+C127 st1 se1 0.00056 ic={vo20}
+Rse1 se1 0 {esrp}
+R113 o2 st2 0.33
+C128 st2 se2 0.00056 ic={vo20}
+Rse2 se2 0 {esrp}
+Co2c o2 oc2 {2*2.2e-05*0.6} ic={vo20}
+Roc2 oc2 0 2m
+R107 o2 0 4700
+Rlt o2 0 3k
+XD9 o2 0 SMAJ13A
+Btau spin 0 V=1
+Rspin spin 0 1meg
+* spin-up state: 0 at rest, 1 at speed, moves only while the fans have voltage
+Bsp 0 w I=1u*(V(o2)/12-V(w))/{tspin}
+Csp w 0 1u ic=0
+Bfan o2 0 I={nf}*max(0,V(o2))/12*({ipk}+({irun}-{ipk})*min(1,V(w)))*min(1,max(0,(V(o2)-3)/2))
+Bpq pq 0 V=(V(start12)-V(ramp12))*i(v.xu15.vs)
+Rpq pq 0 1meg
+Beq 0 eq5 I=V(pq)*1u
+Ceq eq5 0 1u ic=0
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+* ---- AOD4184A (Q5): level-1 NMOS, Vth 2.1 V (1.7-2.6), 5.8 mohm, Ciss 1.5 nF, Crss 0.135 nF, BVDSS 40 V
+.model QN NMOS(LEVEL=1 VTO=2.1 KP=40 LAMBDA=0.01 RD=2.5m RS=0.5m)
+.model DQ5 D(IS=1e-10 N=1.05 RS=5m BV=42 CJO=400p TT=26n)
+.subckt AOD4184 g d s
+M1 d g1 s s QN W=1 L=1
+Rg g g1 3.5
+Cgs g1 s 1.36n
+Cgd g1 d 0.135n
+Dbody s d DQ5
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+* ---- BZT52C12 zener 12 V
+.model Z12 D(IS=1e-12 N=1 RS=5 BV=11.8 IBV=5m CJO=80p)
+* ---- SMAJ13A (D9, D28): unidirectional, pin k = cathode, VBR {vbr} and line to 21.5 V at 18.6 A
+.subckt SMAJ13A k a vbr=14.4
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.3011 : 0)+V(k,a)*1e-7
+D1 a k DF
+.model DF D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 20u 600m 0 20u uic
+.control
+run
+meas tran i_u15_peak max i(v.xu15.vs)
+meas tran p_q5_peak max v(pq)
+meas tran e_q5_J max v(eq5)
+meas tran start12_min min v(start12) from=40m to=600m
+meas tran t_out2_1V when v(o2)=1 rise=1
+meas tran t_out2_ok when v(o2)=10.9 rise=1
+meas tran out2_end find v(o2) at=590m
+.endc
+.end

@@ -1,0 +1,88 @@
+* Switch-off with an inductive J3 load, and airflow driving the fans into a powered-off board
+* Part A: U12 opens while lload carries current at J3 (lead plus winding, no freewheel diode in the load). OUT3 may swing below 0 V: limit is -0.8 V for U12 OUT. D13 is the only clamp there.
+* Part B: ibd (all fans together) is pushed into OUT2 by windmilling fans with an open-circuit voltage vbd while the board is off. Limits: C126-C128 16 V, D9 14.4 V breakdown, U15 OUT = IN + 0.3 V.
+* Component values: board.txt (B1.21). Run in KiCad ngspice: source this file, results print as name = value.
+.param iload=5   ; A
+.param lload=1m   ; H
+.param cbank=3.2m   ; F
+.param ibd=0.5   ; A
+.param vbd=14   ; V
+* part A
+Vp5 p5 0 5.05
+Ven en 0 PWL(0 2 100u 2 101u 0)
+XU12 p5 o3 en dvpc TPS259830L ilim=5.97345 ton0=1 v0=5.05
+C61 dvpc 0 4.7e-08 ic=10
+Co3 o3 o3e {cbank} ic=5.0
+Ro3 o3e 0 6m
+XD13 o3 0 SMAJ6
+Lload o3 ld {lload} ic={iload}
+Rload ld 0 {5/iload}
+* part B
+Bbd 0 o2 I=min({ibd},max(0,({vbd}-V(o2))/2))
+Co2 o2 0 1.7m ic=0
+R107 o2 0 4700
+Rlt o2 0 3k
+XD9 o2 0 SMAJ13A
+* Q5 body diode, U15 body diode, F2, P12 node and its bleeders
+DQ5b o2 st DBX
+Rpre st o2 333.333
+DU15b st p12 DBX
+.model DBX D(IS=1e-10 N=1.05 RS=5m)
+C46 p12 0 11u ic=0
+R17 p12 0 4700
+R18 p12 led 4700
+Dled led 0 DLED
+.model DLED D(IS=1e-18 N=2)
+R14 p12 0 90k
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+* ---- SMAJ6.0A (D13, D29): unidirectional, pin k = cathode, VBR {vbr} and line to 10.3 V at 38.8 A
+.subckt SMAJ6 k a vbr=6.67
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.0755 : 0)+V(k,a)*1e-7
+D1 a k DF6
+.model DF6 D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+* ---- SMAJ13A (D9, D28): unidirectional, pin k = cathode, VBR {vbr} and line to 21.5 V at 18.6 A
+.subckt SMAJ13A k a vbr=14.4
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.3011 : 0)+V(k,a)*1e-7
+D1 a k DF
+.model DF D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 20u 400m 0 20u uic
+.control
+run
+meas tran o3_min min v(o3)
+meas tran o2_max max v(o2)
+meas tran p12_max max v(p12)
+.endc
+.end

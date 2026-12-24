@@ -1,0 +1,36 @@
+B1.18 engineering hold. Numerical screens only, behavioural IC models.
+ERC 0, DRC 0, unconnected 0, schematic differences 0.
+B1.17 supervisor, normal starts, dips and interruptions: 1377 of 3024 runs end with every output on.
+B1.18 supervisor, normal starts, dips and interruptions: 3024 of 3024 runs end with every output on.
+J8 short: main supply on 48, J8 on 0, J2 on 48 of 48.
+J8 overload 2.69 V: main supply on 48, J8 on 0, J2 on 48 of 48.
+J2 overload 8 V: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT1 hot then cool: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 open: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 shorted: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+Leg start with 0.00 A load: longest limiting 1.36 ms. TPS2553-1 can latch from 3 ms.
+Leg start with 0.10 A load: longest limiting 1.65 ms. TPS2553-1 can latch from 3 ms.
+Leg start with 0.25 A load: longest limiting 2.50 ms. TPS2553-1 can latch from 3 ms.
+Leg start with 0.35 A load: longest limiting 3.94 ms. TPS2553-1 can latch from 3 ms.
+U1 averaged load-step envelope 11.583 to 12.176 V.
+U2 averaged load-step envelope 4.913 to 5.177 V.
+U3 averaged load-step envelope 3.228 to 3.422 V.
+U13 averaged load-step envelope 4.807 to 5.163 V.
+40 C, full, sink 1.5 K/W, h 10: peak 79.59 C, RT1-RT4 53.89 51.26 49.94 50.29 C, trips none.
+40 C, PC+legs only, sink 1.5 K/W, h 10: peak 57.83 C, RT1-RT4 43.2 44.86 44.74 45.69 C, trips none.
+40 C, full, sink 5 K/W, h 10: peak 89.6 C, RT1-RT4 63.43 59.08 56.27 57.05 C, trips none.
+40 C, PC+legs only, sink 5 K/W, h 10: peak 61.62 C, RT1-RT4 45.62 47.65 47.7 48.9 C, trips none.
+40 C, full, sink none K/W, h 10: peak 96.58 C, RT1-RT4 68.55 62.79 57.59 58.99 C, trips none.
+40 C, PC+legs only, sink none K/W, h 10: peak 63.67 C, RT1-RT4 46.16 48.6 49.05 50.31 C, trips none.
+40 C, full, sink none K/W, h 5: peak 119.18 C, RT1-RT4 91.72 84.27 76.58 78.86 C, trips RT1,RT2,RT3,RT4.
+40 C, PC+legs only, sink none K/W, h 5: peak 71.88 C, RT1-RT4 53.48 56.4 57.24 58.46 C, trips none.
+Hold for bench tests. See Pre-order-review.md.

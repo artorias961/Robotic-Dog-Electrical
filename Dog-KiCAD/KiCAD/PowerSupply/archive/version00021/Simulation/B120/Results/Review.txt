@@ -1,0 +1,81 @@
+B1.20 engineering hold. Numerical screens only.
+ERC 0, DRC 0, unconnected 0, schematic differences 0.
+B1.18 supervisor, normal starts, dips and interruptions: 3024 of 3024 runs end with every output on.
+B1.20 supervisor, normal starts, dips and interruptions: 3024 of 3024 runs end with every output on.
+J8 short: main supply on 48, J8 on 0, J2 on 48 of 48.
+J8 overload 2.69 V: main supply on 48, J8 on 0, J2 on 48 of 48.
+J2 overload 8 V: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT1 hot then cool: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 hot then cool: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 open: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 open: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT1 shorted: main supply on 48, J8 on 48, J2 on 0 of 48.
+RT2 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT3 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+RT4 shorted: main supply on 0, J8 on 0, J2 on 0 of 48.
+J3 limits, B1.18 412 / 1050 ohm: limiter 3.607 A, breaker pair 6.35 A nominal. Lowest with tolerances 3.285 A. Carries 5 A in 0.0 % of draws, limiter acts first in 100.0 %.
+J3 limits, B1.19 249 / 953 ohm: limiter 5.968 A, breaker pair 6.997 A nominal. Lowest with tolerances 5.12 A. Carries 5 A in 100.0 % of draws, limiter acts first in 81.8 %.
+J3 TI model, start no load: PG at 87.572 ms, peak while starting 0.335 A, final 0.005 A at 5.1 V, PG high.
+J3 TI model, start into 5 A: PG at 86.562 ms, peak while starting 5.255 A, final 4.998 A at 4.998 V, PG high.
+J3 TI model, step to 5 A: PG at 87.572 ms, peak while starting 0.335 A, final 5.003 A at 4.998 V, PG high.
+J3 TI model, overload 6.5 A: PG at 87.567 ms, peak while starting 0.335 A, final 6.013 A at 4.622 V, PG low.
+J3 TI model, overload 7.75 A: PG at 87.579 ms, peak while starting 0.335 A, final 0.0 A at 0.007 V, PG low.
+J3 TI model, overload 10 A: PG at 87.572 ms, peak while starting 0.335 A, final 0.0 A at 0.0 V, PG low.
+J3 TI model, short 20 mohm: PG at 87.586 ms, peak while starting 0.335 A, final 0.0 A at 0.0 V, PG low.
+J3 TI model, B1.18 setting, step to 5 A: PG at 87.572 ms, peak while starting 0.335 A, final 3.694 A at 3.69 V, PG low.
+U1 averaged load-step envelope 11.583 to 12.176 V.
+U2 averaged load-step envelope 4.789 to 5.229 V.
+U3 averaged load-step envelope 3.228 to 3.422 V.
+Copper /V5 to U6 at 2.5 A: 6.9695 mV, busiest via 1.0158 A.
+Copper /V5 to U11 at 2.5 A: 6.4424 mV, busiest via 1.0158 A.
+Copper /P5 to U12 at 5 A: 5.3799 mV, busiest via 1.1357 A.
+Copper /OUT3 to J3 at 5 A: 1.7031 mV, busiest via 0.0 A.
+Copper /OUT8 to J8 at 3 A: 4.0094 mV, busiest via 0.0949 A.
+Copper /OUT2 to J2 at 5 A: 6.1699 mV, busiest via 0.6629 A.
+Copper /GND to J2 at -5 A: -4.3424 mV, busiest via 0.5269 A.
+Copper /GND to J3 at -5 A: -4.3271 mV, busiest via 0.5269 A.
+Copper /GND to J8 at -3 A: -3.7655 mV, busiest via 0.5269 A.
+Copper /GND to U1 at 2.49 A: -0.4952 mV, busiest via 0.5269 A.
+Copper /GND to U2 at 3.9375 A: -0.5039 mV, busiest via 0.5269 A.
+Copper /GND to U3 at 2.577 A: -0.9589 mV, busiest via 0.5269 A.
+40 C, full, sink 1.5 K/W, h 10: loss 7.26 W, peak 80.01 C, RT1-RT4 54.11 52.74 49.59 50.62 C, trips none.
+40 C, high-loss, sink 1.5 K/W, h 10: loss 9.28 W, peak 94.73 C, RT1-RT4 57.59 56.3 52.21 53.64 C, trips none.
+40 C, 5V 5 A only, sink 1.5 K/W, h 10: loss 2.84 W, peak 70.83 C, RT1-RT4 43.47 46.29 44.36 45.92 C, trips none.
+40 C, high 5V 5 A only, sink 1.5 K/W, h 10: loss 3.44 W, peak 82.95 C, RT1-RT4 44.02 47.74 45.21 47.44 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink 1.5 K/W, h 10: loss 3.57 W, peak 71.66 C, RT1-RT4 44.14 47.02 46.46 47.02 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink 1.5 K/W, h 10: loss 4.44 W, peak 84.08 C, RT1-RT4 44.92 48.73 48.14 48.93 C, trips none.
+40 C, 5V 3 A only, sink 1.5 K/W, h 10: loss 1.8 W, peak 56.52 C, RT1-RT4 42.38 43.58 42.87 43.47 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink 1.5 K/W, h 10: loss 1.21 W, peak 47.37 C, RT1-RT4 41.77 42.06 42.1 42.04 C, trips none.
+40 C, no load, sink 1.5 K/W, h 10: loss 1.1 W, peak 47.22 C, RT1-RT4 41.67 41.87 41.87 41.8 C, trips none.
+40 C, full, sink 5 K/W, h 10: loss 7.26 W, peak 90.39 C, RT1-RT4 63.91 60.96 55.86 57.53 C, trips none.
+40 C, high-loss, sink 5 K/W, h 10: loss 9.28 W, peak 108.08 C, RT1-RT4 70.06 66.9 60.29 62.56 C, trips none.
+40 C, 5V 5 A only, sink 5 K/W, h 10: loss 2.84 W, peak 75.34 C, RT1-RT4 46.17 49.51 47.24 49.37 C, trips none.
+40 C, high 5V 5 A only, sink 5 K/W, h 10: loss 3.44 W, peak 88.64 C, RT1-RT4 47.21 51.69 48.71 51.74 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink 5 K/W, h 10: loss 3.57 W, peak 76.93 C, RT1-RT4 47.31 50.8 50.51 51.22 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink 5 K/W, h 10: loss 4.44 W, peak 90.82 C, RT1-RT4 48.73 53.44 53.32 54.29 C, trips none.
+40 C, 5V 3 A only, sink 5 K/W, h 10: loss 1.8 W, peak 59.22 C, RT1-RT4 44.17 45.6 44.73 45.57 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink 5 K/W, h 10: loss 1.21 W, peak 48.55 C, RT1-RT4 43.06 43.37 43.4 43.34 C, trips none.
+40 C, no load, sink 5 K/W, h 10: loss 1.1 W, peak 48.28 C, RT1-RT4 42.86 43.06 43.01 42.95 C, trips none.
+40 C, full, sink none K/W, h 10: loss 7.26 W, peak 97.79 C, RT1-RT4 69.31 64.96 56.84 59.43 C, trips none.
+40 C, high-loss, sink none K/W, h 10: loss 9.28 W, peak 117.65 C, RT1-RT4 76.96 72.1 61.59 65.07 C, trips RT1.
+40 C, 5V 5 A only, sink none K/W, h 10: loss 2.84 W, peak 77.99 C, RT1-RT4 47.04 50.83 48.22 50.83 C, trips none.
+40 C, high 5V 5 A only, sink none K/W, h 10: loss 3.44 W, peak 92.08 C, RT1-RT4 48.18 53.31 49.91 53.64 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink none K/W, h 10: loss 3.57 W, peak 79.89 C, RT1-RT4 47.99 52.11 52.38 53.0 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink none K/W, h 10: loss 4.44 W, peak 94.71 C, RT1-RT4 49.4 55.03 55.82 56.66 C, trips none.
+40 C, 5V 3 A only, sink none K/W, h 10: loss 1.8 W, peak 60.74 C, RT1-RT4 44.81 46.44 45.4 46.44 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink none K/W, h 10: loss 1.21 W, peak 49.06 C, RT1-RT4 43.55 43.91 43.95 43.85 C, trips none.
+40 C, no load, sink none K/W, h 10: loss 1.1 W, peak 48.53 C, RT1-RT4 43.36 43.57 43.45 43.37 C, trips none.
+40 C, full, sink none K/W, h 5: loss 7.26 W, peak 121.05 C, RT1-RT4 93.12 87.07 75.97 79.59 C, trips RT1,RT2,RT3,RT4.
+40 C, high-loss, sink none K/W, h 5: loss 9.28 W, peak 147.39 C, RT1-RT4 107.38 100.41 86.08 90.89 C, trips RT1,RT2,RT3,RT4.
+40 C, 5V 5 A only, sink none K/W, h 5: loss 2.84 W, peak 86.7 C, RT1-RT4 55.11 59.32 56.43 59.3 C, trips none.
+40 C, high 5V 5 A only, sink none K/W, h 5: loss 3.44 W, peak 102.67 C, RT1-RT4 57.87 63.6 59.87 63.94 C, trips none.
+40 C, 5V 5 A + 3V3 3 A, sink none K/W, h 5: loss 3.57 W, peak 90.74 C, RT1-RT4 57.7 62.48 63.14 63.69 C, trips none.
+40 C, high 5V 5 A + 3V3 3 A, sink none K/W, h 5: loss 4.44 W, peak 108.28 C, RT1-RT4 61.32 67.9 69.34 70.05 C, trips none.
+40 C, 5V 3 A only, sink none K/W, h 5: loss 1.8 W, peak 66.21 C, RT1-RT4 49.96 51.78 50.6 51.75 C, trips none.
+40 C, light 0.7 A 5V + 0.5 A 3V3, sink none K/W, h 5: loss 1.21 W, peak 52.68 C, RT1-RT4 47.04 47.46 47.48 47.38 C, trips none.
+40 C, no load, sink none K/W, h 5: loss 1.1 W, peak 52.01 C, RT1-RT4 46.57 46.78 46.61 46.54 C, trips none.
+Hold for bench tests. See Pre-order-review.md.

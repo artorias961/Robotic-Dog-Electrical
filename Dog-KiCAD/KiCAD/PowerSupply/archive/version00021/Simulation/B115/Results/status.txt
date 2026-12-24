@@ -1,0 +1,8 @@
+B1.15 results available. HOLD. Check solver completion in Review.txt. See Review.txt and Simulation/README.md.
+{
+  "PowerSupply.kicad_pcb": "ce5b83548c17ed2520bd841d3fe7fd70c91547303aa575e89c0601e2bc63a9c6",
+  "PowerSupply.kicad_sch": "9fa49c26feb50e5c3216f38d0b86e9812fc257a89ad64fa38ab5bdf7fb18591c",
+  "BOM.csv": "fa9380e8315b0e3792b0f9f5ce96095dfd89f7da05e2cfb1577b64904b602bbd",
+  "JLC-BOM.csv": "d88cb1186d23649a44ed5b804d52abd999be369eb84df0f34c4d0e20fe5a792e",
+  "JLC-CPL.csv": "c93a8ef75b0568311afd07a9873b6ceba7470492970b36db3b2c6d033ecae418"
+}

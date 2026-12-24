@@ -1,0 +1,27 @@
+* 12V
+Vsw sw 0 PULSE(0 24 0 4n 4n 1001.000n 2000n)
+L1 sw a 6.8u IC=1.6176691176470588
+RL a raw 5m
+Cdum a 0 10p
+C1 raw c1 58u IC=12.06
+Le1 c1 c1e .4n
+Re1 c1e 0 1m
+C1u raw c2 .7u IC=12.06
+Le2 c2 0 1n
+Rs1 raw s1 2.2m
+Ls1 s1 p 3n
+Cp p cp 6u IC=12.06
+Lcp cp 0 1n
+Rs2 p s2 18.0m
+Ls2 s2 out 1000n
+Cb out cb 1680u IC=12.06
+Rb cb cb2 0.114
+Lb cb2 0 5n
+Cc out cc 29u IC=12.06
+Lc cc cc2 .3n
+Rcc cc2 0 1m
+Rload out 0 4.824
+.options reltol=1e-4 method=gear
+.ic v(raw)=12.06 v(a)=12.06 v(p)=12.06 v(out)=12.06 v(c1)=0 v(c1e)=0 v(c2)=0 v(s1)=12.06 v(s2)=12.06 v(cp)=0 v(cb)=0 v(cb2)=0 v(cc)=0 v(cc2)=0
+.tran 2n 420u 400u 2n uic
+.end

@@ -1,0 +1,157 @@
+case,board,main_supply_on,J8_on,J2_on,whole_board_latched,runs
+ramp 0.001 s,B1.17,48,48,48,0,48
+ramp 0.01 s,B1.17,48,48,48,0,48
+ramp 0.03 s,B1.17,48,48,48,0,48
+ramp 0.1 s,B1.17,47,47,47,1,48
+ramp 0.3 s,B1.17,28,28,28,20,48
+ramp 0.5 s,B1.17,6,6,6,42,48
+ramp 1 s,B1.17,0,0,0,48,48
+ramp 0.001 s,B1.18,48,48,48,0,48
+ramp 0.01 s,B1.18,48,48,48,0,48
+ramp 0.03 s,B1.18,48,48,48,0,48
+ramp 0.1 s,B1.18,48,48,48,0,48
+ramp 0.3 s,B1.18,48,48,48,0,48
+ramp 0.5 s,B1.18,48,48,48,0,48
+ramp 1 s,B1.18,48,48,48,0,48
+ramp 2 s,B1.17,0,0,0,48,48
+ramp 5 s,B1.17,0,0,0,48,48
+ramp 2 s,B1.18,48,48,48,0,48
+ramp 5 s,B1.18,48,48,48,0,48
+ramp 10 s,B1.17,0,0,0,48,48
+ramp 10 s,B1.18,48,48,48,0,48
+dip to 18 V 0.5 ms,B1.17,27,27,27,21,48
+dip to 12 V 0.5 ms,B1.17,21,21,21,27,48
+dip to 18 V 1 ms,B1.17,12,12,12,36,48
+dip to 12 V 1 ms,B1.17,20,20,20,28,48
+dip to 18 V 2 ms,B1.17,19,19,19,29,48
+dip to 12 V 2 ms,B1.17,23,23,23,25,48
+dip to 18 V 5 ms,B1.17,18,18,18,30,48
+dip to 12 V 5 ms,B1.17,14,14,14,34,48
+dip to 18 V 10 ms,B1.17,27,27,27,21,48
+dip to 12 V 10 ms,B1.17,18,18,18,30,48
+dip to 18 V 20 ms,B1.17,18,18,18,30,48
+dip to 12 V 20 ms,B1.17,17,17,17,31,48
+dip to 18 V 50 ms,B1.17,14,14,14,34,48
+dip to 12 V 50 ms,B1.17,8,8,8,40,48
+dip to 18 V 100 ms,B1.17,7,7,7,41,48
+dip to 12 V 100 ms,B1.17,4,4,4,44,48
+dip to 18 V 200 ms,B1.17,0,0,0,48,48
+dip to 12 V 200 ms,B1.17,0,0,0,48,48
+dip to 18 V 0.5 ms,B1.18,48,48,48,0,48
+dip to 12 V 0.5 ms,B1.18,48,48,48,0,48
+dip to 18 V 1 ms,B1.18,48,48,48,0,48
+dip to 12 V 1 ms,B1.18,48,48,48,0,48
+dip to 18 V 2 ms,B1.18,48,48,48,0,48
+dip to 12 V 2 ms,B1.18,48,48,48,0,48
+dip to 18 V 5 ms,B1.18,48,48,48,0,48
+dip to 12 V 5 ms,B1.18,48,48,48,0,48
+dip to 18 V 10 ms,B1.18,48,48,48,0,48
+dip to 12 V 10 ms,B1.18,48,48,48,0,48
+dip to 18 V 20 ms,B1.18,48,48,48,0,48
+dip to 12 V 20 ms,B1.18,48,48,48,0,48
+dip to 18 V 50 ms,B1.18,48,48,48,0,48
+dip to 12 V 50 ms,B1.18,48,48,48,0,48
+dip to 18 V 100 ms,B1.18,48,48,48,0,48
+dip to 12 V 100 ms,B1.18,48,48,48,0,48
+dip to 18 V 200 ms,B1.18,48,48,48,0,48
+dip to 12 V 200 ms,B1.18,48,48,48,0,48
+input open 5 ms,B1.17,48,48,48,0,48
+input open 8 ms,B1.17,48,48,48,0,48
+input open 12 ms,B1.17,48,48,48,0,48
+input open 20 ms,B1.17,45,45,45,3,48
+input open 30 ms,B1.17,20,20,20,28,48
+input open 50 ms,B1.17,23,23,23,25,48
+input open 100 ms,B1.17,4,4,4,44,48
+input open 200 ms,B1.17,0,0,0,48,48
+input open 400 ms,B1.17,47,47,47,1,48
+input open 1000 ms,B1.17,48,48,48,0,48
+input open 5 ms,B1.18,48,48,48,0,48
+input open 8 ms,B1.18,48,48,48,0,48
+input open 12 ms,B1.18,48,48,48,0,48
+input open 20 ms,B1.18,48,48,48,0,48
+input open 30 ms,B1.18,48,48,48,0,48
+input open 50 ms,B1.18,48,48,48,0,48
+input open 100 ms,B1.18,48,48,48,0,48
+input open 200 ms,B1.18,48,48,48,0,48
+input open 400 ms,B1.18,48,48,48,0,48
+input open 1000 ms,B1.18,48,48,48,0,48
+input open 0.3 ms,B1.17,48,48,48,0,48
+input open 0.6 ms,B1.17,48,48,48,0,48
+input open 1 ms,B1.17,48,48,48,0,48
+input open 1.5 ms,B1.17,48,48,48,0,48
+input open 2 ms,B1.17,48,48,48,0,48
+input open 3 ms,B1.17,48,48,48,0,48
+input open 0.3 ms,B1.18,48,48,48,0,48
+input open 0.6 ms,B1.18,48,48,48,0,48
+input open 1 ms,B1.18,48,48,48,0,48
+input open 1.5 ms,B1.18,48,48,48,0,48
+input open 2 ms,B1.18,48,48,48,0,48
+input open 3 ms,B1.18,48,48,48,0,48
+input shorted 5 ms,B1.17,2,2,2,46,48
+input shorted 8 ms,B1.17,0,0,0,48,48
+input shorted 12 ms,B1.17,0,0,0,48,48
+input shorted 20 ms,B1.17,0,0,0,48,48
+input shorted 30 ms,B1.17,0,0,0,48,48
+input shorted 50 ms,B1.17,0,0,0,48,48
+input shorted 100 ms,B1.17,2,2,2,46,48
+input shorted 200 ms,B1.17,26,26,26,22,48
+input shorted 400 ms,B1.17,47,47,47,1,48
+input shorted 1000 ms,B1.17,48,48,48,0,48
+input shorted 5 ms,B1.18,48,48,48,0,48
+input shorted 8 ms,B1.18,48,48,48,0,48
+input shorted 12 ms,B1.18,48,48,48,0,48
+input shorted 20 ms,B1.18,48,48,48,0,48
+input shorted 30 ms,B1.18,48,48,48,0,48
+input shorted 50 ms,B1.18,48,48,48,0,48
+input shorted 100 ms,B1.18,48,48,48,0,48
+input shorted 200 ms,B1.18,48,48,48,0,48
+input shorted 400 ms,B1.18,48,48,48,0,48
+input shorted 1000 ms,B1.18,48,48,48,0,48
+input shorted 0.3 ms,B1.17,16,16,16,32,48
+input shorted 0.6 ms,B1.17,13,13,13,35,48
+input shorted 1 ms,B1.17,8,8,8,40,48
+input shorted 1.5 ms,B1.17,15,15,15,33,48
+input shorted 2 ms,B1.17,8,8,8,40,48
+input shorted 3 ms,B1.17,4,4,4,44,48
+input shorted 0.3 ms,B1.18,48,48,48,0,48
+input shorted 0.6 ms,B1.18,48,48,48,0,48
+input shorted 1 ms,B1.18,48,48,48,0,48
+input shorted 1.5 ms,B1.18,48,48,48,0,48
+input shorted 2 ms,B1.18,48,48,48,0,48
+input shorted 3 ms,B1.18,48,48,48,0,48
+J8 short,B1.17,0,0,0,48,48
+J8 overload 2.69 V,B1.17,0,0,0,48,48
+J2 overload 8 V,B1.17,48,48,0,0,48
+RT1 hot then cool,B1.17,0,0,0,48,48
+RT2 hot then cool,B1.17,0,0,0,48,48
+RT3 hot then cool,B1.17,0,0,0,48,48
+RT4 hot then cool,B1.17,0,0,0,48,48
+RT1 open,B1.17,0,0,0,48,48
+RT2 open,B1.17,0,0,0,48,48
+RT3 open,B1.17,0,0,0,48,48
+RT4 open,B1.17,0,0,0,48,48
+RT1 shorted,B1.17,0,0,0,48,48
+RT2 shorted,B1.17,0,0,0,48,48
+RT3 shorted,B1.17,0,0,0,48,48
+RT4 shorted,B1.17,0,0,0,48,48
+hot start RT all 60 C,B1.17,0,0,0,48,48
+cold start 0 C,B1.17,48,48,48,0,48
+power cycle after J8 short,B1.17,29,29,29,19,48
+J8 short,B1.18,48,0,48,0,48
+J8 overload 2.69 V,B1.18,48,0,48,0,48
+J2 overload 8 V,B1.18,48,48,0,0,48
+RT1 hot then cool,B1.18,48,48,0,0,48
+RT2 hot then cool,B1.18,0,0,0,48,48
+RT3 hot then cool,B1.18,0,0,0,48,48
+RT4 hot then cool,B1.18,0,0,0,48,48
+RT1 open,B1.18,48,48,0,0,48
+RT2 open,B1.18,0,0,0,48,48
+RT3 open,B1.18,0,0,0,48,48
+RT4 open,B1.18,0,0,0,48,48
+RT1 shorted,B1.18,48,48,0,0,48
+RT2 shorted,B1.18,0,0,0,48,48
+RT3 shorted,B1.18,0,0,0,48,48
+RT4 shorted,B1.18,0,0,0,48,48
+hot start RT all 60 C,B1.18,48,48,48,0,48
+cold start 0 C,B1.18,48,48,48,0,48
+power cycle after J8 short,B1.18,48,48,48,0,48

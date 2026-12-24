@@ -1,0 +1,24 @@
+B1.16 U13 averaged surrogate
+Bdrv drv 0 V=min(24,max(0,v(raw)+0.34393597416916194*(5.1-v(raw))-0.33175218421908215*(i(Lbuck)-i(Vload))))
+Rdelay drv ctl 1k
+Cdelay ctl 0 1n ic=5.1
+Epower sw 0 ctl 0 1
+Lbuck sw raw 3.3u ic=0
+Resr raw cap 0.004
+Cbank cap 0 26.4u ic=5.1
+Vload raw intermediate 0
+Rpath intermediate intermediate2 0.045
+Resrb jack aux 0.006
+Cout aux 0 90.0u ic=5.1
+L9 intermediate2 jack 0.001u
+Rharness jack line 0.07175
+Lbranch line board 1.175u
+Lline board remote .15u
+Rbulk board bulk 0.015
+Clegs board 0 26.4u ic=5.1
+Cbulk bulk 0 704u ic=5.1
+Iload remote 0 PWL(0 0 200u 0 210u 2 700u 2 710u 0 1m 0)
+Rbleed raw 0 10k
+.options method=gear reltol=0.0001
+.tran 0.2u 1m uic
+.end

@@ -1,0 +1,16 @@
+B1.16 • Engineering hold. Check regulation, short pulses and Q5 SOA on hardware.
+Dynamic step outside rail band in 0 of 24 surrogate cases
+Dynamic boot outside rail band in 0 of 6 surrogate cases
+Nominal shared fast trip threshold crossings 0/648
+U15 loaded 1344uF complete Vport=11.7277 peak source A=5.167
+U15 loaded 1680uF complete Vport=11.7277 peak source A=5.2918
+U15 loaded 2016uF complete Vport=11.7277 peak source A=5.4179
+U15 fast 2016uF complete Vport=11.7288 peak source A=6.0626
+U15 slow 2016uF complete Vport=11.7255 peak source A=5.2574
+U15 shorted 2016uF complete Vport=0.0012 peak source A=0.0418
+U17 overload 470uF complete Vport=2.6881 peak source A=3.8122
+U17 loaded 0uF complete Vport=3.3238 peak source A=3.4756
+U12 loaded 0uF complete Vport=5.0395 peak source A=3.3272
+U15 shorted 2016uF complete Vport=0.0041 peak source A=0.0417
+Live J2 fault complete — wire peak 114.292 A, gate-source peak 12.084 V
+Do not use shorted peak current or energy estimates for part ratings.

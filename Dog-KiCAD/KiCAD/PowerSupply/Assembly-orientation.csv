@@ -18,7 +18,6 @@ C133,F,+,OUT8,151.8,117.85,center
 C126,F,+,STORE1,14.75,117.85,center
 D18,F,K,EN3,122.45,78.0,left
 D20,F,K,LED3,150.15,84.0,left
-J2,F,GND,GND,51.4,101.0,center
 D11,F,K,OV2,59.225,81.0,left
 J1,F,GND,GND,19.0,47.0,center
 U6,F,pin 1,EN2,74.025,81.3,upper left
@@ -79,3 +78,16 @@ U11,B,pin 1,PG2,74.025,81.65,lower left
 D21,B,K,OUT8,147.6,96.0,left
 U17,B,pin 1,P33,140.0875,92.75,lower left
 L9,F,Nonpolar vertical axis,/OUT2,35.15,103.5,lower center
+J21,T,GND,GND,43.25,100.5,upper left
+J22,T,GND,GND,54,100.5,upper left
+J23,T,GND,GND,64.75,100.5,upper left
+J24,T,GND,GND,43.25,116.7,upper left
+J25,T,GND,GND,64.75,116.7,upper left
+RV21,T,counterclockwise end,FANLO,43.01,93.9,upper left
+RV22,T,counterclockwise end,FANLO,53.76,93.9,upper left
+RV23,T,counterclockwise end,FANLO,64.51,93.9,upper left
+RV24,T,counterclockwise end,FANLO,43.01,110.1,upper left
+RV25,T,counterclockwise end,FANLO,64.51,110.1,upper left
+U30,B,pin 1,PWM2,59.45,107.39,upper right
+U31,B,pin 1,FANTRI,52.34,96.05,upper right
+U32,B,pin 1,FANTRI,68.14,95.65,upper right

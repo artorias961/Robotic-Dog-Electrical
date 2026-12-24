@@ -1,0 +1,138 @@
+* Dead short on J8 (or J3), breaker opens, stored inductor current lifts the raw rail toward the U8 trip
+* Constant on-time converter with real L and ceramics, short at the connector, U7/U16 trip, then U8 comparator with its 1 nF filter.
+* Default is the 3.3 V rail. For the 5 V rail: vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ov nominal 5.60 V.
+* README says a J8 fault stops J8 only. If s_peak passes 2.5 V for longer than the 1 us comparator delay the OFF latch stops the WHOLE board.
+* ASSUMED: on-time control law, 0.25 us minimum off time, kv ceramic share.
+* Component values: board.txt (B1.21). Run in KiCad ngspice: source this file, results print as name = value.
+.param vset=3.384   ; V
+.param lx=2.2u   ; H
+.param fsw=500k   ; Hz
+.param rtop=4750   ; R55 (R53 = 12.4k for 5 V)
+.param vref=2.5   ; U9. Worst case with drift and offset 2.479
+.param ival=7.5   ; valley limit 6.3-8.6 A
+.param ibr=3.498   ; per breaker
+.param ilm=3.65369   ; U17
+.param kv=0.95   ; ceramic share
+.param iload=3   ; A before the short
+.param cbk=4.5m   ; polymer bank
+.param cbc=375u   ; ceramic bank
+.param cflt=1n   ; C58 (C57 for 5 V)
+.param rsh=1m
+.param lsh=20n
+Vin vin 0 24
+Bsw sw 0 V=V(q)>0.5 ? 24-26m*i(Lx) : -12m*i(Lx)
+Lx sw rail {lx} ic={iload}
+Rlx rail 0 1meg
+Bq 0 q I=20m*((V(q)>0.5 ? (V(ton)<1 ? 1 : 0) : (V(trg)>0.5 ? 1 : 0))-V(q))
+Cq q 0 0.1n ic=0
+Bton 0 ton I=V(q)>0.5 ? 1u*{fsw}*24/{vset} : -V(ton)*50
+Cton ton 0 1u ic=0
+Btoff 0 toff I=V(q)>0.5 ? -V(toff)*50 : (V(toff)<2 ? 1u/0.25u : 0)
+Ctoff toff 0 1u ic=0
+Bil il 0 V=i(Lx)
+Ril il ilf 1k
+Cil ilf 0 20n ic={iload}
+Btrg trg 0 V=u({vset}-V(rail)-10m*(V(il)-V(ilf)))*u(V(toff)-1)*u({ival}-V(il))
+Rtrg trg 0 1meg
+Cr rail re {89u*kv} ic={vset}
+Rre re 0 1m
+RTOP rail smon {rtop}
+R56 smon 0 10k
+C58 smon 0 {cflt} ic={vset*10000/(10000+rtop)}
+Bcmp 0 cmp I=V(smon)>{vref} ? 1u/1u : -V(cmp)*5
+Ccmp cmp 0 1u ic=0
+Boff 0 off I=1m*((u(V(cmp)-1)+u(V(off)-0.5)>0.5 ? 1 : 0)-V(off))
+Coff off 0 0.1n ic=0
+XA rail p vx 0 vx pga dva TPS259474L ilim={ibr} ton0=1 v0={vset}
+XB rail p vx 0 vx pgb dvb TPS259474L ilim={ibr} ton0=1 v0={vset}
+Vx vx 0 2
+Cda dva 0 10n ic={vset+5}
+Cdb dvb 0 1p ic={vset+5}
+Rpga pga vx 10k
+Rpgb pgb vx 10k
+Cp p 0 10u ic={vset}
+Dp 0 p SS54
+XL p o vx dvl TPS259830L ilim={ilm} ton0=1 v0={vset}
+Cdl dvl 0 47n ic={vset+5}
+Cbc o oc {cbc} ic={vset-0.03}
+Lbc oc ocr 0.8n
+Rbc ocr 0 1m
+Cbk o ok1 {cbk} ic={vset-0.03}
+Lbk ok1 ok2 3n
+Rbk ok2 0 4m
+Bload o 0 I={iload}*min(1,max(0,V(o)))
+Lsh o ls1 {lsh} ic=0
+Rsh ls1 ls2 {rsh+2m}
+Bshs ls2 0 I=V(ls2)*(1m+2000*0.5*(1+tanh((time-60u)/50n)))
+* ---- TPS259474L (U5-U7, U10, U11, U16), BEHAVIOURAL, not a TI model. SLVSFC9C numbers:
+*  EN and OVLO 1.2/1.09 V, OVLO acts in 1.2 us, circuit breaker latches in 2 us above 1.2x limit with ITIMER open,
+*  fast trip 0.5 us above 2.01x limit, ramp = 2 uA / C(dVdt), 28 mohm, blocks reverse current. PG 12 us.
+.subckt TPS259474L in out en ov pgth pg dv ilim=3.498 ron=28.2m ton0=0 v0=0
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 5n ic={ton0}
+Boq 0 oq I=1m*((V(ov)>(V(oq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(oq))
+Coq oq 0 1.73n ic=0
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(oq))*u(0.5-V(lat))*u(V(in)-2.5)-V(gon))
+Cg gon 0 0.1n ic={ton0}
+Cin dv 0 71p ic={v0+5*ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 2u : 0) : -V(dv)/50
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bst st 0 V=V(in)-V(out)>0.6 ? 1 : 0
+Rst st 0 1meg
+Bch a out I=V(gon)*max(0,V(up)>0.5 ? V(dem) : min(V(dem),{ilim}))
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? 1 : u(0.15-V(in)+V(out)))-V(up))
+Cup up 0 10n ic={ton0}
+Bcb 0 cb I=V(up)>0.5 ? (i(Vs)>{2.01*ilim} ? 1u/0.5u : (i(Vs)>{1.2*ilim} ? 1u/2u : (i(Vs)>{ilim} ? 1u/20u : -V(cb)*1))) : -V(cb)*1
+Ccb cb 0 1u ic=0
+Blat 0 lat I=1m*((V(en)<0.5 ? 0 : (u(V(cb)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 0.1n ic=0
+Bpgo 0 pgo I=1m*(V(up)*u(V(pgth)-(V(pgo)>0.5 ? 1.09 : 1.2))-V(pgo))
+Cpgo pgo 0 17n ic={ton0}
+Bpg pg 0 I=V(pgo)>0.5 ? V(pg)*1e-7 : V(pg)/50
+.ends
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 10n 250u 0 10n uic
+.control
+run
+meas tran rail_before avg v(rail) from=40u to=58u
+meas tran il_max max i(lx) from=60u to=200u
+meas tran i_limiter_peak max i(v.xl.vs) from=59u to=200u
+meas tran rail_peak max v(rail) from=60u to=250u
+meas tran s_peak max v(smon) from=60u to=250u
+meas tran breaker_latched max v(xa.lat)
+meas tran board_off max v(off)
+.endc
+.end

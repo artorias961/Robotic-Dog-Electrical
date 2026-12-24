@@ -1,0 +1,6 @@
+Condition,Raw V,PC pair A,J3 A,U6/U11 pair mOhm separately,PCB effective mOhm,U12 mOhm,Wire pair mOhm,All contacts and joints mOhm,Branch mOhm,Branch drop mV,Additional error mV,CN2 V,Target met
+Model at 80 C with allocated component losses,5.005805,3,3,22.5,5.3314,5.5,2.5,4,17.3314,51.9942,-30,4.856311,True
+Allocated hot limits,5.005805,3,3,22.5,7,5.5,2.5,4,19.0,57.0,-30,4.851305,True
+Acceptance boundary,5.005805,3,3,22.5,7,5.5,2.5,5,20.0,60.0,-30,4.848305,True
+High no load,5.194807,0,0,0,0,0,0,0,0,0,30,5.224807,True
+Example failing contacts,5.005805,3,3,22.5,7,5.5,2.5,10,25.0,75.0,-30,4.833305,False
