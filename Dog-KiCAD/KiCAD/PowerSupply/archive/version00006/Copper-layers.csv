@@ -1,0 +1,3 @@
+Order,KiCad layer,Use,Finished copper (um)
+1,F.Cu,24 V and 5 V distribution plus switching circuits and ground,70
+2,B.Cu,12 V and 3.3 V distribution plus fuse routes and ground,70

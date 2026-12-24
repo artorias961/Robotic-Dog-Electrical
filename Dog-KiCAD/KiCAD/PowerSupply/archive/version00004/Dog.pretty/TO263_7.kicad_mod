@@ -1,0 +1,207 @@
+(footprint "TO263_7"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.35 7.49 0)
+		(layer "F.SilkS")
+		(uuid "681830be-7d2a-4601-baea-165f717558c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO263_7"
+		(at -7.65 -3.81 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6aace6d2-2c47-4bcf-bbd5-d1c32b270d54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1daf71d9-6af2-4a94-9cfe-0c4ddd96d419")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06876643-45d2-4dd6-ba76-a8e65a17db31")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.9 -4.66)
+		(end -8.65 -4.66)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d7f79de8-4de7-40eb-b172-5e56a19c575c")
+	)
+	(fp_line
+		(start -3.65 -5.71)
+		(end 6.55 -5.71)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "40e34efb-1072-45dd-b978-86c89532e288")
+	)
+	(fp_line
+		(start -3.65 5.74)
+		(end 6.55 5.74)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b6968508-4d5b-4155-8c0a-5b05b126e037")
+	)
+	(fp_line
+		(start 6.55 -5.71)
+		(end 6.55 5.74)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73859af3-9416-47c7-a38d-51a56c7850fb")
+	)
+	(fp_line
+		(start -10.2 -5.65)
+		(end 6.45 -5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d2677157-ad0c-4e66-bf70-d36fd60c0623")
+	)
+	(fp_line
+		(start -10.2 5.65)
+		(end -10.2 -5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b467a97a-4ac1-46de-9b0d-8f1368f79d23")
+	)
+	(fp_line
+		(start 6.45 -5.65)
+		(end 6.45 5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1f215522-0870-4b84-b675-092f3f0bd4b2")
+	)
+	(fp_line
+		(start 6.45 5.65)
+		(end -10.2 5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d089158f-7516-43d8-870b-161fe618c9d5")
+	)
+	(pad "" smd rect
+		(at -0.75 -2.6)
+		(size 3.9 4.5)
+		(layers "F.Paste")
+		(uuid "41b55663-9668-4d25-bbc0-ab5699fc93f6")
+	)
+	(pad "" smd rect
+		(at -0.75 2.6)
+		(size 3.9 4.5)
+		(layers "F.Paste")
+		(uuid "0db8fa96-160c-4d58-9faa-72595e01bc97")
+	)
+	(pad "" smd rect
+		(at 3.75 -2.6)
+		(size 3.9 4.5)
+		(layers "F.Paste")
+		(uuid "d985bed1-e652-4e0b-bdb3-e522823e8c32")
+	)
+	(pad "" smd rect
+		(at 3.75 2.6)
+		(size 3.9 4.5)
+		(layers "F.Paste")
+		(uuid "e5313703-16b1-4d63-8fde-e3bbfd00ff5d")
+	)
+	(pad "1" smd rect
+		(at -7.65 -3.81)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5d9fef70-effa-40b4-a89e-2ec95d2d9100")
+	)
+	(pad "2" smd rect
+		(at -7.65 -2.54)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "549dcf84-6061-45da-99cc-ea8703ae3d39")
+	)
+	(pad "3" smd rect
+		(at -7.65 -1.27)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4c0605be-7536-4061-8b22-fe4b5ef565f3")
+	)
+	(pad "4" smd rect
+		(at -7.65 0)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eab00d94-944c-445d-b1d6-ec89ffe1d4b5")
+	)
+	(pad "4" smd rect
+		(at 1.5 0)
+		(size 9.4 10.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2ae6ef10-7e34-45f3-a752-903a89532944")
+	)
+	(pad "5" smd rect
+		(at -7.65 1.27)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1ac7f8d6-b418-4a9f-a68c-41012be22c9c")
+	)
+	(pad "6" smd rect
+		(at -7.65 2.54)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "74ba9252-9dbc-4ebe-80de-e34b9480af70")
+	)
+	(pad "7" smd rect
+		(at -7.65 3.81)
+		(size 4.6 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2b8fb4c9-7429-44d3-8b2e-ba56ba61277b")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-263-7_TabPin4.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

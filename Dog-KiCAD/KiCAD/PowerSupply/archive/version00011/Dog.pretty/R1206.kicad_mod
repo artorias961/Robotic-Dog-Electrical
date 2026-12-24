@@ -1,0 +1,127 @@
+(footprint "R1206"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.1 0)
+		(layer "F.SilkS")
+		(uuid "af18ce81-4520-44c6-873e-c788f0c57e83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R1206"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "edd9ac45-7f82-45ec-aa94-c4f0701a24df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "53918142-5110-4ed7-ac09-85e2e0de2659")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "568d081d-0974-4cd0-9c41-e903f8a55526")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.8 -0.9)
+		(end 0.8 -0.9)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9d09ffe7-2f26-40c1-ae81-7d29c9c0627d")
+	)
+	(fp_line
+		(start -0.8 0.9)
+		(end 0.8 0.9)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "273fccad-9374-4899-bf88-5a05ec446c86")
+	)
+	(fp_line
+		(start -2.28 -1.17)
+		(end 2.28 -1.17)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9dc1223a-1928-4138-84c0-a88ea049b7b0")
+	)
+	(fp_line
+		(start -2.28 1.17)
+		(end -2.28 -1.17)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f08f5ed0-b03b-4b4f-82ba-8b24e319feac")
+	)
+	(fp_line
+		(start 2.28 -1.17)
+		(end 2.28 1.17)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6faf0e6f-07a5-4179-8049-3f214cc42cf1")
+	)
+	(fp_line
+		(start 2.28 1.17)
+		(end -2.28 1.17)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9e0fbefb-a49c-4433-9cc1-30874cab46df")
+	)
+	(pad "1" smd rect
+		(at 1.4625 0)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "25a644be-e245-413b-9948-b36fbd63afdc")
+	)
+	(pad "2" smd rect
+		(at -1.4625 0)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8af330e3-4aa8-41a7-8657-1628ec53d1d1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

@@ -1,0 +1,8 @@
+Board port,Use,DC,Label color,Fixed lead,Molex source receptacle,Molex load plug,Positive cavity,Ground cavity,Unwired cavities
+J2,12V spare,12 V,Orange,"Soldered 14 AWG pair to dedicated load, strain relieved",None,None,pad 2,pad 1,
+J3,LattePanda Gen 1 CN2 direct,5 V,Blue,"XT60-M to CN2, 14 AWG copper, 100 mm max per conductor",None,None,CN2 5V,CN2 GND,No intermediate plug
+J4,Leg 1,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
+J5,Leg 2,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
+J6,Leg 3,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
+J7,Leg 4,5 V,Violet,XT60-M,39-01-2060,39-01-3063,3,6,"1,2,4,5"
+J8,Sensor option,3.3 V,White,"Soldered 14 AWG pair to dedicated load, strain relieved max 100 mm each lead",None,None,pad 2,pad 1,

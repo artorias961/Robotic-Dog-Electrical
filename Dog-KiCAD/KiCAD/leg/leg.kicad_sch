@@ -5,6 +5,121 @@
 	(uuid "bc58d53f-eed6-4f27-bd6d-6ff78f5996c1")
 	(paper "A4")
 	(lib_symbols
+	(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Adafruit_Modules:Adafruit_INA228_Breakout"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1516,7 +1631,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "teensy:Teensy4.1"
+		(symbol "LegPower:Teensy4.1"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2403,7 +2518,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 27.94 49.53 180)
 					(length 5.08)
 					(name "3V3"
@@ -2421,7 +2536,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin passive line
 					(at 27.94 52.07 180)
 					(length 5.08)
 					(name "GND"
@@ -2967,7 +3082,7 @@
 		)
 		(uuid "4cf4a583-8048-4860-b1c6-ef52a1f5b5fc")
 	)
-	(text "Cut the VIN-VUSB pad on the Teensy if USB\nand the battery can be connected at the same time."
+	(text "Cut the VIN-VUSB pad on the Teensy if USB\nand external VIN can be connected together."
 		(exclude_from_sim no)
 		(at 35.56 152.4 0)
 		(effects
@@ -3052,12 +3167,7 @@
 		(color 0 0 0 0)
 		(uuid "51a4dfff-1938-4882-8a72-062feed09dfb")
 	)
-	(junction
-		(at 120.65 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57079a30-6c64-4e82-b982-6786776aca43")
-	)
+
 	(junction
 		(at 149.86 128.27)
 		(diameter 0)
@@ -3076,12 +3186,7 @@
 		(color 0 0 0 0)
 		(uuid "9ecb55c5-bccf-4ccf-9961-c03fb5c2c40e")
 	)
-	(junction
-		(at 104.14 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b46ac2f9-c180-4371-ad32-eeb4bd48da29")
-	)
+
 	(junction
 		(at 144.78 88.9)
 		(diameter 0)
@@ -3210,16 +3315,7 @@
 		)
 		(uuid "22dd6f5f-4d57-40f4-abdf-121db9b2760a")
 	)
-	(wire
-		(pts
-			(xy 119.38 148.59) (xy 120.65 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b951d95-0926-4f04-80d4-a857df9c950c")
-	)
+
 	(wire
 		(pts
 			(xy 144.78 133.35) (xy 140.97 133.35)
@@ -3530,16 +3626,7 @@
 		)
 		(uuid "91064b27-883b-49fb-a0ca-d08118ff6499")
 	)
-	(wire
-		(pts
-			(xy 120.65 127) (xy 120.65 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "912104ef-22f9-464b-bd8f-6eb6b5b53ec1")
-	)
+
 	(wire
 		(pts
 			(xy 31.75 73.66) (xy 35.56 73.66)
@@ -4408,30 +4495,7 @@
 			)
 		)
 	)
-	(global_label "PowerSupply1-"
-		(shape input)
-		(at 119.38 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dec2eba7-dee9-4d36-9c01-7bf2aa1cc18f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6993 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
+
 	(global_label "ALRT1"
 		(shape input)
 		(at 186.69 123.19 180)
@@ -4760,162 +4824,11 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 109.22 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1adf379d-7818-4790-9266-24d2d97863fc")
-		(property "Reference" "#PWR010"
-			(at 109.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 109.22 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 109.22 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d5e4f04-0190-4cd3-81a3-0b4bfce0b05a")
-		)
-		(instances
-			(project "leg"
-				(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 109.22 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41172b58-b78a-45dc-96ad-987cae71fbdd")
-		(property "Reference" "#PWR08"
-			(at 109.22 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 109.22 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 109.22 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca50213f-99ac-4458-b29c-2e6ce53a63be")
-		)
-		(instances
-			(project "leg"
-				(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+	(global_label "LEG_5V" (shape input) (at 109.22 50.8 90)
+  (effects (font (size 1.27 1.27)) (justify left))
+  (uuid "87680f01-f120-4d18-a418-46ec1247cebf"))
+  (text "J4-J7   LOGIC ONLY\nReturn to GND" (at 131 44 0) (effects(font(size 1.2 1.2))(justify left bottom))(uuid "24e6ce0f-0d75-46aa-8d81-318e409d5e35"))
 	(symbol
 		(lib_id "Adafruit_Modules:Adafruit_INA228_Breakout")
 		(at 146.05 109.22 270)
@@ -5179,84 +5092,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 104.14 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "65d1161a-09f7-4a8e-9946-73cc84790c3a")
-		(property "Reference" "#PWR02"
-			(at 104.14 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 104.14 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 104.14 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "476aec97-fb6b-4482-a7c2-99f88fb9a879")
-		)
-		(instances
-			(project "leg"
-				(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:Battery")
 		(at 120.65 138.43 0)
@@ -5535,84 +5371,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 120.65 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e1dcf59-cc86-4ed9-94f5-920cec743b02")
-		(property "Reference" "#PWR07"
-			(at 120.65 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 120.65 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 120.65 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21e01263-a248-4d6c-bf06-de138c60370c")
-		)
-		(instances
-			(project "leg"
-				(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:R")
 		(at 101.6 100.33 0)
@@ -5774,7 +5533,7 @@
 		)
 	)
 	(symbol
-		(lib_id "teensy:Teensy4.1")
+		(lib_id "LegPower:Teensy4.1")
 		(at 63.5 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -6635,7 +6394,88 @@
 			)
 		)
 	)
-	(sheet_instances
+	(symbol(lib_id "power:PWR_FLAG")(at 97.79 50.8 0)(unit 1)(in_bom yes)(on_board yes)(uuid "6c59db3b-5070-49f7-b5e3-d002e4909d7c")
+ (property "Reference" "#FLG01" (at 97.79 47.8 0)(hide yes)(effects(font(size 1 1))))
+ (property "Value" "PWR_FLAG" (at 97.79 47.8 0)(hide yes)(effects(font(size 1 1))))
+ (pin "1"(uuid "bbe389fa-9fb6-453c-8576-026ffcbabbd9"))
+ (instances(project "leg"(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"(reference "#FLG01")(unit 1)))))
+(symbol(lib_id "power:PWR_FLAG")(at 116.84 53.34 0)(unit 1)(in_bom yes)(on_board yes)(uuid "e81e6264-5307-408e-b532-bc18be19b475")
+ (property "Reference" "#FLG02" (at 116.84 50.34 0)(hide yes)(effects(font(size 1 1))))
+ (property "Value" "PWR_FLAG" (at 116.84 50.34 0)(hide yes)(effects(font(size 1 1))))
+ (pin "1"(uuid "57ca6d2b-0793-442c-899d-d3c075e1106b"))
+ (instances(project "leg"(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"(reference "#FLG02")(unit 1)))))
+(symbol(lib_id "power:PWR_FLAG")(at 120.65 128.27 0)(unit 1)(in_bom yes)(on_board yes)(uuid "38408794-06d9-464f-a9ae-420d0a31a827")
+ (property "Reference" "#FLG03" (at 120.65 124 0)(hide yes)(effects(font(size 1 1))))
+ (property "Value" "PWR_FLAG" (at 120.65 124 0)(hide yes)(effects(font(size 1 1))))
+ (pin "1"(uuid "c1fd8cac-8f34-40ce-800a-bffdcc419293"))
+ (instances(project "leg"(path "/bc58d53f-eed6-4f27-bd6d-6ff78f5996c1"(reference "#FLG03")(unit 1)))))
+(no_connect(at 35.56 58.42)(uuid "656ad03c-d637-4095-87a7-1a3361e2c05a"))
+(no_connect(at 35.56 60.96)(uuid "9160f011-0014-484f-8556-b7ce3bfcd579"))
+(no_connect(at 35.56 63.50)(uuid "6798af1a-03ef-4bb2-870c-0ffb4454a323"))
+(no_connect(at 35.56 66.04)(uuid "d2d56914-200e-4d26-9364-a655b1444b3c"))
+(no_connect(at 35.56 83.82)(uuid "9b6c63ce-0dc9-49a9-8edc-e9fd8319b8e2"))
+(no_connect(at 35.56 86.36)(uuid "6de8449d-5223-4f5f-9625-e9d63d844e88"))
+(no_connect(at 35.56 88.90)(uuid "65ad3db0-d4be-4c2c-af4f-3269fd8de73f"))
+(no_connect(at 35.56 91.44)(uuid "736e4f62-da8c-48c9-b90f-eae9ff139a85"))
+(no_connect(at 35.56 91.44)(uuid "ed928888-0e4d-4c22-898f-7c84fe5f149d"))
+(no_connect(at 35.56 93.98)(uuid "30e64aa1-28c2-4c1c-b30a-d97e12f2b9c3"))
+(no_connect(at 35.56 96.52)(uuid "65bdff36-2c90-41aa-b8f3-b3c159b0c9af"))
+(no_connect(at 35.56 99.06)(uuid "d30e4c2d-514f-494b-825b-3617a3eff6e3"))
+(no_connect(at 35.56 101.60)(uuid "b0ce15cd-6ba9-483f-9717-20c5be86498a"))
+(no_connect(at 35.56 104.14)(uuid "b2818aeb-18f1-4ee8-89c0-a65c60165d2e"))
+(no_connect(at 35.56 106.68)(uuid "57abbad7-9308-459b-a1d8-18614c2ebfb1"))
+(no_connect(at 35.56 109.22)(uuid "1d41d68d-c468-4b20-acc1-32c6d4ba118f"))
+(no_connect(at 35.56 111.76)(uuid "89bcfe07-3a71-4b3f-90a5-377303fe237b"))
+(no_connect(at 35.56 114.30)(uuid "6ad86109-0d84-4cfa-b599-e71a4e68644b"))
+(no_connect(at 35.56 119.38)(uuid "193350ed-9981-497e-a203-0673f111b4d1"))
+(no_connect(at 35.56 121.92)(uuid "b202a1f5-ab3d-49da-98d4-7359751e7459"))
+(no_connect(at 35.56 125.73)(uuid "a8b6ded2-18a2-4ca3-99f7-18c817ad307d"))
+(no_connect(at 35.56 128.27)(uuid "74b9f76c-7944-4128-81df-0c904643bae6"))
+(no_connect(at 35.56 130.81)(uuid "fea729e3-7a6a-462f-8ad1-f1dfb8550b2e"))
+(no_connect(at 35.56 133.35)(uuid "2cedc010-89d3-4c5a-a62a-3373071180eb"))
+(no_connect(at 35.56 133.35)(uuid "14a20dec-1dff-47fa-ab26-4d28b2aab2a9"))
+(no_connect(at 35.56 135.89)(uuid "f6524c02-bae3-41ad-a132-ccf5fad7c66f"))
+(no_connect(at 35.56 135.89)(uuid "1dc4335a-3689-471d-ba30-202cf5ade956"))
+(no_connect(at 55.88 143.51)(uuid "8fba0d5a-5c9e-4609-970e-0ff0c541fd5b"))
+(no_connect(at 55.88 143.51)(uuid "928ed66d-1774-4eca-a1f4-ac6853831813"))
+(no_connect(at 59.69 143.51)(uuid "4efc3a02-a222-44bc-920b-f85d4a379265"))
+(no_connect(at 59.69 143.51)(uuid "bb9f5ef1-3111-42a3-afb6-4efaf196fa5a"))
+(no_connect(at 63.50 143.51)(uuid "3e9fb663-44d3-4293-91a0-e8c0afedbc3a"))
+(no_connect(at 63.50 143.51)(uuid "2762beb5-519e-4f6f-a170-0f9de8606410"))
+(no_connect(at 67.31 143.51)(uuid "8da7f72a-f540-42c6-99dd-2a576be45808"))
+(no_connect(at 67.31 143.51)(uuid "71b4e33e-4756-489b-87a9-843989b1de41"))
+(no_connect(at 71.12 143.51)(uuid "e879a5f3-2696-44f6-bae6-6b74485ad756"))
+(no_connect(at 71.12 143.51)(uuid "53e3d482-c02d-4575-9bea-bb3ec2cfa2e1"))
+(no_connect(at 91.44 52.07)(uuid "26936b6c-89aa-46c5-a741-e61e30471af3"))
+(no_connect(at 91.44 63.50)(uuid "4dc2abf0-a128-4b78-ab99-0ec71fe00c07"))
+(no_connect(at 91.44 66.04)(uuid "b235ad66-6194-4cf6-8e64-bf900d7bb7cb"))
+(no_connect(at 91.44 68.58)(uuid "86fe3a05-c3b9-4f55-8144-32502dcf218b"))
+(no_connect(at 91.44 71.12)(uuid "a755da2f-07f7-4a76-81e9-020cf2f88c66"))
+(no_connect(at 91.44 78.74)(uuid "c2f67ef8-224f-455a-aaea-91c88b63fa56"))
+(no_connect(at 91.44 81.28)(uuid "02cc5bc6-7ec3-499f-8213-dd5fdcfeefc3"))
+(no_connect(at 91.44 83.82)(uuid "7b90829f-ade5-48c8-8b42-0f01a25c2559"))
+(no_connect(at 91.44 86.36)(uuid "cabca485-d912-4e52-86f1-e18aadcf44d8"))
+(no_connect(at 91.44 88.90)(uuid "dc75e09f-d0cd-4db4-b907-4926eaca2e51"))
+(no_connect(at 91.44 91.44)(uuid "a099d13d-3f44-4eca-be9e-420bd4294453"))
+(no_connect(at 91.44 91.44)(uuid "244df8bb-5bb2-4a73-831d-08a5fe520966"))
+(no_connect(at 91.44 93.98)(uuid "865f3a24-c018-45d0-96c3-d701b5782551"))
+(no_connect(at 91.44 96.52)(uuid "fe0a3f59-d202-4855-992d-b7a44fe19573"))
+(no_connect(at 91.44 99.06)(uuid "c7a91c3c-d073-495f-bc64-d922d8a45f93"))
+(no_connect(at 91.44 101.60)(uuid "802a202f-d55d-43bc-9a71-b6746937344d"))
+(no_connect(at 91.44 104.14)(uuid "2fdc794e-9949-48d2-9f23-19e1ad5607e8"))
+(no_connect(at 91.44 106.68)(uuid "345a3d0d-7696-4f82-a058-2273caf214e0"))
+(no_connect(at 91.44 109.22)(uuid "788f57ac-f5f2-4a8a-9f83-92c22f08e9ce"))
+(no_connect(at 91.44 111.76)(uuid "5adf4f09-9042-4ffe-968f-ba6a642efc11"))
+(no_connect(at 91.44 114.30)(uuid "1f5bbfe7-17f9-489e-b6b4-975ce838939f"))
+(no_connect(at 91.44 120.65)(uuid "8a1fd31c-369e-48ea-a051-ba71ccd5bf19"))
+(no_connect(at 91.44 123.19)(uuid "cf12b1e8-faf5-4e78-a0fb-4ae560e9b11a"))
+(no_connect(at 91.44 123.19)(uuid "39445431-fe0a-47ef-b202-b19ffd30d597"))
+(no_connect(at 91.44 125.73)(uuid "50ae6520-558f-4e59-afd5-f9e096b38903"))
+(no_connect(at 91.44 128.27)(uuid "c64faff4-b650-49bd-b327-53d08f79cbfd"))
+(no_connect(at 91.44 130.81)(uuid "c6e5e607-8620-47cf-92f7-8011b7e3648f"))
+(no_connect(at 91.44 133.35)(uuid "c28261c0-684c-442d-ace3-1559523d3eca"))
+(global_label "Vout"(shape input)(at 109.22 93.98 90)(effects(font(size 1.27 1.27))(justify left))(uuid "d44c2869-b4fc-4715-b8e2-dc21ed9425ef"))
+(sheet_instances
 		(path "/"
 			(page "1")
 		)

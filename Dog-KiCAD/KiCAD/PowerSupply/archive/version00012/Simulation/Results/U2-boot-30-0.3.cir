@@ -1,0 +1,15 @@
+B1.12 U2 averaged surrogate
+Bdrv drv 0 V=min(24,max(0,v(raw)+2.3215678256418433*(5.1-v(raw))-0.9952565526572463*(i(Lbuck)-i(Vload))))
+Rdelay drv ctl 1k
+Cdelay ctl 0 1n ic=5.1
+Epower sw 0 ctl 0 1
+Lbuck sw raw 3.3u ic=0
+Resr raw cap 0.004
+Cbank cap 0 19.8u ic=5.1
+Rpath raw remote 0.039433
+Vload remote sink 0
+Iload sink 0 PWL(0 0 100u 0 120u 1.6 200u 1.6 205u 2 300u 2 310u 3 400u 3 405u 1.6 700u 1.6 710u 2.6 850u 2.6 860u 1.6)
+Rbleed raw 0 10k
+.options method=gear reltol=0.0001
+.tran 0.2u 1m uic
+.end

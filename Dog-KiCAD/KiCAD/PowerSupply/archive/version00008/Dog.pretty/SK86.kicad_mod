@@ -1,0 +1,137 @@
+(footprint "SK86"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6.6 0)
+		(layer "F.SilkS")
+		(uuid "823c7f64-0779-48c6-967c-4e83fd6771d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SK86"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87c5e563-b713-45ba-8777-f747f2022a28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "378b1df8-76b1-4a6d-9a1f-9756615780d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "081dacc6-095e-4c8c-ae9d-00ed20e6e71d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.25 5.3)
+		(end -3.25 -4.6)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "62cdb1a5-2708-4f5c-9337-0eac5d184cac")
+	)
+	(fp_line
+		(start -3.25 5.3)
+		(end 3.25 5.3)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "55bda76e-1f3e-4181-8e88-c2cafbcb170a")
+	)
+	(fp_line
+		(start 3.25 5.3)
+		(end 3.25 -4.6)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3e4d5aa0-71a7-4b88-aa59-a2732789e9b5")
+	)
+	(fp_line
+		(start -3.42 -5.2)
+		(end 3.42 -5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "30576fcc-3576-40da-95e3-bf25f50c8b17")
+	)
+	(fp_line
+		(start -3.42 5.2)
+		(end -3.42 -5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "853dada8-4a67-4229-a7e0-d40719dbe7fa")
+	)
+	(fp_line
+		(start 3.42 -5.2)
+		(end 3.42 5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "34e8bab3-0d79-49d3-83df-6641e49b72f4")
+	)
+	(fp_line
+		(start 3.42 5.2)
+		(end -3.42 5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b43b400-a5ed-4478-b084-faed479fa829")
+	)
+	(pad "1" smd rect
+		(at 0 3.25)
+		(size 3.4 3.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "24df3e24-8e32-47e9-a2e4-7088be88b2bb")
+	)
+	(pad "2" smd rect
+		(at 0 -3.25)
+		(size 3.4 3.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7cac7e56-0f7f-4513-b1a2-8de66ace1e8f")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 90)))
+)

@@ -1,0 +1,2141 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "CB0805"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CB0805"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:CB0805"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CB0805_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -0.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.7 -2.5) (xy -0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 -2.5) (xy 0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CB0805_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "DO214AB"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "DO214AB"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:DO214AB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "DO214AB_0_1"
+			(rectangle
+				(start -5.08 3)
+				(end 5.08 -3)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "DO214AB_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "HF0805"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "HF0805"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:HF0805"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "HF0805_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -0.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.7 -2.5) (xy -0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 -2.5) (xy 0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "HF0805_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "NANO2"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "NANO2"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:NANO2"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "NANO2_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3 -1) (xy 3 -1) (xy 3 1) (xy -3 1) (xy -3 -1)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "NANO2_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "PMOS_D2PAK"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 0 11.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PMOS_D2PAK"
+			(at 0 9.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:PMOS_D2PAK"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PMOS_D2PAK_0_1"
+			(rectangle
+				(start -5.08 7.62)
+				(end 5.08 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PMOS_D2PAK_1_1"
+			(pin passive line
+				(at -10.16 -5.08 0)
+				(length 5.08)
+				(name "G"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -10.16 5.08 0)
+				(length 5.08)
+				(name "D"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 5.08 180)
+				(length 5.08)
+				(name "S"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "R1206"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "R1206"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:R1206"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R1206_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -3 0) (xy -3 -1.25) (xy 3 -1.25) (xy 3 1.25) (xy -3 1.25) (xy -3 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R1206_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SK86"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SK86"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:SK86"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SK86_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.4 -2) (xy -1.7 -2) (xy -1.7 2) (xy -1 2)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.7 0) (xy 1.7 2) (xy 1.7 -2) (xy -1.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SK86_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "K"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "A"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SRP1770"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "L"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SRP1770"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:SRP1770"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SRP1770_0_1"
+			(arc
+				(start -5.08 0)
+				(mid -3.81 1.27)
+				(end -2.54 0)
+				(stroke
+					(width 0.3)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.54 0)
+				(mid -1.27 1.27)
+				(end 0 0)
+				(stroke
+					(width 0.3)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 0)
+				(mid 1.27 1.27)
+				(end 2.54 0)
+				(stroke
+					(width 0.3)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 0)
+				(mid 3.81 1.27)
+				(end 5.08 0)
+				(stroke
+					(width 0.3)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SRP1770_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "T495L"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "T495L"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:T495L"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "T495L_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -0.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3 1.8) (xy -1.6 1.8)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.3 1.1) (xy -2.3 2.5)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.7 -2.5) (xy -0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 -2.5) (xy 0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "T495L_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "+"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "-"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "T495R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "T495R"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:T495R"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "T495R_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -0.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3 1.8) (xy -1.6 1.8)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.3 1.1) (xy -2.3 2.5)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.7 -2.5) (xy -0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.7 -2.5) (xy 0.7 2.5)
+				)
+				(stroke
+					(width 0.45)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "T495R_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "+"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "-"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TO263_7"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TO263_7"
+			(at 0 12.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:TO263_7"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TO263_7_0_1"
+			(rectangle
+				(start -10.16 11)
+				(end 10.16 -11)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TO263_7_1_1"
+			(pin output line
+				(at 15.24 7.62 180)
+				(length 5.08)
+				(name "SW"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.24 7.62 0)
+				(length 5.08)
+				(name "VIN"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 2.54 180)
+				(length 5.08)
+				(name "CB"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.24 -7.62 0)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -15.24 2.54 0)
+				(length 5.08)
+				(name "NC"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 -7.62 180)
+				(length 5.08)
+				(name "FB"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -2.54 0)
+				(length 5.08)
+				(name "ON/OFF"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "XT60_F"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "XT60_F"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:XT60_F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XT60_F_0_1"
+			(rectangle
+				(start -5.08 3)
+				(end 5.08 -3)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "XT60_F_1_1"
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "-"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "+"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "XT60_M"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "XT60_M"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:XT60_M"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XT60_M_0_1"
+			(rectangle
+				(start -5.08 3)
+				(end 5.08 -3)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "XT60_M_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "-"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "+"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "ZENER123"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.1)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ZENER123"
+			(at 0 4.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Dog:ZENER123"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "ZENER123_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.6 -2) (xy -1.7 -2) (xy -1.7 2) (xy -0.8 2)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.7 0) (xy 1.7 2) (xy 1.7 -2) (xy -1.7 0)
+				)
+				(stroke
+					(width 0.25)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "ZENER123_1_1"
+			(pin passive line
+				(at -10.16 0 0)
+				(length 5.08)
+				(name "K"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 5.08)
+				(name "A"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1 1)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "RGE24"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 39.56 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "RGE24"(at 0 37.56 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:RGE24"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "RGE24_0_1"(rectangle(start -12.7 35.56)(end 12.7 -35.56)(stroke(width 0.25)(type default))(fill(type background))))(symbol "RGE24_1_1"(pin passive line(at -16.51 30.48 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 25.4 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 20.32 0)(length 3.81)(name "B_GATE"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 15.24 0)(length 3.81)(name "DRV"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 10.16 0)(length 3.81)(name "IN_SYS"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 5.08 0)(length 3.81)(name "UVLO"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "OVP"(effects(font(size 1 1)(thickness 0.15))))(number "7"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "8"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -10.16 0)(length 3.81)(name "DVDT"(effects(font(size 1 1)(thickness 0.15))))(number "9"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -15.24 0)(length 3.81)(name "ILIM"(effects(font(size 1 1)(thickness 0.15))))(number "10"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -20.32 0)(length 3.81)(name "MODE"(effects(font(size 1 1)(thickness 0.15))))(number "11"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -25.4 0)(length 3.81)(name "SHDN"(effects(font(size 1 1)(thickness 0.15))))(number "12"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -30.48 0)(length 3.81)(name "IMON"(effects(font(size 1 1)(thickness 0.15))))(number "13"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 30.48 180)(length 3.81)(name "FLT"(effects(font(size 1 1)(thickness 0.15))))(number "14"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 25.4 180)(length 3.81)(name "PGTH"(effects(font(size 1 1)(thickness 0.15))))(number "15"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 20.32 180)(length 3.81)(name "PGOOD"(effects(font(size 1 1)(thickness 0.15))))(number "16"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 15.24 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "17"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 10.16 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "18"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "19"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "20"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "21"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -10.16 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "22"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -15.24 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "23"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -20.32 180)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "24"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -25.4 180)(length 3.81)(name "EP"(effects(font(size 1 1)(thickness 0.15))))(number "25"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "R0603"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "R"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "R0603"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R0603"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "R0603_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "R0603_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "C0603"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "C"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "C0603"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0603"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "C0603_0_1"(polyline(pts(xy -3.81 0)(xy -0.6 0)(xy -0.6 1.6)(xy -0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none)))(polyline(pts(xy 3.81 0)(xy 0.6 0)(xy 0.6 1.6)(xy 0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none))))(symbol "C0603_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "C0805H"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "C"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "C0805H"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C0805H"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "C0805H_0_1"(polyline(pts(xy -3.81 0)(xy -0.6 0)(xy -0.6 1.6)(xy -0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none)))(polyline(pts(xy 3.81 0)(xy 0.6 0)(xy 0.6 1.6)(xy 0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none))))(symbol "C0805H_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "PROBE"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "TP"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "PROBE"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:PROBE"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "PROBE_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "PROBE_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "TP"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "RED0603"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "RED0603"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:RED0603"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "RED0603_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "RED0603_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "SOD323"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "SOD323"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SOD323"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "SOD323_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "SOD323_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "RPW10"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 19.24 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "RPW10"(at 0 17.24 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:RPW10"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "RPW10_0_1"(rectangle(start -12.7 15.24)(end 12.7 -15.24)(stroke(width 0.25)(type default))(fill(type background))))(symbol "RPW10_1_1"(pin passive line(at -16.51 10.16 0)(length 3.81)(name "EN/UVLO"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 5.08 0)(length 3.81)(name "OVLO"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "PG"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "PGTH"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -10.16 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 10.16 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "DVDT"(effects(font(size 1 1)(thickness 0.15))))(number "7"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "8"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "ILM"(effects(font(size 1 1)(thickness 0.15))))(number "9"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -10.16 180)(length 3.81)(name "ITIMER"(effects(font(size 1 1)(thickness 0.15))))(number "10"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "NTC0603"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "RT"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "NTC0603"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:NTC0603"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "NTC0603_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "NTC0603_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "GREEN0805"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "GREEN0805"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:GREEN0805"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "GREEN0805_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "GREEN0805_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "SOT23N"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "Q"(at 0 7.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "SOT23N"(at 0 5.81 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SOT23N"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "SOT23N_0_1"(rectangle(start -3.81 3.81)(end 3.81 -3.81)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -1.2 3)(xy -1.2 -3))(stroke(width 0.24)(type default))(fill(type none))))(symbol "SOT23N_1_1"(pin passive line(at -7.62 2.54 0)(length 3.81)(name "G"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -7.62 -2.54 0)(length 3.81)(name "S"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 2.54 180)(length 3.81)(name "D"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "SMA"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "SMA"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SMA"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "SMA_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "SMA_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "Z123"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "Z123"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:Z123"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "Z123_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "Z123_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "DFN1006"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "D"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "DFN1006"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:DFN1006"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "DFN1006_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background)))(polyline(pts(xy -2 -1.2)(xy -2 1.2)(xy -2 0)(xy 1 1.2)(xy 1 -1.2)(xy -2 0))(stroke(width 0.21)(type default))(fill(type none))))(symbol "DFN1006_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "SO14"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 22 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "SO14"(at 0 20 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:SO14"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "SO14_0_1"(rectangle(start -12.7 18)(end 12.7 -18)(stroke(width 0.25)(type default))(fill(type background))))(symbol "SO14_1_1"(pin passive line(at -16.51 15.24 0)(length 3.81)(name "OUT2"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 10.16 0)(length 3.81)(name "OUT1"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 5.08 0)(length 3.81)(name "VCC"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "IN1-"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "IN1+"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -10.16 0)(length 3.81)(name "IN2-"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -15.24 0)(length 3.81)(name "IN2+"(effects(font(size 1 1)(thickness 0.15))))(number "7"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 15.24 180)(length 3.81)(name "IN3-"(effects(font(size 1 1)(thickness 0.15))))(number "8"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 10.16 180)(length 3.81)(name "IN3+"(effects(font(size 1 1)(thickness 0.15))))(number "9"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "IN4-"(effects(font(size 1 1)(thickness 0.15))))(number "10"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "IN4+"(effects(font(size 1 1)(thickness 0.15))))(number "11"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "12"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -10.16 180)(length 3.81)(name "OUT4"(effects(font(size 1 1)(thickness 0.15))))(number "13"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -15.24 180)(length 3.81)(name "OUT3"(effects(font(size 1 1)(thickness 0.15))))(number "14"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "REF23"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 10 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "REF23"(at 0 8 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:REF23"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "REF23_0_1"(rectangle(start -12.7 6)(end 12.7 -6)(stroke(width 0.25)(type default))(fill(type background))))(symbol "REF23_1_1"(pin passive line(at -16.51 2.54 0)(length 3.81)(name "K"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -2.54 0)(length 3.81)(name "A"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 2.54 180)(length 3.81)(name "AUX"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "R1206H"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "R"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "R1206H"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:R1206H"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "R1206H_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "R1206H_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "RPA10"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 18 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "RPA10"(at 0 16 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:RPA10"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "RPA10_0_1"(rectangle(start -12.7 14)(end 12.7 -14)(stroke(width 0.25)(type default))(fill(type background))))(symbol "RPA10_1_1"(pin passive line(at -16.51 10.16 0)(length 3.81)(name "EN"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 5.08 0)(length 3.81)(name "FB"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "AGND"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "PG"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -10.16 0)(length 3.81)(name "NC"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 10.16 180)(length 3.81)(name "SW"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "BOOT"(effects(font(size 1 1)(thickness 0.15))))(number "7"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "VIN"(effects(font(size 1 1)(thickness 0.15))))(number "8"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "PGND"(effects(font(size 1 1)(thickness 0.15))))(number "9"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -10.16 180)(length 3.81)(name "MODE"(effects(font(size 1 1)(thickness 0.15))))(number "10"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "C1210"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "C"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "C1210"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:C1210"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "C1210_0_1"(polyline(pts(xy -3.81 0)(xy -0.6 0)(xy -0.6 1.6)(xy -0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none)))(polyline(pts(xy 3.81 0)(xy 0.6 0)(xy 0.6 1.6)(xy 0.6 -1.6))(stroke(width 0.32)(type default))(fill(type none))))(symbol "C1210_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "RGE24M"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 38 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "RGE24M"(at 0 36 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:RGE24M"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "RGE24M_0_1"(rectangle(start -12.7 34)(end 12.7 -34)(stroke(width 0.25)(type default))(fill(type background))))(symbol "RGE24M_1_1"(pin passive line(at -16.51 30.48 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 25.4 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 20.32 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 15.24 0)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 10.16 0)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 5.08 0)(length 3.81)(name "EN"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "ITIMER"(effects(font(size 1 1)(thickness 0.15))))(number "7"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "ILIM"(effects(font(size 1 1)(thickness 0.15))))(number "8"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -10.16 0)(length 3.81)(name "IMON"(effects(font(size 1 1)(thickness 0.15))))(number "9"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -15.24 0)(length 3.81)(name "RETRY_DLY"(effects(font(size 1 1)(thickness 0.15))))(number "10"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -20.32 0)(length 3.81)(name "NRETRY"(effects(font(size 1 1)(thickness 0.15))))(number "11"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -25.4 0)(length 3.81)(name "OVLO"(effects(font(size 1 1)(thickness 0.15))))(number "12"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -30.48 0)(length 3.81)(name "PG"(effects(font(size 1 1)(thickness 0.15))))(number "13"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 30.48 180)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "14"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 25.4 180)(length 3.81)(name "DVDT"(effects(font(size 1 1)(thickness 0.15))))(number "15"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 20.32 180)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "16"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 15.24 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "17"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 10.16 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "18"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "19"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "20"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "21"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -10.16 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "22"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -15.24 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "23"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -20.32 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "24"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -25.4 180)(length 3.81)(name "IN_EP"(effects(font(size 1 1)(thickness 0.15))))(number "25"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -30.48 180)(length 3.81)(name "GND_EP"(effects(font(size 1 1)(thickness 0.15))))(number "26"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "Fuse4"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "F"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "Fuse4"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:NANO2"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "Fuse4_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "Fuse4_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))
+(symbol "Coil4"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "L"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "Coil4"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:MDA1870"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "Coil4_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "Coil4_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "DBV6"(pin_names(offset 0.6))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 18 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "DBV6"(at 0 16 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:DBV6"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "DBV6_0_1"(rectangle(start -12.7 14)(end 12.7 -14)(stroke(width 0.25)(type default))(fill(type background))))(symbol "DBV6_1_1"(pin passive line(at -16.51 5.08 0)(length 3.81)(name "IN"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 0.0 0)(length 3.81)(name "GND"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at -16.51 -5.08 0)(length 3.81)(name "EN"(effects(font(size 1 1)(thickness 0.15))))(number "3"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 5.08 180)(length 3.81)(name "FAULT"(effects(font(size 1 1)(thickness 0.15))))(number "4"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 0.0 180)(length 3.81)(name "ILIM"(effects(font(size 1 1)(thickness 0.15))))(number "5"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 16.51 -5.08 180)(length 3.81)(name "OUT"(effects(font(size 1 1)(thickness 0.15))))(number "6"(effects(font(size 1 1)(thickness 0.15)))))))(symbol "MWSA0503"(pin_names(offset 0.6)(hide yes))(pin_numbers(hide yes))(in_bom yes)(on_board yes)(property "Reference" "L"(at 0 5.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Value" "MWSA0503"(at 0 3.27 0)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Footprint" "Dog:MWSA0503"(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(property "Datasheet" ""(at 0 0 0)(hide yes)(effects(font(size 1.1 1.1)(thickness 0.15))))(symbol "MWSA0503_0_1"(rectangle(start -3.81 1.27)(end 3.81 -1.27)(stroke(width 0.25)(type default))(fill(type background))))(symbol "MWSA0503_1_1"(pin passive line(at -7.62 0 0)(length 3.81)(name "1"(effects(font(size 1 1)(thickness 0.15))))(number "1"(effects(font(size 1 1)(thickness 0.15)))))(pin passive line(at 7.62 0 180)(length 3.81)(name "2"(effects(font(size 1 1)(thickness 0.15))))(number "2"(effects(font(size 1 1)(thickness 0.15))))))))

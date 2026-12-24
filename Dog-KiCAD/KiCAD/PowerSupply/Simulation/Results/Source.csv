@@ -1,0 +1,21 @@
+source,open_V,loop_ohm,loaded_at_5A_V,nominal_cold_start_and_run,within_24V_1pct_both,qualified
+PSU,24,0,24,True,True,False
+PSU,24,0.02,23.9,True,True,False
+PSU,24,0.1,23.5,True,False,False
+PSU,24,0.25,22.75,True,False,False
+6S example full,25.2,0,25.2,False,False,False
+6S example full,25.2,0.02,25.099999999999998,False,False,False
+6S example full,25.2,0.1,24.7,False,False,False
+6S example full,25.2,0.25,23.95,False,False,False
+6S example low,18,0,18,False,False,False
+6S example low,18,0.02,17.9,False,False,False
+6S example low,18,0.1,17.5,False,False,False
+6S example low,18,0.25,16.75,False,False,False
+7S example full,29.4,0,29.4,False,False,False
+7S example full,29.4,0.02,29.299999999999997,False,False,False
+7S example full,29.4,0.1,28.9,False,False,False
+7S example full,29.4,0.25,28.15,False,False,False
+7S example low,21,0,21,True,False,False
+7S example low,21,0.02,20.9,True,False,False
+7S example low,21,0.1,20.5,True,False,False
+7S example low,21,0.25,19.75,True,False,False

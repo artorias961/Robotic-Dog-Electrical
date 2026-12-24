@@ -1,0 +1,7 @@
+RUN COMPLETE - engineering hold. Review TI-start.csv for incomplete cases.
+{
+  "PowerSupply.kicad_pcb": "c639e4a28b0cce7d0eda0296e945dc1d785ef4b2e5e6013da1f30aa5ac8fe391",
+  "PowerSupply.kicad_sch": "4044e83622429a69f9843d04633efec9d26d4e3900109dd68f436b8ef476aa8b",
+  "BOM.csv": "7c5c3a0b386304a5c1edb66b3b2d9c998b25b84d47d3b99a02da1b5c6191857c",
+  "leg.kicad_sch": "b9939f2992a8cc16dcf329eeb2e1031a972629ac18e43e856c6584c5c4dfece5"
+}

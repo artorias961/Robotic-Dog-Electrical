@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "teensy") (type "KiCad") (uri "${KIPRJMOD}/../../__THIRD_PARTY__/Teensy-4_1/teensy_library/teensy.kicad_sym") (options "") (descr "Teensy symbols (XenGi)"))
 	(lib (name "Adafruit_Modules") (type "KiCad") (uri "${KIPRJMOD}/../../__THIRD_PARTY__/Adafruit-Modules/Adafruit_Modules.kicad_sym") (options "") (descr "Adafruit breakouts as one-part modules"))
+    (lib (name "LegPower") (type "KiCad") (uri "${KIPRJMOD}/LegPower.kicad_sym") (options "") (descr "XenGi Teensy 4.1 with VIN wiring and corrected ground and regulator pin types"))
 )

@@ -1,0 +1,5 @@
+Case,V5 raw V,Shared A,Parallel paths,Each mOhm,Switch loss W total,J3 A,F3 mOhm,Other equivalent mOhm,Estimated CN2 V
+B1.7 nominal,5,5,1,28.2,0.705,3,16,20,4.751
+B1.8 nominal,5.082,5,2,28.2,0.3525,3,16,20,4.9035
+B1.8 low,4.92329,5,2,45,0.5625,3,16,20,4.70279
+B1.8 high light load,5.24118,0.1,2,28.2,0.00014,0.1,16,20,5.23617

@@ -1,0 +1,40 @@
+B1.7 supervisor test
+V1 pre 0 PWL(0 0 0.01 24)
+R43 pre aux 2200
+D26 0 aux DZ
+.model DZ D(BV=12 IBV=3m RS=10)
+C54 aux 0 100n
+Biq aux 0 I=1.5m*min(V(aux)/3,1)
+R44 aux ref 4700
+Bref ref 0 I=max(0,(V(ref)-2.5)*1)
+R45 off fbk 22k
+R46 ref fbk 68k
+R47 aux arm 100k
+R48 arm 0 11k
+C55 arm 0 10n
+R49 ref off 10k
+R50 ref stop 1k
+D27 stop off DLED
+.model DLED D(IS=1e-18 N=2)
+Rint pre off 3meg
+Coff off 0 80p
+Bcond flag 0 V=(V(aux)<4.5) ? 1 : max(max(V(s12)-V(ref),V(s5)-V(ref)),max(V(s33)-V(ref),V(arm)-V(fbk)))
+Rdel flag ctl 1k
+Cdel ctl 0 750p
+Soff off 0 ctl 0 SWC
+.model SWC SW(Ron=100 Roff=100meg Vt=0 Vh=0.002)
+Vs12 raws12 0 PWL(0 0 0.01 0 0.011 12 0.013000000000000001 12 0.0131 12 0.013300000000000001 12)
+Rs12 raws12 s12 44200
+Rbs12 s12 0 10k
+Cs12 s12 0 1n
+Vs5 raws5 0 PWL(0 0 0.01 0 0.011 5 0.013000000000000001 5 0.0131 5 0.013300000000000001 5)
+Rs5 raws5 s5 12400
+Rbs5 s5 0 10k
+Cs5 s5 0 1n
+Vs33 raws33 0 PWL(0 0 0.01 0 0.011 3.3 0.013000000000000001 3.3 0.0131 3.3 0.013300000000000001 3.3)
+Rs33 raws33 s33 4750
+Rbs33 s33 0 10k
+Cs33 s33 0 1n
+.tran 1u 0.018000000000000002 0 2u
+.print tran v(off) v(ref) v(aux) v(fbk) v(arm) v(raws12) v(raws5) v(raws33)
+.end

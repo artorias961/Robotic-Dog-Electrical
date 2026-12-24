@@ -8,14 +8,14 @@ The servo pins come from the legs firmware's `app.overlay`, the I²C pins from Z
 > **Power the INA228 boards from the Teensy's 3.3V pin, not 5 V.** The boards have no regulator or level shifter. Their 10 kΩ SDA and SCL pull-ups go straight to VIN, so at 5 V the I²C lines would sit at 5 V, and the Teensy 4.1's pins can't take that.
 
 > [!CAUTION]
-> **The 5 V servo supply also powers the Teensy.** It feeds the Teensy's VIN, and VIN takes 3.6–5.5 V. Keep the supply at 5 V. If your servos need more, power the Teensy separately and disconnect its VIN from the servo supply. See [Teensy power](#teensy-power).
+> **Use separate supplies.** Feed LEG_5V from one B1.12 leg output (J4–J7). Feed BT1 from a separate 5 V servo source. Connect their grounds at the signal reference. Keep motor return currents away from logic leads.
 
 > [!IMPORTANT]
 > **The firmware's INA228 support hasn't run on hardware yet.** The legs firmware drives the servos on pins 4, 5 and 6, reads each board's current at 1 kHz and its VBUS, power, energy and charge at 10 Hz, and cuts the servos when an ALRT pin on 7, 8 or 9 trips. It builds, but none of this has been tested on a Teensy.
 
 ## Schematic
 
-![Schematic exported from leg.kicad_sch. Teensy 4.1 (U1) pins 4, 5 and 6 drive the tilt, hip and knee servos (M1 to M3). Pins 18 (SDA0) and 19 (SCL0) run to three Adafruit INA228 boards: U2 at 0x40, U3 at 0x41 and U4 at 0x44, powered from the Teensy's 3.3V pin (Vout). The 5 V supply BT1 (PowerSupply1+) feeds each board's VIN+ and VBUS and the Teensy's VIN, with C1 (100 µF) to GND. Each board's VIN− feeds its servo's + wire. Each board's ALRT pin goes to Teensy pin 7, 8 or 9 (ALRT0 to ALRT2), with 10 kΩ pull-ups R1 to R3 to 3.3 V.](images/leg-bench-schematic.svg)
+![Schematic exported from leg.kicad_sch. Teensy 4.1 (U1) pins 4, 5 and 6 drive the tilt, hip and knee servos (M1 to M3). Pins 18 (SDA0) and 19 (SCL0) run to three Adafruit INA228 boards: U2 at 0x40, U3 at 0x41 and U4 at 0x44, powered from the Teensy's 3.3V pin (Vout). The 5 V supply BT1 (PowerSupply1+) feeds each board's VIN+ and VBUS only. LEG_5V feeds U1 VIN with C1 (100 µF) to GND. Each board's VIN− feeds its servo's + wire. Each board's ALRT pin goes to Teensy pin 7, 8 or 9 (ALRT0 to ALRT2), with 10 kΩ pull-ups R1 to R3 to 3.3 V.](images/leg-bench-schematic.svg)
 
 | In the drawing | Meaning |
 | --- | --- |
@@ -23,7 +23,7 @@ The servo pins come from the legs firmware's `app.overlay`, the I²C pins from Z
 | Dot | Wires joined |
 | Lines crossing without a dot | Not joined. Each board's VIN− wire crosses the +5 V line this way. |
 | Flag label (`SDA0`, `ALRT0`, …) | Joined to every other label with the same name |
-| `GND`, `+5V` and `+3.3V` symbols | Joined to every other symbol with the same name. `+5V` is the `PowerSupply1+` net, and `+3.3V` is the `Vout` net. |
+| Power labels | LEG_5V feeds Teensy VIN. PowerSupply1+ feeds the servo circuit. Vout is the 3.3 V sensor supply. |
 | Text inside a board | Its I²C address, and the jumpers that set it |
 
 | Part | What it is |
@@ -32,7 +32,7 @@ The servo pins come from the legs firmware's `app.overlay`, the I²C pins from Z
 | U2, U3, U4 | INA228 boards for the tilt, hip and knee servos |
 | M1, M2, M3 | Tilt, hip and knee servos |
 | BT1 | 5 V servo supply (bench PSU or battery) |
-| C1 | 100 µF across the 5 V supply, at the Teensy |
+| C1 | 100 µF across LEG_5V, at the Teensy |
 | R1, R2, R3 | 10 kΩ pull-ups on the ALRT lines |
 
 Not in the schematic: the joint position sensors on pins 14–16, the micro-USB console, and Ethernet to the master.
@@ -52,7 +52,7 @@ python ../../__Scripts__/export_schematic_svg.py leg.kicad_sch images/leg-bench-
 3. **VIN− to the servo.** Each board's VIN− goes to the red V+ wire of the servo it measures.
 4. **Servo ground back to supply −.** The servo's brown or black wire returns to the supply's −. The Teensy GND and every board's GND join that same ground. That's what the ground symbols on the schematic mean.
 
-`V_SERVO` in this figure is the `PowerSupply1+` net in the schematic. The figure leaves out the signal wire (pin 4, 5 or 6), the [VBUS](#vbus) link and the [Teensy's VIN](#teensy-power), which also connect to the supply +.
+V_SERVO in this figure is PowerSupply1+. Connect each VBUS to its servo measurement input. Leave Teensy VIN on LEG_5V only.
 
 **VIN and VIN+ are different pads.** VIN, next to SCL and SDA, takes 3.3 V from the Teensy and only runs the sensor chip. VIN+ and VIN− on the screw terminal carry the servo current.
 
@@ -67,7 +67,8 @@ python ../../__Scripts__/export_schematic_svg.py leg.kicad_sch images/leg-bench-
 | `SCL0` | Teensy pin 19 | SCL on U2, U3 and U4 |
 | `Vout` (`+3.3V`) | Teensy 3.3V | VIN on U2, U3 and U4, and R1, R2 and R3 |
 | `GND` | Teensy GND | GND on U2, U3 and U4, every servo ground wire, BT1 −, and C1 |
-| `PowerSupply1+` (`+5V`) | BT1 + | VIN+ and VBUS on U2, U3 and U4, the Teensy's VIN, and C1 |
+| `PowerSupply1+` (servo 5 V) | BT1 + | VIN+ and VBUS on U2, U3 and U4 |
+| LEG_5V | One of J4–J7 | U1 VIN pin 48 and C1 |
 | Servo + ×3 | VIN− on U2, U3 and U4 | The + (red) wire of M1, M2 and M3 |
 | `ALRT0` | U2 ALRT | Teensy pin 7, and R1 |
 | `ALRT1` | U3 ALRT | Teensy pin 8, and R2 |
@@ -135,7 +136,7 @@ The firmware sets one limit per board: the joint's current limit, in either dire
 
 ## Teensy power
 
-The Teensy's VIN connects straight to the 5 V supply (`PowerSupply1+`). C1 (100 µF) sits across the supply at the Teensy, from +5 V to GND.
+Connect LEG_5V to U1 VIN pin 48 and C1 positive. C1 negative goes to GND. Remove the old connection to BT1 positive first. Check isolation with power disconnected. Keep INA228 logic and pull-ups on the Teensy 3.3 V rail. Leave J8 disconnected.
 
 - **VIN takes 3.6–5.5 V,** so the supply must stay at or below 5.5 V.
 - **Cut the VIN–VUSB pad if USB and the supply can be connected at the same time.** The Teensy 4.1 joins VIN and VUSB through a pad on its underside. With the pad intact, the 5 V supply would feed back into the computer's USB port. Once it's cut, the Teensy runs only from VIN, and USB still carries data.
@@ -144,7 +145,7 @@ The Teensy's VIN connects straight to the 5 V supply (`PowerSupply1+`). C1 (100 
 
 - **Don't add pull-ups on SDA or SCL.** Each board has 10 kΩ on SDA and SCL, so three boards give about 3.3 kΩ in parallel, which is fine for a short 3.3 V bus.
 - **The shunt is fixed at 15 mΩ, rated 10 A.** That gives ±163.84 mV ÷ 15 mΩ ≈ ±10.9 A full scale, or about ±2.7 A in the chip's high-resolution range (±40.96 mV). If your servo's stall current is under about 2.7 A, that range reads in finer steps.
-- **Power the servos from the 5 V supply, never from the Teensy's pins,** and connect that supply's ground to the Teensy's GND. Hobby servo wires are usually orange, yellow or white for signal, red for V+, and brown or black for ground.
+- **Power the servos from the separate BT1 supply, never from the Teensy's pins,** and connect that supply's ground to the Teensy's GND. Hobby servo wires are usually orange, yellow or white for signal, red for V+, and brown or black for ground.
 - **Cut the VIN–VUSB pad first** if USB will be plugged in while the supply is on (see [Teensy power](#teensy-power)).
 
 ## What this was checked against
@@ -164,3 +165,5 @@ The Teensy's VIN connects straight to the 5 V supply (`PowerSupply1+`). C1 (100 
 - **The schematic:** `leg.kicad_sch`, checked with kicad-cli 10.0.8. Its netlist has 14 nets, all matching the wire list. ERC reports no errors on the INA228 boards, servos, resistors, battery or C1. Its remaining errors are the Teensy's unused pins and the power symbols without a power flag, plus 3 warnings that some nets have two names (`+5V` and `PowerSupply1+`, `+3.3V` and `Vout`, `GND` and `PowerSupply1-`).
 - **The schematic image:** made from `leg.kicad_sch` by `__Scripts__/export_schematic_svg.py`. It runs `kicad-cli sch export svg --exclude-drawing-sheet`, then crops the result to the drawing and shrinks the file without changing the drawing.
 - **The power-loop figure:** checked for overlapping labels, loose wire ends, and arrows that aren't on a wire.
+
+The local LegPower symbol is based on the repository Teensy symbol by XenGi. Pin 46 supplies 3.3 V and pin 47 is ground. NC marks describe unused header pins in this specific bench harness. This schematic is a wiring guide. The leg PCB is empty.

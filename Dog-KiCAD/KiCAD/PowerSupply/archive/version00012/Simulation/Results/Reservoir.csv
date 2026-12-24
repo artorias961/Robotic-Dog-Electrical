@@ -1,0 +1,16 @@
+effective_uF,net_charge_A,peak_after_14us_V,over_operating,over_absolute
+40,6,27.884,False,False
+40,12,29.984,True,False
+40,24,34.184,True,True
+60,6,27.184,False,False
+60,12,28.584,True,False
+60,24,31.384,True,False
+80,6,26.834,False,False
+80,12,27.884,False,False
+80,24,29.984,True,False
+120,6,26.484,False,False
+120,12,27.184,False,False
+120,24,28.584,True,False
+160,6,26.309,False,False
+160,12,26.834,False,False
+160,24,27.884,False,False

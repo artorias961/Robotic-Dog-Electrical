@@ -1,0 +1,5 @@
+case,raw_V,each_shared_mOhm,copper_C,board_mOhm,U12_mOhm,wire_mOhm,contacts_mOhm,error_mV,branch_mOhm,CN2_V,R_pass,V_pass
+typical,5.1,28.2,25,4.0939,2.7,1.7,3,0,11.4939,5.02322,True,True
+hot allocated,5.005805,45,80,4.9617,5.5,2.5,4,30,16.9617,4.85742,True,True
+contact degradation,5.005805,45,80,4.9617,5.5,2.5,10,30,22.9617,4.83942,False,True
+excessive path,5.005805,45,80,4.9617,5.5,12,15,30,37.4617,4.79592,False,True

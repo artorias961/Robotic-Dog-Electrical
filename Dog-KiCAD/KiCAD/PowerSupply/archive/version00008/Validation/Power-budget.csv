@@ -1,0 +1,7 @@
+Case,Raw V,Shared A,J3 A,Each switch mOhm,F3 mOhm,Remaining effective mOhm,Other error mV,CN2 V,Within 4.75-5.25
+B1.8 prior low,4.92329,5,3,45,16,20,0,4.70279,False
+B1.9 nominal,5.1,5,3,28.2,16,20,0,4.9215,True
+B1.9 low,5.005805,5,3,45,16,20,0,4.785305,True
+B1.9 low hot fuse allocation,5.005805,5,3,45,22,14,-30,4.755305,True
+B1.9 high unloaded,5.194807,0,0,45,22,14,30,5.224807,True
+Outside budget - excess lead loss,5.005805,5,3,45,22,30,0,4.737305,False
