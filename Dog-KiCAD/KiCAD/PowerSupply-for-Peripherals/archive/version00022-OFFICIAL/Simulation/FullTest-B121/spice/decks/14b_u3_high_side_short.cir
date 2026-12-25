@@ -1,0 +1,102 @@
+* U3 high-side switch fails short: 24 V reaches V3V3 through L3
+* Node names are those of deck 14: v5 = V3V3, p5 = P33.
+* OVLO of U6/U11 opens J3 in about 1.2 us. U8 pulls OFF low (1 us comparator, LM339B) and U4 opens 1 us later. The BUS24 charge still flows through U2 and D29.
+* Limits: TPS25947 IN 28 V, V5 capacitors 25 V, 3.3 V loads about 3.6-4 V, F11 melting 0.60 A2s, D29 400 W 10/1000.
+* Component values: board.txt (B1.21). Run in KiCad ngspice: source this file, results print as name = value.
+.param rs=50m
+.param iload=1   ; A
+.param kv=0.7   ; V5 ceramic share left as the rail rises, ASSUMED
+Vsrc src 0 24
+Rs src bus0 {rs}
+* U4 as a switch with its shutdown delay and 5.8 A limit after the fast trip
+Vs4 bus0 bs 0
+Bu4 bs bus I=V(q4)>0.5 ? 0 : min(11.6,(V(bs)-V(bus))/31m)
+Boff 0 ofd I=V(s5)>2.5 ? 1u/2u : -V(ofd)*0.2
+Cofd ofd 0 1u ic=0
+Bq4 0 q4 I=1m*((u(V(ofd)-1)+u(V(q4)-0.5)>0.5 ? 1 : 0)-V(q4))
+Cq4 q4 0 0.2n ic=0
+CB bus 0 {80u*0.6+76u} ic=24
+RF10 bus vin2 86m
+Cv2 vin2 0 {20u*0.6} ic=24
+Cv2t vin2 e2 18.8u ic=24
+Rv2t e2 0 75m
+Bhs vin2 sw I=(V(vin2)-V(sw))/26m*0.5*(1+tanh((time-5u)/50n))
+Dls 0 sw SS54
+L2 sw v5 2.2u ic={iload}
+Cv5 v5 0 {88u*kv} ic=3.384
+XD29 v5 0 SMAJ5
+R53 v5 s5 4750
+R54 s5 0 10000
+C57 s5 0 1e-09 ic=2.294
+R23 v5 ov2 19600
+R24 ov2 0 10000
+Vx vx 0 2
+XU6 v5 p5 vx ov2 vx pg2 dv2 TPS259474L ilim=3.49843 ton0=1 v0=3.384
+XU11 v5 p5 vx ov2 vx pg2b dv11 TPS259474L ilim=3.49843 ton0=1 v0=3.384
+C50 dv2 0 1e-08 ic=8.384
+Cd11 dv11 0 1p ic=8.384
+Rpg pg2 vx 10k
+Rpgb pg2b vx 10k
+C49 p5 0 10u ic=3.36
+Co3 p5 o3e 3.2m ic=3.36
+Ro3 o3e 0 6m
+Rload p5 0 {3.3/max(iload,0.01)}
+Bi2t 0 i2t I=i(L2)*i(L2)*1u
+Ci2t i2t 0 1u ic=0
+* ---- TPS259474L (U5-U7, U10, U11, U16), BEHAVIOURAL, not a TI model. SLVSFC9C numbers:
+*  EN and OVLO 1.2/1.09 V, OVLO acts in 1.2 us, circuit breaker latches in 2 us above 1.2x limit with ITIMER open,
+*  fast trip 0.5 us above 2.01x limit, ramp = 2 uA / C(dVdt), 28 mohm, blocks reverse current. PG 12 us.
+.subckt TPS259474L in out en ov pgth pg dv ilim=3.498 ron=28.2m ton0=0 v0=0
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 5n ic={ton0}
+Boq 0 oq I=1m*((V(ov)>(V(oq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(oq))
+Coq oq 0 1.73n ic=0
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(oq))*u(0.5-V(lat))*u(V(in)-2.5)-V(gon))
+Cg gon 0 0.1n ic={ton0}
+Cin dv 0 71p ic={v0+5*ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 2u : 0) : -V(dv)/50
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bst st 0 V=V(in)-V(out)>0.6 ? 1 : 0
+Rst st 0 1meg
+Bch a out I=V(gon)*max(0,V(up)>0.5 ? V(dem) : min(V(dem),{ilim}))
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? 1 : u(0.15-V(in)+V(out)))-V(up))
+Cup up 0 10n ic={ton0}
+Bcb 0 cb I=V(up)>0.5 ? (i(Vs)>{2.01*ilim} ? 1u/0.5u : (i(Vs)>{1.2*ilim} ? 1u/2u : (i(Vs)>{ilim} ? 1u/20u : -V(cb)*1))) : -V(cb)*1
+Ccb cb 0 1u ic=0
+Blat 0 lat I=1m*((V(en)<0.5 ? 0 : (u(V(cb)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 0.1n ic=0
+Bpgo 0 pgo I=1m*(V(up)*u(V(pgth)-(V(pgo)>0.5 ? 1.09 : 1.2))-V(pgo))
+Cpgo pgo 0 17n ic={ton0}
+Bpg pg 0 I=V(pgo)>0.5 ? V(pg)*1e-7 : V(pg)/50
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+* ---- SMAJ6.0A (D13, D29): unidirectional, pin k = cathode, VBR {vbr} and line to 10.3 V at 38.8 A
+.subckt SMAJ6 k a vbr=6.67
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.0755 : 0)+V(k,a)*1e-7
+D1 a k DF6
+.model DF6 D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+* ---- SMAJ5.0A (D30): unidirectional, pin k = cathode, VBR {vbr} and line to 9.2 V at 43.5 A
+.subckt SMAJ5 k a vbr=6.4
+B1 k a I=(V(k,a)>{vbr} ? (V(k,a)-{vbr})/0.0506 : 0)+V(k,a)*1e-7
+D1 a k DF5
+.model DF5 D(IS=1e-9 N=1 RS=10m)
+C1 k a 1n
+.ends
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 50n 2m 0 50n uic
+.control
+run
+meas tran v5_peak max v(v5)
+meas tran p5_peak max v(p5)
+meas tran i_l2_peak max i(l2)
+meas tran t_u4_off when v(q4)=0.5 rise=1
+meas tran v5_end find v(v5) at=1.9m
+meas tran i2t_f11 max v(i2t)
+meas tran bus_end find v(bus) at=1.9m
+.endc
+.end

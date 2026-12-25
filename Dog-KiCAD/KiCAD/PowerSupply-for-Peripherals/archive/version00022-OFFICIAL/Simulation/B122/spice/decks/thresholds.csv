@@ -1,0 +1,45 @@
+item,min,typical,max,unit,note
+U4 UVLO start (PRE24),19.596,20.4,21.228,V,
+U4 UVLO stop (PRE24),18.161,19.074,19.946,V,
+U4 OVP trip (PRE24),26.377,27.0,27.625,V,
+U4 OVP release (PRE24),24.446,25.245,25.957,V,README says about 24.7 V
+PG24 rise (BUS24),18.444,19.2,19.978,V,
+PG24 fall (BUS24),17.094,17.952,18.771,V,
+12 V U5/U10 EN rise,9.061,9.36,9.714,V,
+12 V U5/U10 EN fall,8.241,8.502,8.865,V,
+12 V U5/U10 OV trip,12.769,13.2,13.71,V,
+12 V U5/U10 OV release,11.613,11.99,12.512,V,
+12 V U5/U10 PG rise,10.505,10.872,11.304,V,
+12 V U5/U10 PG fall,9.553,9.875,10.317,V,
+5 V U6/U11 EN rise,3.732,3.84,3.97,V,
+5 V U6/U11 EN fall,3.394,3.488,3.623,V,
+5 V U6/U11 OV trip,5.319,5.484,5.681,V,
+5 V U6/U11 OV release,4.838,4.981,5.184,V,
+5 V U6/U11 PG rise,4.202,4.332,4.487,V,
+5 V U6/U11 PG fall,3.821,3.935,4.096,V,
+3.3 V U7/U16 EN rise,2.573,2.64,2.721,V,
+3.3 V U7/U16 EN fall,2.34,2.398,2.483,V,
+3.3 V U7/U16 OV trip,3.495,3.552,3.627,V,
+3.3 V U7/U16 OV release,3.179,3.226,3.31,V,
+3.3 V U7/U16 PG rise,2.768,2.844,2.937,V,
+3.3 V U7/U16 PG fall,2.517,2.583,2.68,V,
+V12 raw set point,11.857,12.06,12.264,V,VFB 0.591-0.609 over temperature
+V5 raw set point,5.015,5.1,5.186,V,VFB 0.591-0.609 over temperature
+V33 raw set point,3.328,3.384,3.44,V,VFB 0.591-0.609 over temperature
+U8 trip 12 V,13.217,13.55,13.892,V,"LM4040A 0.1 % + drift, LM339B offset 4 mV"
+U8 trip 5 V,5.491,5.6,5.711,V,"LM4040A 0.1 % + drift, LM339B offset 4 mV"
+U8 trip 3.3 V,3.632,3.688,3.743,V,"LM4040A 0.1 % + drift, LM339B offset 4 mV"
+J8 undervoltage latch (OUT8),2.795,2.909,3.026,V,"worst case, all 1 % parts at opposite corners"
+12 V undervoltage latch (OUT2),9.94,10.45,10.973,V,"worst case, all 1 % parts at opposite corners"
+J8 latch 3-sigma band,2.864,2.909,2.954,V,"normal, 1 % = 3 sigma"
+12 V latch 3-sigma band,10.243,10.45,10.657,V,"normal, 1 % = 3 sigma"
+U4 overload limit,5.36,5.83,6.3,A,"+-7 % at 3.00 and 4.02 kohm, R6 1 %. Fast trip about 2x = 11.7 A"
+U5 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U10 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U6 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U11 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U7 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U16 breaker,3.08,3.5,3.84,A,table spread at 750 ohm: 3.96 / 4.452 / 4.84 A. Fast trip 2.01x or 22.2 A
+U15 (12 V fans) limit,5.17,5.97,6.77,A,"1460/R+0.11, spread interpolated between table points 182, 300 and 773 ohm"
+U12 (J3) limit,5.17,5.97,6.77,A,"1460/R+0.11, spread interpolated between table points 182, 300 and 773 ohm"
+U17 (J8) limit,3.06,3.65,4.27,A,"1460/R+0.11, spread interpolated between table points 182, 300 and 773 ohm"

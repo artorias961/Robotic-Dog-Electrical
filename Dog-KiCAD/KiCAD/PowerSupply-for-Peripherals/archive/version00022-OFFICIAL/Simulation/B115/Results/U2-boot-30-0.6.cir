@@ -1,0 +1,22 @@
+B1.15 U2 averaged surrogate
+Bdrv drv 0 V=min(24,max(0,v(raw)+6.190847535044915*(5.1-v(raw))-0.9952565526572463*(i(Lbuck)-i(Vload))))
+Rdelay drv ctl 1k
+Cdelay ctl 0 1n ic=5.1
+Epower sw 0 ctl 0 1
+Lbuck sw raw 3.3u ic=0
+Resr raw cap 0.004
+Cbank cap 0 52.8u ic=5.1
+Vload raw intermediate 0
+Rpath intermediate intermediate2 0.039433
+Resrb jack aux 0.006
+Cout aux 0 240.0u ic=5.1
+L9 intermediate2 jack 0.001u
+Rharness jack line 0.0001
+Lline line remote 0.15u
+Rbulk remote bulk 0.015
+Cbulk bulk 0 2400u ic=5.1
+Iload remote 0 PWL(0 0 100u 0 120u 1.6 200u 1.6 205u 2 300u 2 310u 3 400u 3 405u 1.6 700u 1.6 710u 2.6 850u 2.6 860u 1.6)
+Rbleed raw 0 10k
+.options method=gear reltol=0.0001
+.tran 0.2u 1m uic
+.end

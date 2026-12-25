@@ -1,0 +1,150 @@
+* Whole-board averaged start: U4, PG24, DELAY, J8 and 12 V undervoltage latches, slow ramps, dips and a held input
+* Input: 0 to vh in tr, held at vh for thold, then to 24 V in tr2, dip to vd for td at tdip.
+* Converters are averaged sources that follow BUS24. U7, U17, U5, U15 and Q5 are reduced to their enable logic, ramps and drops.
+* Good result: j8_end near 3.35, out2_end near 12, latch nodes 0. pgf=1 makes PGOOD float below 4.2 V only (data sheet), pgfv sets that voltage.
+* Thermal channels, TESTOK and U8 are NOT included. U17 and U15 current limits are NOT included either: J8 overload needs rl8 of 0.1 ohm or less here.
+* Component values: board.txt (B1.22). Run in KiCad ngspice: source this file, results print as name = value.
+.param vh=24   ; held input level
+.param tr=10m   ; first rise time
+.param thold=1m   ; hold time
+.param tr2=1m   ; rise from the held level to 24 V
+.param tdip=2
+.param td=1m   ; dip length
+.param vd=24   ; dip level, 24 = no dip
+.param tend=3.5
+.param pw=10   ; W on BUS24
+.param rl8=6.8   ; ohm on J8
+.param rl2=12   ; ohm on the fan rail
+.param pgfv=4.2   ; U4 PGOOD pulls low above this input voltage
+Vsrc raw0 0 PWL(0 0 {tr} {vh} {tr+thold} {vh} {tr+thold+tr2} 24 {tdip} 24 {tdip+20u} {vd} {tdip+td} {vd} {tdip+td+20u} 24)
+Rs raw0 raw 60m
+* Q1 as an ideal rectifier plus 8 mohm channel: reverse current is allowed while PRE24 is above 3 V
+Bq1 raw pre I=V(raw)>V(pre) ? min(200,(V(raw)-V(pre))/20m) : (V(raw)-V(pre))/20m*min(1,max(0,V(pre)-2))
+C42 pre 0 20u ic=0
+R43 pre aux 1300
+Caux aux 0 0.7u ic=0
+Daux 0 aux Z12
+Biaux aux 0 I=min(1,max(0,V(aux)/2))*5.5m
+* U9 2.5 V shunt through R44
+R44 aux vref 4700
+Bvref vref 0 I=max(0,(V(vref)-2.5)/0.3)
+Cvref vref 0 10n ic=0
+R2 pre uv 160000
+R3 uv 0 10000
+R4 pre ov 215000
+R5 ov 0 10000
+C44 slew 0 1e-07 ic=0
+R7 bus pgth 150000
+R8 pgth 0 10000
+Vsh shdn 0 2.5
+XU4 pre bus uv ov slew pgth pg shdn TPS26630 iol=5.82524 pgfv={pgfv}
+Cbus bus 0 157u ic=0
+Bload bus 0 I={pw}/max(V(bus),8)*min(1,max(0,(V(bus)-6)/2))+0.5m*V(bus)
+* DELAY
+R127 pg delay 330
+R125 vref delay 68000
+R126 delay 0 150000
+C149 delay 0 1e-05 ic=0
+* 3.3 V chain. V33 follows BUS24 above 4.2 V, P33 ramps in 17 ms, READY3 has C104 100n, OUT8 ramps at 0.098 V/ms
+Bv33 v33 0 V=min(3.384,max(0,V(bus)-1))*min(1,max(0,(V(bus)-4)/0.5))
+Bp33 0 p33 I=min(2.2m+V(p33)/500,max(0,(V(v33)-V(p33))/0.05))-V(p33)/500
+Cp33 p33 0 11u ic=0
+Bpg3 pg3s 0 V=V(p33)>2.7 ? V(p33)*0.909 : 0
+R41 pg3s pg3 9.1k
+R81 pg3 ready3 100000
+C104 ready3 0 1e-07 ic=0
+Bu26 ready3 0 I=V(aux)>2 ? V(ready3)*0.5*(1+tanh((V(delay)-V(j8uv))/2m))/70 : 0
+Ben8 0 en8 I=1m*(u(V(ready3)-(V(en8)>0.5 ? 1.1 : 1.2))-V(en8))
+Cen8 en8 0 10n ic=0
+Bo8 0 o8 I=V(en8)>0.5 ? min(0.47+V(o8)/{rl8},max(0,(V(p33)-V(o8))/0.02)) : 0
+Co8 o8 0 4.8m ic=0
+RL8 o8 0 {rl8}
+R121 o8 j8uv 33000
+R122 j8uv 0 26100
+R128 vref j8uv 26100
+C147 j8uv 0 1e-07 ic=0
+* 12 V chain
+Bv12 v12 0 V=min(12.06,max(0,V(bus)-1.2))
+Ben5 0 en5 I=1m*(u(V(v12)-(V(en5)>0.5 ? 8.5 : 9.36))-V(en5))
+Cen5 en5 0 10n ic=0
+Bp12 0 p12 I=(V(en5)>0.5 ? min(2.2m+V(p12)/2500,max(0,(V(v12)-V(p12))/0.05)) : 0)-V(p12)/2500
+Cp12 p12 0 11u ic=0
+Bpg1 pg1s 0 V=V(p12)>10.5 ? V(p12)*0.2326 : 0
+R19 pg1s pg1 7.7k
+R60 pg1 ready1 100000
+C103 ready1 0 1e-06 ic=0
+Bu28 ready1 0 I=V(aux)>2 ? V(ready1)*0.5*(1+tanh((V(delay)-V(j2uv))/2m))/70 : 0
+Ben15 0 en15 I=1m*(u(V(ready1)-(V(en15)>0.5 ? 1.1 : 1.2))-V(en15))
+Cen15 en15 0 10n ic=0
+* Q5 gate network from VIN1, source follower, 2.3 V gate drop, U15 limit 5.2 A
+R95 bus g12 68000
+R96 g12 0 680000
+C109 g12 0 3.2e-07 ic=0
+Bq7 g12 0 I=V(en15)>0.5 ? 0 : V(g12)/1k
+Bo2 0 o2 I=V(en15)>0.5 ? min(5.2,max(0,(min(V(p12),V(g12)-2.3)-V(o2))/0.02)) : 0
+Co2 o2 0 1.72m ic=0
+RL2 o2 0 {rl2}
+R129 o2 j2uv 160000
+R130 j2uv 0 22000
+R131 vref j2uv 33000
+C150 j2uv 0 1e-07 ic=0
+* ---- TPS26630 (U4), BEHAVIOURAL, not a TI model. SLVSE94G numbers:
+*  UVLO 1.2/1.122 V, 11 us off delay. OVP 1.2/1.122 V, 8.5/11/14 us off delay. RON 31 mohm.
+*  dVdT 2 uA x25. Limit 18/R(ILIM). Fast trip at 2x limit after 3.2 us (2.2-4.5), 1 us above 45 A.
+*  Turn-on delay 150 us if PGTH is high, else 742 us + 49.5 us/nF. PGOOD 70 ohm, 1.3 ms rise, 2.1 us fall.
+*  ASSUMED: 20 us off time after a fast trip, tcl = time for the linear limiter to take hold, body diode OUT->IN.
+.subckt TPS26630 in out uv ov slew pgth pg shdn iol=5.825 uvr=1.2 uvf=1.122 ovr=1.2 ovf=1.122 tov=11u tft=3.2u ron=31m tcl=50u cl_en=1 ft_en=1 ton0=0 pgfv=4.2
+Vs in a 0
+Buv 0 uvq I=1m*((V(uv)>(V(uvq)>0.5 ? {uvf} : {uvr}) ? 1 : 0)-V(uvq))
+Cuv uvq 0 15.9n ic={ton0}
+Bovd 0 ovd I=V(ov)>(V(ovq)>0.5 ? {ovf} : {ovr}) ? (V(ovd)<1.5 ? 1u/{tov} : 0) : -V(ovd)*1
+Covd ovd 0 1u ic=0
+Bovq 0 ovq I=1m*(u(V(ovd)-1)-V(ovq))
+Covq ovq 0 0.1n ic=0
+Ben en 0 V=u(V(uvq)-0.5)*u(0.5-V(ovq))*u(V(shdn)-0.8)*u(V(in)-4.2)*u(0.5-V(lat))
+Ren en 0 1meg
+Bond 0 ond I=V(en)>0.5 ? (V(ond)<1.2 ? (V(pgth)>1.122 ? 1u/150u : 1u/5.692m) : 0) : -V(ond)*1
+Cond ond 0 1u ic={1.2*ton0}
+Bg 0 gon I=1m*(u(V(ond)-1)*u(V(en)-0.5)*u(0.5-V(ftq))-V(gon))
+Cg gon 0 0.3n ic={ton0}
+Bsl 0 slew I=V(gon)>0.5 ? (V(slew)<4.17 ? 2u : 0) : (V(pgth)>1.122 ? 0 : -V(slew)/17)
+Bdem dem 0 V=(min(V(in),25*V(slew))-V(out))/{ron}
+Rdem dem 0 1meg
+Bcl 0 cl I={cl_en}*(V(dem)>{iol} ? (V(cl)<1 ? 1u/{tcl} : 0) : -V(cl)*0.2)+(V(ftq)>0.5 ? (V(cl)<1 ? 1 : 0) : 0)
+Ccl cl 0 1u ic=0
+Blim lim 0 V={iol}+(1-min(1,max(0,V(cl))))*300
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU4
+.model DBU4 D(IS=1e-9 N=1.05 RS=6m)
+Bft 0 ftd I={ft_en}*(V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>45 ? 1u/1u : (i(Vs)>{2*iol} ? 1u/{tft} : -V(ftd)*1)))
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.1n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/20u : -V(hd)*1
+Chd hd 0 1u ic=0
+Bto 0 lt I=V(cl)>0.99 ? 1u/162m : -V(lt)*0.01
+Cto lt 0 1u ic=0
+Blat 0 lat I=1m*((V(shdn)<0.8 ? 0 : (u(V(lt)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 1n ic=0
+Bpgo 0 pgo I=V(gon)*u(V(pgth)-(V(pgo)>0.9 ? 1.122 : 1.2))>0.5 ? (V(pgo)<1 ? 1u/1.3m : 0) : -V(pgo)*0.5
+Cpgo pgo 0 1u ic={ton0}
+Bpg pg 0 I=V(in)>{pgfv} ? (V(pgo)>0.98 ? V(pg)*1e-9 : V(pg)/70) : V(pg)*1e-9
+.ends
+* ---- BZT52C12 zener 12 V
+.model Z12 D(IS=1e-12 N=1 RS=5 BV=11.8 IBV=5m CJO=80p)
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 100u {tend} 0 100u uic
+.control
+run
+meas tran t_bus_on when v(bus)=12 rise=1
+meas tran pre_at_on find v(pre) when v(bus)=2 rise=1
+meas tran bus_before_dip find v(bus) at=1.999
+meas tran j8_end find v(o8) at=3.499
+meas tran out2_end find v(o2) at=3.499
+meas tran delay_end find v(delay) at=3.499
+meas tran j8uv_end find v(j8uv) at=3.499
+meas tran j2uv_end find v(j2uv) at=3.499
+meas tran bus_end find v(bus) at=3.499
+.endc
+.end

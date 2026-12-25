@@ -1,0 +1,53 @@
+* fan chopping
+Vr vr 0 12.06
+Rr vr vq 8m
+Lr vq v12 .27u
+Cv v12 cv 58u
+Rcv cv 0 1m
+Rsw1 v12 p12 2.2m
+Cp12 p12 0 6u
+Rsw2 p12 st 9m
+Cst st 0 .5u
+Rq5 st rmp 9m
+L9 rmp out 1u
+RL9 rmp out 1k
+Rcu out o2 .1m
+C123 o2 e1 29u
+Re1 e1 0 1.5m
+R107 o2 0 4.7k
+Rs1 o2 s1 .33
+Cs1 s1 t1 560u
+Res1 t1 0 0.04
+Rs2 o2 s2 .33
+Cs2 s2 t2 560u
+Res2 t2 0 0.04
+Rs3 o2 s3 .33
+Cs3 s3 t3 560u
+Res3 t3 0 0.04
+Rp0 o2 f0 90m
+Ll0 f0 m0 .3u
+I0 m0 0 PULSE(0 0.5 0 0.3u 0.3u 19.7u 40u)
+Rm0 m0 mm0 50
+Cm0 mm0 0 1n
+Rp1 o2 f1 90m
+Ll1 f1 m1 .3u
+I1 m1 0 PULSE(0 0.5 0 0.3u 0.3u 19.7u 40u)
+Rm1 m1 mm1 50
+Cm1 mm1 0 1n
+Rp2 o2 f2 90m
+Ll2 f2 m2 .3u
+I2 m2 0 PULSE(0 0.5 0 0.3u 0.3u 19.7u 40u)
+Rm2 m2 mm2 50
+Cm2 mm2 0 1n
+Rp3 o2 f3 90m
+Ll3 f3 m3 .3u
+I3 m3 0 PULSE(0 0.5 0 0.3u 0.3u 19.7u 40u)
+Rm3 m3 mm3 50
+Cm3 mm3 0 1n
+Rp4 o2 f4 90m
+Ll4 f4 m4 .3u
+I4 m4 0 PULSE(0 0.5 0 0.3u 0.3u 19.7u 40u)
+Rm4 m4 mm4 50
+Cm4 mm4 0 1n
+.tran 50n 6m 5m 50n
+.end

@@ -1,0 +1,102 @@
+* Power down: OUT3 stays charged and U12 body diode feeds P5
+* U2 stops at 1 ms. U6/U11 block reverse current, P5 has bleeders R28 and R29+D12, OUT3 has 3000 uF and no bleeder.
+* Limit: TPS25983 OUT absolute maximum is VIN + 0.3 V. U15/OUT2 and U17/OUT8 have the same arrangement. ds=1 adds a Schottky from OUT3 to P5 (the fix).
+* Component values: board.txt (B1.22). Run in KiCad ngspice: source this file, results print as name = value.
+.param rload=100k   ; ohm. 100k = nothing connected, 7 = 0.7 A
+.param ds=0   ; 1 = add Schottky
+Bsrc 0 v5 I=time<1m ? max(-2,min(8.4,(5.1-V(v5))/8m)) : -V(v5)/20
+Cv5 v5 0 {88u*0.9} ic=5.1
+R21 v5 en2 22000
+R22 en2 0 10000
+R25 p5 th2 26100
+R26 th2 0 10000
+C50 dv2 0 1e-08 ic=10
+Cd11 dv11 0 1p ic=10
+XU6 v5 p5 en2 0 th2 pg2 dv2 TPS259474L ilim=3.49843 ton0=1 v0=5.1
+XU11 v5 p5 pg2 0 th2 rdy2 dv11 TPS259474L ilim=3.49843 ton0=1 v0=5.1
+R30 p5 pg2 6800
+R31 pg2 0 10000
+R62 pg2 rdy2 100000
+Crd rdy2 0 20p ic=2.9
+C49 p5 0 {1.1e-05*0.9} ic=5.1
+R28 p5 0 1000
+* D12 green LED path through R29: about 2 V LED
+Bled p5 0 I=V(pg2)>1 ? max(0,V(p5)-2)/1000 : 0
+Biq p5 0 I=0.3m*min(1,max(0,V(p5)))
+XU12 p5 o3 rdy2 dvpc TPS259830L ilim=5.97345 ton0=1 v0=5.1
+C61 dvpc 0 4.7e-08 ic=10
+Co3 o3 o3e 0.0032 ic=5.05
+Ro3 o3e 0 6m
+Rload o3 0 {rload}
+Dfix o3 pfx SSF
+Bfix pfx p5 I={ds}*V(pfx,p5)/1m
+Rfix pfx 0 10meg
+.model SSF D(IS=3e-6 N=1.05 RS=25m)
+Bdif dif 0 V=V(o3)-V(p5)
+Rdif dif 0 1meg
+* ---- TPS259474L (U5-U7, U10, U11, U16), BEHAVIOURAL, not a TI model. SLVSFC9C numbers:
+*  EN and OVLO 1.2/1.09 V, OVLO acts in 1.2 us, circuit breaker latches in 2 us above 1.2x limit with ITIMER open,
+*  fast trip 0.5 us above 2.01x limit, ramp = 2 uA / C(dVdt), 28 mohm, blocks reverse current. PG 12 us.
+.subckt TPS259474L in out en ov pgth pg dv ilim=3.498 ron=28.2m ton0=0 v0=0
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 5n ic={ton0}
+Boq 0 oq I=1m*((V(ov)>(V(oq)>0.5 ? 1.09 : 1.2) ? 1 : 0)-V(oq))
+Coq oq 0 1.73n ic=0
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(oq))*u(0.5-V(lat))*u(V(in)-2.5)-V(gon))
+Cg gon 0 0.1n ic={ton0}
+Cin dv 0 71p ic={v0+5*ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 2u : 0) : -V(dv)/50
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bst st 0 V=V(in)-V(out)>0.6 ? 1 : 0
+Rst st 0 1meg
+Bch a out I=V(gon)*max(0,V(up)>0.5 ? V(dem) : min(V(dem),{ilim}))
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? 1 : u(0.15-V(in)+V(out)))-V(up))
+Cup up 0 10n ic={ton0}
+Bcb 0 cb I=V(up)>0.5 ? (i(Vs)>{2.01*ilim} ? 1u/0.5u : (i(Vs)>{1.2*ilim} ? 1u/2u : (i(Vs)>{ilim} ? 1u/20u : -V(cb)*1))) : -V(cb)*1
+Ccb cb 0 1u ic=0
+Blat 0 lat I=1m*((V(en)<0.5 ? 0 : (u(V(cb)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 0.1n ic=0
+Bpgo 0 pgo I=1m*(V(up)*u(V(pgth)-(V(pgo)>0.5 ? 1.09 : 1.2))-V(pgo))
+Cpgo pgo 0 17n ic={ton0}
+Bpg pg 0 I=V(pgo)>0.5 ? V(pg)*1e-7 : V(pg)/50
+.ends
+* ---- TPS259830L (U12, U15, U17), BEHAVIOURAL, not a TI model. SLVSHH5C numbers:
+*  EN 1.2/1.1 V. Limit 1460/R+0.11 A regulated after about 588 us, fast trip 86.4 A (PG high) or 2x limit (start or limiting) in 0.4 us,
+*  ramp 4600 pF V/ms / C(dVdt), 2.7 mohm. No reverse blocking: body diode OUT->IN. Thermal shutdown is NOT modelled.
+.subckt TPS259830L in out en dv ilim=5.97 ron=2.7m ton0=0 v0=0 tlim=588u
+Vs in a 0
+Beq 0 eq I=1m*((V(en)>(V(eq)>0.5 ? 1.1 : 1.2) ? 1 : 0)-V(eq))
+Ceq eq 0 10n ic={ton0}
+Bg 0 gon I=1m*(u(V(eq)-0.5)*u(0.5-V(ftq))*u(V(in)-2.45)-V(gon))
+Cg gon 0 0.15n ic={ton0}
+Bdv 0 dv I=V(gon)>0.5 ? (V(dv)<V(in)+5 ? 4.6u : 0) : -V(dv)/50
+Cdi dv 0 0.9n ic={v0+5*ton0}
+Bdem dem 0 V=(min(V(in),V(dv))-V(out))/{ron}
+Rdem dem 0 1meg
+Bup 0 up I=1m*(V(gon)*(V(up)>0.5 ? u(0.33-V(in)+V(out)) : u(0.05-V(in)+V(out))*u(V(dv)-V(in)-3))-V(up))
+Cup up 0 173n ic={ton0}
+Bcl 0 cl I=V(up)>0.5 ? (V(dem)>{ilim} ? (V(cl)<1 ? 1u/{tlim} : 0) : -V(cl)*0.1) : (V(cl)<1 ? 1 : 0)
+Ccl cl 0 1u ic={1-ton0}
+Blim lim 0 V=(V(cl)>0.98 ? (V(out)<0.91 ? {0.5*ilim} : {ilim}) : 500)
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU12
+.model DBU12 D(IS=1e-10 N=1.05 RS=3m)
+Bft 0 ftd I=V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>(V(up)>0.5 ? 86.4 : {2*ilim}) ? 1u/0.4u : -V(ftd)*1)
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.05n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/50u : -V(hd)*1
+Chd hd 0 1u ic=0
+.ends
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 10u 400m 0 10u uic
+.control
+run
+meas tran out_minus_in_max max v(dif) from=1.5m to=400m
+meas tran i_reverse_u12 min i(v.xu12.vs) from=1.5m to=400m
+meas tran j3_at_400ms find v(o3) at=399m
+.endc
+.end

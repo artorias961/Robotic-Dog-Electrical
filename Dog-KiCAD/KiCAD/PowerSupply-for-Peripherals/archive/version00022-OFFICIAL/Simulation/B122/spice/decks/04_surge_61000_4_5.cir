@@ -1,0 +1,166 @@
+* IEC 61000-4-5 style 1.2/50 us, 500 V, 2 ohm pulse into J1. INFORMATION ONLY
+* Generator: 1.2/50 us double exponential open voltage behind 2 ohm on top of 24 V, no decoupling network. D1 straight line from the 10/1000 point, which
+* overstates the clamp voltage for an 8/20 us current. TVS energy is compared with 1500 W 10/1000 (about 1.5 J).
+* Component values: board.txt (B1.22). Run in KiCad ngspice: source this file, results print as name = value.
+.param vsur=500   ; V
+.param rgen=2   ; ohm
+.param ls=0.5u   ; H
+.param vbr1=30.4
+.param vpre0=24
+.param vbus0=24
+.param vsl0=4.17
+.param ton0=1
+.param kc=0.6   ; ceramic capacitance left at bias, ASSUMED
+.param p1=15   ; W drawn by U1 (12 V)
+.param p2=5   ; W drawn by U2 (5 V)
+.param p3=2.5   ; W drawn by U3 (3.3 V)
+.param iol=5.82524   ; 18/R6 with R6 = 3090
+.param ovr=1.2   ; OVP threshold 1.176-1.224
+.param tov=11u   ; OVP delay 8.5-14 us
+.param tft=3.2u   ; fast trip delay 2.2-4.5 us
+.param tcl=50u   ; time for linear limiter, ASSUMED
+.param cl=1   ; 1 = linear limiter present
+.param ft=1   ; 1 = fast trip present
+.param r4=215000   ; R4, board value
+.param vtq=-2   ; Q1 threshold, data sheet -1 to -3
+.param r1=1500   ; R1, board value
+.param cgx=4.7e-08   ; C159 gate-source capacitor, board value. B1.21 had none (1p)
+.param uni=0   ; 1 = proposed unidirectional D1
+.param trv=100n   ; rise time of the reversed input (deck 05 only)
+Bsur src 0 V=24+(time>10u ? {vsur}*1.037*(exp(-(time-10u)/68.2u)-exp(-(time-10u)/0.405u)) : 0)
+Rs src s1 {rgen}
+Ls s1 raw {ls} ic=0
+RF1 raw fused 9m
+* F1 0451007.MRL: 9 mohm, 10.32 A2s melting (Littelfuse)
+XQ1 gate fused pre SUM110P06
+R1 gate 0 {r1}
+D5 gate pre Z12
+* cgx is C159, new on B1.22. uni is an option that is NOT on the board: D1 replaced by unidirectional SMCJ26A
+Cgx gate pre {cgx}
+Buni 0 pre I={uni}*max(0,(-V(pre)-0.8)/0.015)
+C42 pre 0 {1e-06*0.6} ic={vpre0}
+R88 pre d1 1.5
+C97 d1 0 {1e-05*kc} ic={vpre0}
+R89 pre d2 1.5
+C98 d2 0 {1e-05*kc} ic={vpre0}
+R90 pre d3 1.5
+C99 d3 0 {1e-05*kc} ic={vpre0}
+VD1 pre pd1 0
+XD1 pd1 0 SMCJ26CA vbr={vbr1}
+Bvgs vgsq 0 V=v(gate)-v(pre)
+Rvgs vgsq 0 1meg
+Bvds vdsq 0 V=v(pre)-v(fused)
+Rvds vdsq 0 1meg
+RAUX pre aux 1300
+DAUX 0 aux Z12
+R2 pre uv 160000
+R3 uv 0 10000
+R4 pre ov {r4}
+R5 ov 0 10000
+C44 slew 0 1e-07 ic={vsl0}
+R7 bus pgth 150000
+R8 pgth 0 10000
+Vshdn shdn 0 2.5
+Rpg pg 0 1meg
+XU4 pre bus uv ov slew pgth pg shdn TPS26630 iol={iol} uvr=1.2 uvf=1.122 ovr={ovr} ovf=1.122 tov={tov} tft={tft} tcl={tcl} cl_en={cl} ft_en={ft} ton0={ton0}
+* BUS24: 8 x 10 uF 50 V X7R 1210, kc = share left at 24 V bias (ASSUMED 0.6, Murata curve not read)
+CB bus eb {8*10u*kc} ic={vbus0}
+REB eb 0 1m
+VD22 0 d22 0
+DD22 d22 bus SS54
+RF9 bus vin1 0.02
+CVIN1c vin1 0 {2*10u*kc} ic={vbus0}
+CVIN1t vin1 evin1 2.82e-05 ic={vbus0}
+RVIN1t evin1 0 0.05
+BVIN1 vin1 0 I={p1}/max(V(vin1),8)*min(1,max(0,(V(vin1)-4)/2))
+RF10 bus vin2 0.0407
+CVIN2c vin2 0 {2*10u*kc} ic={vbus0}
+CVIN2t vin2 evin2 1.88e-05 ic={vbus0}
+RVIN2t evin2 0 0.075
+BVIN2 vin2 0 I={p2}/max(V(vin2),8)*min(1,max(0,(V(vin2)-4)/2))
+RF11 bus vin3 0.082
+CVIN3c vin3 0 {2*10u*kc} ic={vbus0}
+CVIN3t vin3 evin3 1.88e-05 ic={vbus0}
+RVIN3t evin3 0 0.075
+BVIN3 vin3 0 I={p3}/max(V(vin3),8)*min(1,max(0,(V(vin3)-4)/2))
+* ---- TPS26630 (U4), BEHAVIOURAL, not a TI model. SLVSE94G numbers:
+*  UVLO 1.2/1.122 V, 11 us off delay. OVP 1.2/1.122 V, 8.5/11/14 us off delay. RON 31 mohm.
+*  dVdT 2 uA x25. Limit 18/R(ILIM). Fast trip at 2x limit after 3.2 us (2.2-4.5), 1 us above 45 A.
+*  Turn-on delay 150 us if PGTH is high, else 742 us + 49.5 us/nF. PGOOD 70 ohm, 1.3 ms rise, 2.1 us fall.
+*  ASSUMED: 20 us off time after a fast trip, tcl = time for the linear limiter to take hold, body diode OUT->IN.
+.subckt TPS26630 in out uv ov slew pgth pg shdn iol=5.825 uvr=1.2 uvf=1.122 ovr=1.2 ovf=1.122 tov=11u tft=3.2u ron=31m tcl=50u cl_en=1 ft_en=1 ton0=0
+Vs in a 0
+Buv 0 uvq I=1m*((V(uv)>(V(uvq)>0.5 ? {uvf} : {uvr}) ? 1 : 0)-V(uvq))
+Cuv uvq 0 15.9n ic={ton0}
+Bovd 0 ovd I=V(ov)>(V(ovq)>0.5 ? {ovf} : {ovr}) ? (V(ovd)<1.5 ? 1u/{tov} : 0) : -V(ovd)*1
+Covd ovd 0 1u ic=0
+Bovq 0 ovq I=1m*(u(V(ovd)-1)-V(ovq))
+Covq ovq 0 0.1n ic=0
+Ben en 0 V=u(V(uvq)-0.5)*u(0.5-V(ovq))*u(V(shdn)-0.8)*u(V(in)-4.2)*u(0.5-V(lat))
+Ren en 0 1meg
+Bond 0 ond I=V(en)>0.5 ? (V(ond)<1.2 ? (V(pgth)>1.122 ? 1u/150u : 1u/5.692m) : 0) : -V(ond)*1
+Cond ond 0 1u ic={1.2*ton0}
+Bg 0 gon I=1m*(u(V(ond)-1)*u(V(en)-0.5)*u(0.5-V(ftq))-V(gon))
+Cg gon 0 0.3n ic={ton0}
+Bsl 0 slew I=V(gon)>0.5 ? (V(slew)<4.17 ? 2u : 0) : (V(pgth)>1.122 ? 0 : -V(slew)/17)
+Bdem dem 0 V=(min(V(in),25*V(slew))-V(out))/{ron}
+Rdem dem 0 1meg
+Bcl 0 cl I={cl_en}*(V(dem)>{iol} ? (V(cl)<1 ? 1u/{tcl} : 0) : -V(cl)*0.2)+(V(ftq)>0.5 ? (V(cl)<1 ? 1 : 0) : 0)
+Ccl cl 0 1u ic=0
+Blim lim 0 V={iol}+(1-min(1,max(0,V(cl))))*300
+Rlim lim 0 1meg
+Bch a out I=V(gon)*(V(in)>V(out) ? max(0,min(V(dem),V(lim))) : (V(in)-V(out))/{ron})
+Dbd out a DBU4
+.model DBU4 D(IS=1e-9 N=1.05 RS=6m)
+Bft 0 ftd I={ft_en}*(V(ftq)>0.5 ? -V(ftd)*5 : (i(Vs)>45 ? 1u/1u : (i(Vs)>{2*iol} ? 1u/{tft} : -V(ftd)*1)))
+Cft ftd 0 1u ic=0
+Bfq 0 ftq I=1m*((V(hd)>1 ? 0 : (u(V(ftd)-1)+u(V(ftq)-0.5)>0.5 ? 1 : 0))-V(ftq))
+Cfq ftq 0 0.1n ic=0
+Bhd 0 hd I=V(ftq)>0.5 ? 1u/20u : -V(hd)*1
+Chd hd 0 1u ic=0
+Bto 0 lt I=V(cl)>0.99 ? 1u/162m : -V(lt)*0.01
+Cto lt 0 1u ic=0
+Blat 0 lat I=1m*((V(shdn)<0.8 ? 0 : (u(V(lt)-1)+u(V(lat)-0.5)>0.5 ? 1 : 0))-V(lat))
+Clat lat 0 1n ic=0
+Bpgo 0 pgo I=V(gon)*u(V(pgth)-(V(pgo)>0.9 ? 1.122 : 1.2))>0.5 ? (V(pgo)<1 ? 1u/1.3m : 0) : -V(pgo)*0.5
+Cpgo pgo 0 1u ic={ton0}
+Bpg pg 0 I=V(in)>4.2 ? (V(pgo)>0.98 ? V(pg)*1e-9 : V(pg)/70) : V(pg)*1e-9
+.ends
+* ---- SUM110P06-07L (Q1): level-1 PMOS fitted to 5.5 mohm at -10 V, Vth -2 V (data sheet -1 to -3),
+*  Cgs 10.5 nF, gate-drain charge fitted to Crss 0.9-1.1 nF at 25 V and Qgd about 50-60 nC at 30 V, Coss 1.2 nF. Body diode BV set to 62 V (rating -60 V).
+.model QP PMOS(LEVEL=1 VTO={vtq} KP=60 LAMBDA=0.01 RD=1.7m RS=1.7m CGSO=0 CGDO=0)
+.model DQ1 D(IS=1e-10 N=1.1 RS=3m BV=62 IBV=1m CJO=1.8n VJ=0.7 M=0.4 TT=60n)
+.subckt SUM110P06 g d s
+M1 d g1 s s QP W=1 L=1
+Rg g g1 3
+Cgs g1 s 10.5n
+Cgd g1 d q='V(g1,d)>0 ? 9.1n*(sqrt(1+V(g1,d)/0.7)-1) : 6.5n*V(g1,d)'
+Dbody d s DQ1
+.ends
+* ---- SMCJ26CA (D1): bidirectional, VBR {vbr} and straight line to 42.1 V at 35.6 A (10/1000 data sheet point)
+.subckt SMCJ26CA a k vbr=30.4
+B1 a k I=(V(a,k)>{vbr} ? (V(a,k)-{vbr})/0.2865 : (V(a,k)<-{vbr} ? (V(a,k)+{vbr})/0.2865 : 0))+V(a,k)*1e-7
+C1 a k 1.5n
+.ends
+* ---- SS54 Schottky: 0.55 V at 5 A
+.model SS54 D(IS=3e-6 N=1.05 RS=25m BV=45 CJO=500p)
+* ---- BZT52C12 zener 12 V
+.model Z12 D(IS=1e-12 N=1 RS=5 BV=11.8 IBV=5m CJO=80p)
+
+Be1 0 e1 I=v(pre)*i(vd1)*1u
+Ce1 e1 0 1u ic=0
+Bi2t 0 i2t I=i(Ls)*i(Ls)*1u
+Ci2t i2t 0 1u ic=0
+.options method=gear reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=200 itl1=500 gmin=1e-10
+.tran 20n 400u 0 20n uic
+.control
+run
+meas tran pre_peak max v(pre)
+meas tran bus_peak max v(bus)
+meas tran i_gen_peak max i(ls)
+meas tran i_d1_peak max i(vd1) from=9u to=400u
+meas tran i_u4_peak max i(v.xu4.vs) from=9u to=400u
+meas tran e_d1_J max v(e1)
+meas tran i2t_f1 max v(i2t)
+.endc
+.end

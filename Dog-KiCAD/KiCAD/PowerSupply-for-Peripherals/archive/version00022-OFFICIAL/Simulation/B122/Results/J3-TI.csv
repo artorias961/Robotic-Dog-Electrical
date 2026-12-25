@@ -1,0 +1,9 @@
+case,PG_ms,peak_start_A,V_before_step,peak_after_step_A,final_A,final_V,switch_W_at_end,state
+start no load,87.572,0.335,5.1,,0.005,5.1,0.0,PG high
+start into 5 A,86.562,5.255,4.998,,4.998,4.998,0.011,PG high
+step to 5 A,87.572,0.335,5.1,5.003,5.003,4.998,0.011,PG high
+overload 6.5 A,87.567,0.335,5.1,6.11,6.013,4.622,2.15,PG low
+overload 7.75 A,87.579,0.335,5.1,6.217,0.0,0.007,0.0,PG low
+overload 10 A,87.572,0.335,5.1,6.423,0.0,0.0,0.0,PG low
+short 20 mohm,87.586,0.335,5.1,125.034,0.0,0.0,0.0,PG low
+"B1.18 setting, step to 5 A",87.572,0.335,5.1,3.923,3.694,3.69,4.935,PG low

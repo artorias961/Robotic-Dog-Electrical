@@ -1,0 +1,779 @@
+deck,case,parameters changed,quantity,"value (V, A, s, J, A2s, W, or us where named)"
+01_input_step_ov,"30 V in 5 us, typical U4",,bus_before,23.91
+01_input_step_ov,"30 V in 5 us, typical U4",,bus_peak,24.657
+01_input_step_ov,"30 V in 5 us, typical U4",,vin1_peak,24.555
+01_input_step_ov,"30 V in 5 us, typical U4",,vin2_peak,24.515
+01_input_step_ov,"30 V in 5 us, typical U4",,pre_peak,32.842
+01_input_step_ov,"30 V in 5 us, typical U4",,i_u4_peak,23.049
+01_input_step_ov,"30 V in 5 us, typical U4",,i_d1_peak,8.5218
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,bus_before,23.91
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,bus_peak,24.776
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,vin1_peak,24.646
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,vin2_peak,24.595
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,pre_peak,34.526
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,i_u4_peak,29.87
+01_input_step_ov,"33 V in 5 us, typical U4",vstep=33,i_d1_peak,14.403
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,24.981
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,24.861
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.813
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,34.374
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,26.281
+01_input_step_ov,"30 V in 1us, slowest U4, linear limiter ignored",vstep=30 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,8.6363
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.021
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,24.902
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.854
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,34.363
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,26.169
+01_input_step_ov,"30 V in 5us, slowest U4, linear limiter ignored",vstep=30 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,8.5977
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,24.955
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,24.87
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.836
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,32.947
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,18.93
+01_input_step_ov,"30 V in 20us, slowest U4, linear limiter ignored",vstep=30 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,3.6535
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.197
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.133
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.109
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,31.542
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,13.943
+01_input_step_ov,"30 V in 50us, slowest U4, linear limiter ignored",vstep=30 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,0.01334
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,26.335
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,26.289
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,26.276
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,30.157
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,9.6423
+01_input_step_ov,"30 V in 100us, slowest U4, linear limiter ignored",vstep=30 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,0.0046127
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.982
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.954
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.95
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,30.021
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,5.2914
+01_input_step_ov,"30 V in 200us, slowest U4, linear limiter ignored",vstep=30 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,0.0023894
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.797
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.779
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.779
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,28.786
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,2.6814
+01_input_step_ov,"30 V in 500us, slowest U4, linear limiter ignored",vstep=30 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,0.0012039
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.256
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.092
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.025
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,36.593
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,36.159
+01_input_step_ov,"33 V in 1us, slowest U4, linear limiter ignored",vstep=33 trise=1u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,16.382
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.257
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.097
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.032
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,36.453
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,35.28
+01_input_step_ov,"33 V in 5us, slowest U4, linear limiter ignored",vstep=33 trise=5u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,15.892
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,24.974
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,24.873
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.834
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,33.737
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,22.181
+01_input_step_ov,"33 V in 20us, slowest U4, linear limiter ignored",vstep=33 trise=20u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,6.4109
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.02
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,24.949
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.921
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,32.831
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,15.862
+01_input_step_ov,"33 V in 50us, slowest U4, linear limiter ignored",vstep=33 trise=50u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,3.2497
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.521
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.463
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.441
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,32.814
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,12.713
+01_input_step_ov,"33 V in 100us, slowest U4, linear limiter ignored",vstep=33 trise=100u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,3.1905
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,26.157
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,26.121
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,26.112
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,32.806
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,7.4667
+01_input_step_ov,"33 V in 200us, slowest U4, linear limiter ignored",vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,3.1639
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.858
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.837
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.835
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,31.181
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,3.5513
+01_input_step_ov,"33 V in 500us, slowest U4, linear limiter ignored",vstep=33 trise=500u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,0.0015958
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.948
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.273
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.04
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,24.95
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,38.978
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,54.363
+01_input_step_ov,"33 V, stiff source, slowest U4",vstep=33 ls=0.2u rs=10m vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,24.705
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,bus_before,23.91
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,bus_peak,26.952
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,vin1_peak,26.819
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,vin2_peak,26.759
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,pre_peak,34.534
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,i_u4_peak,33.816
+01_input_step_ov,"30 V, U4 limiting removed",cl=0 ft=0,i_d1_peak,14.429
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,bus_before,23.91
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,bus_peak,27.934
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,vin1_peak,27.739
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,vin2_peak,27.647
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,pre_peak,37.969
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,i_u4_peak,50.256
+01_input_step_ov,"33 V, U4 limiting removed",vstep=33 cl=0 ft=0,i_d1_peak,26.418
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,bus_before,23.91
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,bus_peak,29.658
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,vin1_peak,29.465
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,vin2_peak,29.375
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,pre_peak,38.553
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,i_u4_peak,48.971
+01_input_step_ov,"33 V, U4 limiting removed, slow OVP, low C",vstep=33 kc=0.5 vbr1=31.9 tov=14u ovr=1.224 cl=0 ft=0,i_d1_peak,23.221
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,25.267
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,25.106
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,25.041
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,36.477
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,35.41
+01_input_step_ov,"33 V in 5 us, R4 = 215k, slowest U4",r4=215k vstep=33 vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,15.974
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_before,23.91
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,bus_peak,27.967
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin1_peak,27.933
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,vin2_peak,27.924
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,pre_peak,32.806
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_u4_peak,7.4667
+01_input_step_ov,"33 V in 200 us, R4 = 215k, slowest U4",r4=215k vstep=33 trise=200u vbr1=31.9 kc=0.5 tov=14u ovr=1.224 tft=4.5u cl=0,i_d1_peak,3.1639
+02_input_slow_ov,typical threshold,,bus_peak,25.174
+02_input_slow_ov,typical threshold,,pre_at_trip,0.0046636
+02_input_slow_ov,typical threshold,,pre_trip,25.243
+02_input_slow_ov,typical threshold,,pre_release,23.562
+02_input_slow_ov,"highest threshold, 1 ms rise",trise=1m tov=14u ovr=1.224,bus_peak,25.717
+02_input_slow_ov,"highest threshold, 1 ms rise",trise=1m tov=14u ovr=1.224,pre_at_trip,0.0020554
+02_input_slow_ov,"highest threshold, 1 ms rise",trise=1m tov=14u ovr=1.224,pre_trip,25.826
+02_input_slow_ov,"highest threshold, 1 ms rise",trise=1m tov=14u ovr=1.224,pre_release,23.562
+02_input_slow_ov,R4 = 215k,r4=215k,bus_peak,26.977
+02_input_slow_ov,R4 = 215k,r4=215k,pre_at_trip,0.0094687
+02_input_slow_ov,R4 = 215k,r4=215k,pre_trip,27.037
+02_input_slow_ov,R4 = 215k,r4=215k,pre_release,25.245
+02_input_slow_ov,"R4 = 215k, highest threshold, 1 ms rise",r4=215k trise=1m tov=14u ovr=1.224,bus_peak,27.555
+02_input_slow_ov,"R4 = 215k, highest threshold, 1 ms rise",r4=215k trise=1m tov=14u ovr=1.224,pre_at_trip,0.002839
+02_input_slow_ov,"R4 = 215k, highest threshold, 1 ms rise",r4=215k trise=1m tov=14u ovr=1.224,pre_trip,27.659
+02_input_slow_ov,"R4 = 215k, highest threshold, 1 ms rise",r4=215k trise=1m tov=14u ovr=1.224,pre_release,25.251
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,pre_peak,23.999
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,i_f1_peak,39.071
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,i2t_f1,0.0097648
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,p_r88_peak,232.93
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,e_r88_j,0.0015092
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,i_d1_peak,0.024209
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,us_above_25v2,0
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,ovp_tripped,0
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,ovp_at_end,0
+03_hot_plug,"0.5uH cable, damper fitted",ls=0.5u vbr1=31.9,pre_min_after,23.971
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,pre_peak,35.869
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,i_f1_peak,24.186
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,i2t_f1,0.00053727
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,p_r88_peak,0.00085772
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,e_r88_j,2.3048e-07
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,i_d1_peak,13.854
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,us_above_25v2,2.76
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,ovp_tripped,0
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,ovp_at_end,0
+03_hot_plug,"0.5uH cable, no damper",ls=0.5u damp=1e6 vbr1=31.9,pre_min_after,23.9
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,pre_peak,24.484
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,i_f1_peak,34.651
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,i2t_f1,0.0097182
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,p_r88_peak,186.1
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,e_r88_j,0.0015083
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,i_d1_peak,0.01385
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,us_above_25v2,0
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,ovp_tripped,0
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,ovp_at_end,0
+03_hot_plug,"1uH cable, damper fitted",ls=1u vbr1=31.9,pre_min_after,23.999
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,pre_peak,35.139
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,i_f1_peak,17.381
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,i2t_f1,0.0004166
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,p_r88_peak,0.00082314
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,e_r88_j,2.3043e-07
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,i_d1_peak,11.303
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,vgs_min,-11.797
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,us_above_25v2,3.94
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,ovp_tripped,0
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,ovp_at_end,0
+03_hot_plug,"1uH cable, no damper",ls=1u damp=1e6 vbr1=31.9,pre_min_after,23.387
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,pre_peak,26.488
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,i_f1_peak,30.37
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,i2t_f1,0.0096834
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,p_r88_peak,143.46
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,e_r88_j,0.0015061
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,i_d1_peak,0.0076907
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,us_above_25v2,15.08
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,ovp_tripped,1
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,ovp_at_end,1
+03_hot_plug,"2uH cable, damper fitted",ls=2u vbr1=31.9,pre_min_after,23.982
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,pre_peak,34.443
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,i_f1_peak,12.433
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,i2t_f1,0.00042184
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,p_r88_peak,0.00079089
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,e_r88_j,2.3073e-07
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,i_d1_peak,8.8771
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,vgs_min,-11.803
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,us_above_25v2,30.575
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,ovp_tripped,0
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,ovp_at_end,0
+03_hot_plug,"2uH cable, no damper",ls=2u damp=1e6 vbr1=31.9,pre_min_after,20.529
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,pre_peak,27.902
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,i_f1_peak,27.771
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,i2t_f1,0.0096703
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,p_r88_peak,120.05
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,e_r88_j,0.0015052
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,i_d1_peak,0.0053963
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,us_above_25v2,21.16
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,ovp_tripped,1
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,ovp_at_end,1
+03_hot_plug,"3uH cable, damper fitted",ls=3u vbr1=31.9,pre_min_after,23.788
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,pre_peak,34.078
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,i_f1_peak,10.204
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,i2t_f1,0.00045927
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,p_r88_peak,0.00077421
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,e_r88_j,2.3116e-07
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,i_d1_peak,7.6023
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,vgs_min,-11.808
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,us_above_25v2,54.9
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,ovp_tripped,0
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,ovp_at_end,0
+03_hot_plug,"3uH cable, no damper",ls=3u damp=1e6 vbr1=31.9,pre_min_after,18.987
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,pre_peak,28.965
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,i_f1_peak,25.899
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,i2t_f1,0.0096658
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,p_r88_peak,104.45
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,e_r88_j,0.001505
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,i_d1_peak,0.0041863
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,vgs_min,-11.796
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,us_above_25v2,25.24
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,ovp_tripped,1
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,ovp_at_end,1.3481e-313
+03_hot_plug,"4uH cable, damper fitted",ls=4u vbr1=31.9,pre_min_after,23.484
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,pre_peak,33.842
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,i_f1_peak,8.8648
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,i2t_f1,0.00046084
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,p_r88_peak,0.0007635
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,e_r88_j,2.3156e-07
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,i_d1_peak,6.777
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,vgs_min,-11.81
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,us_above_25v2,75.06
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,ovp_tripped,0
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,ovp_at_end,0
+03_hot_plug,"4uH cable, no damper",ls=4u damp=1e6 vbr1=31.9,pre_min_after,17.833
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,pre_peak,45.639
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,i_f1_peak,8.8648
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,i2t_f1,0.0019735
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,p_r88_peak,0.0013886
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,e_r88_j,2.3869e-07
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,i_d1_peak,0.022075
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,vgs_min,-11.828
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,us_above_25v2,125.4
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,ovp_tripped,0
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,ovp_at_end,0
+03_hot_plug,"4uH, no damper, no D1",ls=4u damp=1e6 vbr1=200,pre_min_after,7.5411
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,pre_peak,26.488
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,i_f1_peak,30.37
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,i2t_f1,0.0096834
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,p_r88_peak,143.46
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,e_r88_j,0.0015061
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,i_d1_peak,0.0076907
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,vgs_min,-11.796
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,us_above_25v2,15.08
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,ovp_tripped,0
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,ovp_at_end,0
+03_hot_plug,"2uH, R4 = 215k",ls=2u vbr1=31.9 r4=215k,pre_min_after,23.982
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,pre_peak,28.965
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,i_f1_peak,25.899
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,i2t_f1,0.0096658
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,p_r88_peak,104.45
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,e_r88_j,0.001505
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,i_d1_peak,0.0041863
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,vgs_min,-11.796
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,us_above_25v2,25.24
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,ovp_tripped,1
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,ovp_at_end,1.3481e-313
+03_hot_plug,"4uH, R4 = 215k",ls=4u vbr1=31.9 r4=215k,pre_min_after,23.484
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,pre_peak,24.447
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,i_f1_peak,34.654
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,i2t_f1,0.0096478
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,p_r88_peak,186.08
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,e_r88_j,0.0014966
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,i_d1_peak,0.013848
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,vgs_min,-11.83
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,us_above_25v2,0
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,ovp_tripped,0
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,ovp_at_end,0
+03_hot_plug,"1uH, FIX 47 nF + R1 2.2k",ls=1u r1=2200 cgx=47n,pre_min_after,23.999
+04_surge_61000_4_5,500 V 2 ohm,,pre_peak,75.511
+04_surge_61000_4_5,500 V 2 ohm,,bus_peak,26.426
+04_surge_61000_4_5,500 V 2 ohm,,i_gen_peak,233.99
+04_surge_61000_4_5,500 V 2 ohm,,i_d1_peak,157.46
+04_surge_61000_4_5,500 V 2 ohm,,i_u4_peak,200.88
+04_surge_61000_4_5,500 V 2 ohm,,e_d1_j,0.82662
+04_surge_61000_4_5,500 V 2 ohm,,i2t_f1,1.6615
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,pre_peak,37.81
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,bus_peak,25.132
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,i_gen_peak,41.419
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,i_d1_peak,25.863
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,i_u4_peak,38.007
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,e_d1_j,0.084999
+04_surge_61000_4_5,500 V 12 ohm,rgen=12,i2t_f1,0.057335
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,fused_min,-25.778
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,vds_worst,23.94
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,vgs_min,-2.4619
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,vgs_max,0.46071
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,pre_min,-2.7764
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,us_pre_below_0v3,198.81
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,i_min,-64.574
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,i_u4_reverse,-61.847
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,i_d22_peak,52.275
+05_reverse_discharged,"-24 V live plug, Q1 threshold -1 V",vtq=-1,i_end,-2.7762e-07
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,fused_min,-25.868
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,vds_worst,24.414
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,vgs_min,-2.988
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,vgs_max,0.45902
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,pre_min,-1.77
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,us_pre_below_0v3,198.79
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,i_min,-31.685
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,i_u4_reverse,-29.646
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,i_d22_peak,21.419
+05_reverse_discharged,"-24 V live plug, Q1 threshold -2 V",vtq=-2,i_end,-5.8155e-06
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,fused_min,-25.284
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,vds_worst,24.41
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,vgs_min,-3.4693
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,vgs_max,0.4271
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,pre_min,-0.89422
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,us_pre_below_0v3,198.76
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,i_min,-7.7498
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,i_u4_reverse,-6.5151
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,i_d22_peak,0.086252
+05_reverse_discharged,"-24 V live plug, Q1 threshold -3 V",vtq=-3,i_end,-6.4961e-06
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,fused_min,-31.817
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,vds_worst,29.306
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,vgs_min,-3.0253
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,vgs_max,0.46094
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,pre_min,-4.1417
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,us_pre_below_0v3,198.86
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,i_min,-121.6
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,i_u4_reverse,-116.74
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,i_d22_peak,93.829
+05_reverse_discharged,"-30 V stiff, threshold -1 V",vin=30 rs=20m ls=0.5u vtq=-1,i_end,-6.307e-07
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,fused_min,-37.936
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,vds_worst,37.612
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,vgs_min,-0.9845
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,vgs_max,0
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,pre_min,-0.34048
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,us_pre_below_0v3,0.124
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,i_min,-1.5707
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,i_u4_reverse,-0.00027838
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,i_d22_peak,3.9041e-09
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF + R1 2.2k",vtq=-1 r1=2200 cgx=47n,i_end,-1.4864e-06
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,fused_min,-43.465
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,vds_worst,42.924
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,vgs_min,-1.0637
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,vgs_max,0
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,pre_min,-0.58691
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,us_pre_below_0v3,0.432
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,i_min,-3.3767
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,i_u4_reverse,-1.5751
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,i_d22_peak,3.1519e-05
+05_reverse_discharged,"-30 V stiff, threshold -1 V, FIX 47 nF + R1 2.2k",vin=30 rs=20m ls=0.5u vtq=-1 r1=2200 cgx=47n,i_end,-1.5361e-06
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,fused_min,-25.53
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,vds_worst,23.869
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,vgs_min,-2.2104
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,vgs_max,0.46059
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,pre_min,-2.3127
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,us_pre_below_0v3,194.21
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,i_min,-45.92
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,i_u4_reverse,-44.279
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,i_d22_peak,38.161
+05_reverse_discharged,"-24 V in 20 us, threshold -1 V",trv=20u vtq=-1,i_end,5.8477e-07
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,fused_min,-37.915
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,vds_worst,37.591
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,vgs_min,-0.98534
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,vgs_max,0
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,pre_min,-0.34062
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,us_pre_below_0v3,0.124
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,i_min,-1.5708
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,i_u4_reverse,-0.00027983
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,i_d22_peak,3.9287e-09
+05_reverse_discharged,"-24 V, threshold -1 V, FIX 47 nF only",vtq=-1 cgx=47n,i_end,-1.5584e-06
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,fused_min,-25.19
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,vds_worst,24.174
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,vgs_min,-2.5318
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,vgs_max,0.45882
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,pre_min,-1.5628
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,us_pre_below_0v3,198.81
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,i_min,-70.726
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,i_u4_reverse,-20.081
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,i_d22_peak,15.797
+05_reverse_discharged,"-24 V, threshold -1 V, only D1 unidirectional",vtq=-1 uni=1,i_end,-4.8189e-07
+06_reverse_charged,-24 V on a charged board,,i_f1_reverse,-326.86
+06_reverse_charged,-24 V on a charged board,,i_u4_reverse,-297.6
+06_reverse_charged,-24 V on a charged board,,i2t_f1,4.3654
+06_reverse_charged,-24 V on a charged board,,pre_min,-9.1915
+06_reverse_charged,-24 V on a charged board,,bus_min,-6.9038
+06_reverse_charged,-24 V on a charged board,,us_pre_below_0v3,786.12
+06_reverse_charged,-24 V on a charged board,,i_d22_peak,256.31
+06_reverse_charged,-24 V on a charged board,,vds_worst,25.198
+06_reverse_charged,-24 V on a charged board,,t_q1_off,0.00069098
+06_reverse_charged,-24 V on a charged board,,i_end,-1.266e-07
+06_reverse_charged,"-24 V, 4 uH",ls=4u,i_f1_reverse,-226.87
+06_reverse_charged,"-24 V, 4 uH",ls=4u,i_u4_reverse,-225.49
+06_reverse_charged,"-24 V, 4 uH",ls=4u,i2t_f1,3.6412
+06_reverse_charged,"-24 V, 4 uH",ls=4u,pre_min,-8.1641
+06_reverse_charged,"-24 V, 4 uH",ls=4u,bus_min,-6.1037
+06_reverse_charged,"-24 V, 4 uH",ls=4u,us_pre_below_0v3,772.98
+06_reverse_charged,"-24 V, 4 uH",ls=4u,i_d22_peak,224.45
+06_reverse_charged,"-24 V, 4 uH",ls=4u,vds_worst,49.447
+06_reverse_charged,"-24 V, 4 uH",ls=4u,t_q1_off,0.00071226
+06_reverse_charged,"-24 V, 4 uH",ls=4u,i_end,-1.3168e-07
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,i_f1_reverse,-326.89
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,i_u4_reverse,-297.62
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,i2t_f1,5.5139
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,pre_min,-9.2189
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,bus_min,-6.9282
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,us_pre_below_0v3,786.12
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,i_d22_peak,257.28
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,vds_worst,23.398
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,t_q1_off,0.00074289
+06_reverse_charged,"-24 V, FIX 47 nF + R1 2.2k",r1=2200 cgx=47n,i_end,-1.3144e-07
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,i_f1_reverse,-326.92
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,i_u4_reverse,-297.64
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,i2t_f1,9.9383
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,pre_min,-9.2348
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,bus_min,-6.942
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,us_pre_below_0v3,786.12
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,i_d22_peak,257.83
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,vds_worst,23.384
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,t_q1_off,0.00089986
+06_reverse_charged,"-24 V, 47 nF only",cgx=47n,i_end,-1.9123e-06
+06_reverse_charged,"input shorted, 1 uH",vin=0,i_f1_reverse,-161.78
+06_reverse_charged,"input shorted, 1 uH",vin=0,i_u4_reverse,-147.37
+06_reverse_charged,"input shorted, 1 uH",vin=0,i2t_f1,0.54433
+06_reverse_charged,"input shorted, 1 uH",vin=0,pre_min,-2.0127
+06_reverse_charged,"input shorted, 1 uH",vin=0,bus_min,-1.1175
+06_reverse_charged,"input shorted, 1 uH",vin=0,us_pre_below_0v3,27.947
+06_reverse_charged,"input shorted, 1 uH",vin=0,i_d22_peak,27.291
+06_reverse_charged,"input shorted, 1 uH",vin=0,vds_worst,0.83962
+06_reverse_charged,"input shorted, 1 uH",vin=0,t_q1_off,0.00075439
+06_reverse_charged,"input shorted, 1 uH",vin=0,i_end,-6.6827e-08
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,i_f1_reverse,-161.78
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,i_u4_reverse,-147.37
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,i2t_f1,0.54459
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,pre_min,-2.0162
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,bus_min,-1.1203
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,us_pre_below_0v3,28.007
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,i_d22_peak,27.401
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,vds_worst,0.83853
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,t_q1_off,0.00086433
+06_reverse_charged,"input shorted, FIX 47 nF + R1 2.2k",vin=0 r1=2200 cgx=47n,i_end,-2.3624e-06
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,i_f1_reverse,-232.76
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,i_u4_reverse,-229.65
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,i2t_f1,2.4215
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,pre_min,-8.2388
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,bus_min,-6.159
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,us_pre_below_0v3,794.4
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,i_d22_peak,226.65
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,vds_worst,25.192
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,t_q1_off,0.00068122
+06_reverse_charged,"-24 V, bus at 10 V",vpre0=10 vbus0=10,i_end,-1.247e-07
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,i_f1_reverse,-205.42
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,i_u4_reverse,-199.39
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,i2t_f1,1.1535
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,pre_min,-7.0648
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,bus_min,-5.1942
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,us_pre_below_0v3,794.65
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,i_d22_peak,188.26
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,vds_worst,25.179
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,t_q1_off,0.0006592
+06_reverse_charged,"-24 V, bus at 5 V",vpre0=5 vbus0=5,i_end,-1.2057e-07
+07_u4_inrush,light load,,i_inrush_noload,0.074942
+07_u4_inrush,light load,,i_peak,0.5293
+07_u4_inrush,light load,,t10,0.012359
+07_u4_inrush,light load,,t90,0.050774
+07_u4_inrush,light load,,e_u4_j,0.11346
+07_u4_inrush,light load,,pg_high,0.047251
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,i_inrush_noload,0.074942
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,i_peak,5.8841
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,t10,0.012359
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,e_u4_j,4.6573
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,NOT MEASURED,stdout meas tran t90 when v(bus)=21.6 rise=1 failed!
+07_u4_inrush,full 68 W present from 9 V,p1=30 p2=26 p3=12,NOT MEASURED,stdout meas tran pg_high when v(xu4.pgo)=0.98 rise=1 failed!
+08_fan_rail_soft_start,"five fans, 1 A stall each",,i_u15_peak,5.3335
+08_fan_rail_soft_start,"five fans, 1 A stall each",,p_q5_peak,22.535
+08_fan_rail_soft_start,"five fans, 1 A stall each",,e_q5_j,0.31884
+08_fan_rail_soft_start,"five fans, 1 A stall each",,start12_min,11.905
+08_fan_rail_soft_start,"five fans, 1 A stall each",,t_out2_1v,0.007364
+08_fan_rail_soft_start,"five fans, 1 A stall each",,t_out2_ok,0.023245
+08_fan_rail_soft_start,"five fans, 1 A stall each",,out2_end,11.948
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,i_u15_peak,6.2341
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,p_q5_peak,36.476
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,e_q5_j,0.29549
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,start12_min,7.4904
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,t_out2_1v,0.007364
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,t_out2_ok,0.29091
+08_fan_rail_soft_start,"five fans, 2 A stall each",ipk=2,out2_end,11.903
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,i_u15_peak,5.5895
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,p_q5_peak,36.476
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,e_q5_j,0.31563
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,start12_min,6.4208
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,t_out2_1v,0.007364
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,t_out2_ok,0.47505
+08_fan_rail_soft_start,"five fans, 2 A stall, U15 at its minimum",ipk=2 ilj2=5.17,out2_end,11.878
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,i_u15_peak,3.0345
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,p_q5_peak,16.989
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,e_q5_j,0.20572
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,start12_min,11.982
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,t_out2_1v,0.007364
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,t_out2_ok,0.022946
+08_fan_rail_soft_start,"five fans 0.2 A, 0.5 A stall",ipk=0.5 irun=0.2,out2_end,12.012
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,i_u15_peak,5.241
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,p_q5_peak,22.535
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,e_q5_j,0.3171
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,start12_min,11.905
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,t_out2_1v,0.007364
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,t_out2_ok,0.023245
+08_fan_rail_soft_start,"five fans, 1 A stall, U15 minimum",ilj2=5.17,out2_end,11.948
+09_j3_start,5 A resistive from the start,,i_u12_peak,5.1799
+09_j3_start,5 A resistive from the start,,i_u6_peak,2.5951
+09_j3_start,5 A resistive from the start,,i_u11_peak,2.5951
+09_j3_start,5 A resistive from the start,,t_j3_ok,0.076103
+09_j3_start,5 A resistive from the start,,j3_end,4.9787
+09_j3_start,5 A resistive from the start,,lat6,0
+09_j3_start,0.7 A,rload=7.3,i_u12_peak,1.0023
+09_j3_start,0.7 A,rload=7.3,i_u6_peak,0.50647
+09_j3_start,0.7 A,rload=7.3,i_u11_peak,0.50647
+09_j3_start,0.7 A,rload=7.3,t_j3_ok,0.07599
+09_j3_start,0.7 A,rload=7.3,j3_end,5.0825
+09_j3_start,0.7 A,rload=7.3,lat6,0
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,i_u12_peak,5.9741
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,i_u6_peak,2.9922
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,i_u11_peak,2.9922
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,j3_end,4.5996
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,lat6,0
+09_j3_start,overload 6.5 A at 5 V,rload=0.77,NOT MEASURED,stdout meas tran t_j3_ok when v(o3)=4.75 rise=1 failed!
+10_j3_dead_short,at the pins,,i_short_peak,539.93
+10_j3_dead_short,at the pins,,i2t_short,5.2214
+10_j3_dead_short,at the pins,,i_u12_peak,26.606
+10_j3_dead_short,at the pins,,i_u6_peak,10.571
+10_j3_dead_short,at the pins,,v5_min,4.9964
+10_j3_dead_short,at the pins,,v5_max,5.1
+10_j3_dead_short,at the pins,,j3_min,1.1618e-12
+10_j3_dead_short,at the pins,,u6_latched,1
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i_short_peak,229.58
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i2t_short,2.9708
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i_u12_peak,12.701
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i_u6_peak,6.0498
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,v5_min,4.9838
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,v5_max,5.1
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,j3_min,-0.35146
+10_j3_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,u6_latched,1
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,i_short_peak,458.77
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,i2t_short,3.4382
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,i_u12_peak,28.964
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,i_u6_peak,11.368
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,v5_min,4.9896
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,v5_max,5.1
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,j3_min,1.0869e-12
+10_j3_dead_short,esr 10 mohm at pins,esr3=10m,u6_latched,1
+11_j8_dead_short,at the pins,,i_short_peak,435.75
+11_j8_dead_short,at the pins,,i2t_short,4.2674
+11_j8_dead_short,at the pins,,i_u17_peak,21.415
+11_j8_dead_short,at the pins,,v33_min,3.2776
+11_j8_dead_short,at the pins,,j8_min,1.168e-12
+11_j8_dead_short,at the pins,,u7_latched,1
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i_short_peak,177.48
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i2t_short,2.2244
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,i_u17_peak,10.551
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,v33_min,3.2957
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,j8_min,-0.11943
+11_j8_dead_short,end of 30 cm 14 AWG,rsh=7m lsh=0.35u,u7_latched,1
+12_fan_port_short,"port pins, new fuse",,i_short_peak,158.17
+12_fan_port_short,"port pins, new fuse",,us_over_100a,2.2605e-06
+12_fan_port_short,"port pins, new fuse",,i2t,0.80062
+12_fan_port_short,"port pins, new fuse",,i_u15_peak,25.621
+12_fan_port_short,"port pins, new fuse",,i_u5_peak,8.1101
+12_fan_port_short,"port pins, new fuse",,i_l9_peak,28.874
+12_fan_port_short,"port pins, new fuse",,ramp12_min,-1.0063
+12_fan_port_short,"port pins, new fuse",,start12_max,12.06
+12_fan_port_short,"port pins, new fuse",,v12_max,12.06
+12_fan_port_short,"port pins, new fuse",,o2_min,5.869e-08
+12_fan_port_short,"port pins, new fuse",,i_at_1ms,2.1348
+12_fan_port_short,"port pins, new fuse",,i_at_4ms,4.2203e-05
+12_fan_port_short,"port pins, new fuse",,u5_latched,1
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_short_peak,182.86
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,us_over_100a,2.1105e-06
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i2t,0.83164
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_u15_peak,26.023
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_u5_peak,8.1797
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_l9_peak,29.328
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,ramp12_min,-1.0288
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,start12_max,12.06
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,v12_max,12.06
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,o2_min,3.0985e-08
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_at_1ms,1.9584
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,i_at_4ms,2.7029e-05
+12_fan_port_short,"port pins, low board impedance",lbrd=12n rbrd=4m ll=5n rl=2m esrp=8m,u5_latched,1
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_short_peak,43.725
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,us_over_100a,0
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i2t,0.33677
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_u15_peak,16.09
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_u5_peak,6.334
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_l9_peak,15.543
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,ramp12_min,0.0032847
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,start12_max,12.06
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,v12_max,12.06
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,o2_min,0.0032847
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_at_1ms,6.9158
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,i_at_4ms,0.061021
+12_fan_port_short,"port pins, fuse at 250 mohm",rptc=250m,u5_latched,1
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_short_peak,60.413
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,us_over_100a,0
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i2t,0.52782
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_u15_peak,18.488
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_u5_peak,7.2676
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_l9_peak,20.831
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,ramp12_min,-0.58291
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,start12_max,12.06
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,v12_max,12.06
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,o2_min,2.8911e-05
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_at_1ms,4.5275
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,i_at_4ms,0.0027238
+12_fan_port_short,end of 30 cm 26 AWG lead,rl=80m ll=0.35u,u5_latched,1
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_short_peak,41.507
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,us_over_100a,0
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i2t,0.38241
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_u15_peak,16.09
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_u5_peak,6.6367
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_l9_peak,16.831
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,ramp12_min,0.0010574
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,start12_max,12.06
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,v12_max,12.06
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,o2_min,0.0010574
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_at_1ms,6.3723
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,i_at_4ms,0.029434
+12_fan_port_short,end of 40 cm 28 AWG lead,rl=170m ll=0.45u,u5_latched,1
+13_breaker_open_kick,8.5 A each,,v12_peak,12.44
+13_breaker_open_kick,8.5 A each,,v5_peak,5.387
+13_breaker_open_kick,8.5 A each,,v33_peak,3.6541
+13_breaker_open_kick,8.5 A each,,s12_peak,2.2569
+13_breaker_open_kick,8.5 A each,,s5_peak,2.3565
+13_breaker_open_kick,8.5 A each,,s33_peak,2.4371
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,v12_peak,12.689
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,v5_peak,5.5723
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,v33_peak,3.8256
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,s12_peak,2.2879
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,s5_peak,2.4238
+13_breaker_open_kick,11 A each,i12=11 i5=11 i33=11,s33_peak,2.5439
+14_u2_high_side_short,"U2 fails, 1 A load",,v5_peak,12.058
+14_u2_high_side_short,"U2 fails, 1 A load",,p5_peak,5.1386
+14_u2_high_side_short,"U2 fails, 1 A load",,i_l2_peak,73.457
+14_u2_high_side_short,"U2 fails, 1 A load",,t_u4_off,1.4271e-05
+14_u2_high_side_short,"U2 fails, 1 A load",,v5_end,4.3252
+14_u2_high_side_short,"U2 fails, 1 A load",,i2t_f10,0.18828
+14_u2_high_side_short,"U2 fails, 1 A load",,bus_end,4.3252
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,v5_peak,12.016
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,p5_peak,5.1471
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,i_l2_peak,71.751
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,t_u4_off,1.3579e-05
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,v5_end,4.0654
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,i2t_f10,0.18274
+14_u2_high_side_short,"U2 fails, low V5 capacitance",kv=0.5 iload=0.1,bus_end,4.0654
+14b_u3_high_side_short,"U3 fails, 1 A load",,v5_peak,10.504
+14b_u3_high_side_short,"U3 fails, 1 A load",,p5_peak,3.454
+14b_u3_high_side_short,"U3 fails, 1 A load",,i_l2_peak,83.009
+14b_u3_high_side_short,"U3 fails, 1 A load",,t_u4_off,1.1456e-05
+14b_u3_high_side_short,"U3 fails, 1 A load",,v5_end,5.0873
+14b_u3_high_side_short,"U3 fails, 1 A load",,i2t_f11,0.19169
+14b_u3_high_side_short,"U3 fails, 1 A load",,bus_end,5.0873
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,v5_peak,10.504
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,p5_peak,3.4616
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,i_l2_peak,82.995
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,t_u4_off,1.1429e-05
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,v5_end,5.0875
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,i2t_f11,0.19164
+14b_u3_high_side_short,"U3 fails, 0.1 A load, low C",kv=0.7 iload=0.1,bus_end,5.0875
+15_power_down_reverse,J3 empty,,out_minus_in_max,0.485
+15_power_down_reverse,J3 empty,,i_reverse_u12,-0.0089139
+15_power_down_reverse,J3 empty,,j3_at_400ms,4.435
+15_power_down_reverse,J3 0.7 A,rload=7,out_minus_in_max,0.46827
+15_power_down_reverse,J3 0.7 A,rload=7,i_reverse_u12,-0.0064482
+15_power_down_reverse,J3 0.7 A,rload=7,j3_at_400ms,9.8234e-08
+15_power_down_reverse,"J3 empty, Schottky added",ds=1,out_minus_in_max,0.20669
+15_power_down_reverse,"J3 empty, Schottky added",ds=1,i_reverse_u12,-0.0089144
+15_power_down_reverse,"J3 empty, Schottky added",ds=1,j3_at_400ms,4.3967
+16_inductive_and_backdrive,"1 mH 5 A, fans 0.5 A at 14 V",,o3_min,-0.010904
+16_inductive_and_backdrive,"1 mH 5 A, fans 0.5 A at 14 V",,o2_max,13.974
+16_inductive_and_backdrive,"1 mH 5 A, fans 0.5 A at 14 V",,p12_max,13.017
+16_inductive_and_backdrive,"5 mH 5 A, fans 1 A at 18 V",lload=5m ibd=1 vbd=18,o3_min,-0.59176
+16_inductive_and_backdrive,"5 mH 5 A, fans 1 A at 18 V",lload=5m ibd=1 vbd=18,o2_max,14.697
+16_inductive_and_backdrive,"5 mH 5 A, fans 1 A at 18 V",lload=5m ibd=1 vbd=18,p12_max,13.736
+17_short_then_overshoot,"J8 short, 3 A load, typical",,rail_before,3.4022
+17_short_then_overshoot,"J8 short, 3 A load, typical",,il_max,10.161
+17_short_then_overshoot,"J8 short, 3 A load, typical",,i_limiter_peak,21.023
+17_short_then_overshoot,"J8 short, 3 A load, typical",,rail_peak,3.7156
+17_short_then_overshoot,"J8 short, 3 A load, typical",,s_peak,2.475
+17_short_then_overshoot,"J8 short, 3 A load, typical",,breaker_latched,1
+17_short_then_overshoot,"J8 short, 3 A load, typical",,board_off,0
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,rail_before,3.4018
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,il_max,8.7071
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,i_limiter_peak,20.913
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,rail_peak,3.5681
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,s_peak,2.3847
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,breaker_latched,1
+17_short_then_overshoot,"J8 short, 0.5 A load",iload=0.5,board_off,0
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,rail_before,3.4029
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,il_max,10.522
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,i_limiter_peak,20.756
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,rail_peak,3.7802
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,s_peak,2.5098
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,breaker_latched,1
+17_short_then_overshoot,"J8 short, 3 A, high valley limit, 80 % C",ival=8.6 kv=0.8,board_off,1
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,rail_before,3.4029
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,il_max,10.522
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,i_limiter_peak,20.756
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,rail_peak,3.7802
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,s_peak,2.3957
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,breaker_latched,1
+17_short_then_overshoot,"same, C58 = 4.7 nF",ival=8.6 kv=0.8 cflt=4.7n,board_off,0
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,rail_before,5.1159
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,il_max,9.4072
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,i_limiter_peak,26.338
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,rail_peak,5.4077
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,s_peak,2.3656
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,breaker_latched,1
+17_short_then_overshoot,"J3 short, 5 A load, typical",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 kv=0.9,board_off,0
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,rail_before,5.1165
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,il_max,9.3558
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,i_limiter_peak,25.682
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,rail_peak,5.4641
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,s_peak,2.3812
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,breaker_latched,1
+17_short_then_overshoot,"J3 short, 5 A, high valley limit, 75 % C",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75,board_off,0
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,rail_before,5.1165
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,il_max,9.3558
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,i_limiter_peak,25.682
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,rail_peak,5.4641
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,s_peak,2.318
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,breaker_latched,1
+17_short_then_overshoot,"same, C57 = 4.7 nF",vset=5.1 lx=3.3u rtop=12400 cbk=3.2m cbc=200u ilm=5.97 iload=5 ival=8.6 kv=0.75 cflt=4.7n,board_off,0

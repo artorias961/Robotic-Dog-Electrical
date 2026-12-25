@@ -1,0 +1,8 @@
+#VRML V2.0 utf8
+# Simplified Bourns 3362P fit reference: 6.60 x 6.99 x 4.88 mm
+Transform { translation 1.0000 -0.0138 0.9606  children [ Shape { appearance Appearance { material Material { diffuseColor 0.10 0.30 0.70 } } geometry Box { size 2.5984 2.7520 1.9213 } } ] }
+Transform { translation 1.0000 0.0394 1.9291 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.92 0.92 0.88 } } geometry Cylinder { radius 0.6890 height 0.0394 } } ] }
+Transform { translation 1.0000 0.0394 1.9606  children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.12 0.12 } } geometry Box { size 1.0236 0.1969 0.0394 } } ] }
+Transform { translation 0.0000 0.0000 -0.6299 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.8 0.8 } } geometry Cylinder { radius 0.1024 height 1.2598 } } ] }
+Transform { translation 2.0000 0.0000 -0.6299 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.8 0.8 } } geometry Cylinder { radius 0.1024 height 1.2598 } } ] }
+Transform { translation 1.0000 1.0000 -0.6299 rotation 1 0 0 1.5708 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.8 0.8 } } geometry Cylinder { radius 0.1024 height 1.2598 } } ] }

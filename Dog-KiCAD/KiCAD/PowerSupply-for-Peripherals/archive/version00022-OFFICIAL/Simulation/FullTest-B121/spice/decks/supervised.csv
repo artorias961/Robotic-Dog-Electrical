@@ -1,0 +1,197 @@
+case,parameters,result,J8_V,OUT2_V,DELAY_V
+ramp 0 to 24 V in 1m,tr=1m pgfv=4.2 tdip=2.001 tend=3.001,OK,3.37374,12.0397,1.71741
+ramp 0 to 24 V in 30m,tr=30m pgfv=4.2 tdip=2.03 tend=3.03,OK,3.37374,12.0397,1.71744
+ramp 0 to 24 V in 0.3,tr=0.3 pgfv=4.2 tdip=2.3 tend=3.3,OK,3.37374,12.0397,1.71769
+ramp 0 to 24 V in 1,tr=1 pgfv=4.2 tdip=3 tend=4,OK,3.37374,12.0397,1.71825
+ramp 0 to 24 V in 3,tr=3 pgfv=4.2 tdip=5 tend=6,OK,3.37374,12.0397,1.71932
+ramp 0 to 24 V in 10,tr=10 pgfv=4.2 tdip=12 tend=13,OK,3.37374,12.0397,1.72037
+"held at 5 V for 0.1 s, then 24 V in 1m",vh=5 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 5 V for 0.1 s, then 24 V in 0.3",vh=5 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71776
+"held at 5 V for 1 s, then 24 V in 1m",vh=5 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 5 V for 1 s, then 24 V in 0.3",vh=5 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71776
+"held at 8 V for 0.1 s, then 24 V in 1m",vh=8 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 8 V for 0.1 s, then 24 V in 0.3",vh=8 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71782
+"held at 8 V for 1 s, then 24 V in 1m",vh=8 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 8 V for 1 s, then 24 V in 0.3",vh=8 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71782
+"held at 10 V for 0.1 s, then 24 V in 1m",vh=10 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 10 V for 0.1 s, then 24 V in 0.3",vh=10 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71788
+"held at 10 V for 1 s, then 24 V in 1m",vh=10 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 10 V for 1 s, then 24 V in 0.3",vh=10 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71788
+"held at 12 V for 0.1 s, then 24 V in 1m",vh=12 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 12 V for 0.1 s, then 24 V in 0.3",vh=12 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71795
+"held at 12 V for 1 s, then 24 V in 1m",vh=12 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 12 V for 1 s, then 24 V in 0.3",vh=12 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71795
+"held at 15 V for 0.1 s, then 24 V in 1m",vh=15 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 15 V for 0.1 s, then 24 V in 0.3",vh=15 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71811
+"held at 15 V for 1 s, then 24 V in 1m",vh=15 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 15 V for 1 s, then 24 V in 0.3",vh=15 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71811
+"held at 18 V for 0.1 s, then 24 V in 1m",vh=18 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 18 V for 0.1 s, then 24 V in 0.3",vh=18 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71839
+"held at 18 V for 1 s, then 24 V in 1m",vh=18 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 18 V for 1 s, then 24 V in 0.3",vh=18 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71839
+"held at 19.5 V for 0.1 s, then 24 V in 1m",vh=19.5 thold=0.1 tr2=1m pgfv=4.2 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 19.5 V for 0.1 s, then 24 V in 0.3",vh=19.5 thold=0.1 tr2=0.3 pgfv=4.2 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71865
+"held at 19.5 V for 1 s, then 24 V in 1m",vh=19.5 thold=1 tr2=1m pgfv=4.2 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 19.5 V for 1 s, then 24 V in 0.3",vh=19.5 thold=1 tr2=0.3 pgfv=4.2 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71865
+"dip to 0 V for 0.3m, 10 W",vd=0 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64414
+"dip to 0 V for 0.3m, 40 W",vd=0 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64412
+"dip to 0 V for 1m, 10 W",vd=0 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64401
+"dip to 0 V for 1m, 40 W",vd=0 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64399
+"dip to 0 V for 3m, 10 W",vd=0 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64367
+"dip to 0 V for 3m, 40 W",vd=0 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64367
+"dip to 0 V for 10m, 10 W",vd=0 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64252
+"dip to 0 V for 10m, 40 W",vd=0 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.6425
+"dip to 0 V for 30m, 10 W",vd=0 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.63911
+"dip to 0 V for 30m, 40 W",vd=0 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.6391
+"dip to 0 V for 100m, 10 W",vd=0 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.62599
+"dip to 0 V for 100m, 40 W",vd=0 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.62596
+"dip to 0 V for 300m, 10 W",vd=0 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.57559
+"dip to 0 V for 300m, 40 W",vd=0 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.57553
+"dip to 5 V for 0.3m, 10 W",vd=5 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64411
+"dip to 5 V for 0.3m, 40 W",vd=5 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.6441
+"dip to 5 V for 1m, 10 W",vd=5 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64401
+"dip to 5 V for 1m, 40 W",vd=5 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64399
+"dip to 5 V for 3m, 10 W",vd=5 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64368
+"dip to 5 V for 3m, 40 W",vd=5 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64367
+"dip to 5 V for 10m, 10 W",vd=5 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64253
+"dip to 5 V for 10m, 40 W",vd=5 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64251
+"dip to 5 V for 30m, 10 W",vd=5 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.63912
+"dip to 5 V for 30m, 40 W",vd=5 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.6391
+"dip to 5 V for 100m, 10 W",vd=5 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.62598
+"dip to 5 V for 100m, 40 W",vd=5 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.62595
+"dip to 5 V for 300m, 10 W",vd=5 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.57556
+"dip to 5 V for 300m, 40 W",vd=5 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.57554
+"dip to 10 V for 0.3m, 10 W",vd=10 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6441
+"dip to 10 V for 0.3m, 40 W",vd=10 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64409
+"dip to 10 V for 1m, 10 W",vd=10 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64399
+"dip to 10 V for 1m, 40 W",vd=10 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64398
+"dip to 10 V for 3m, 10 W",vd=10 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64366
+"dip to 10 V for 3m, 40 W",vd=10 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64365
+"dip to 10 V for 10m, 10 W",vd=10 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6425
+"dip to 10 V for 10m, 40 W",vd=10 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64249
+"dip to 10 V for 30m, 10 W",vd=10 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6391
+"dip to 10 V for 30m, 40 W",vd=10 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.63908
+"dip to 10 V for 100m, 10 W",vd=10 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.62598
+"dip to 10 V for 100m, 40 W",vd=10 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.62596
+"dip to 10 V for 300m, 10 W",vd=10 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.57556
+"dip to 10 V for 300m, 40 W",vd=10 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.57554
+"dip to 15 V for 0.3m, 10 W",vd=15 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64412
+"dip to 15 V for 0.3m, 40 W",vd=15 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64411
+"dip to 15 V for 1m, 10 W",vd=15 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.644
+"dip to 15 V for 1m, 40 W",vd=15 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64398
+"dip to 15 V for 3m, 10 W",vd=15 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64366
+"dip to 15 V for 3m, 40 W",vd=15 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64365
+"dip to 15 V for 10m, 10 W",vd=15 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6425
+"dip to 15 V for 10m, 40 W",vd=15 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64249
+"dip to 15 V for 30m, 10 W",vd=15 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6391
+"dip to 15 V for 30m, 40 W",vd=15 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.63908
+"dip to 15 V for 100m, 10 W",vd=15 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.62598
+"dip to 15 V for 100m, 40 W",vd=15 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.62598
+"dip to 15 V for 300m, 10 W",vd=15 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.57556
+"dip to 15 V for 300m, 40 W",vd=15 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.57554
+"dip to 18 V for 0.3m, 10 W",vd=18 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64412
+"dip to 18 V for 0.3m, 40 W",vd=18 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.6441
+"dip to 18 V for 1m, 10 W",vd=18 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.644
+"dip to 18 V for 1m, 40 W",vd=18 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64398
+"dip to 18 V for 3m, 10 W",vd=18 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.64366
+"dip to 18 V for 3m, 40 W",vd=18 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64365
+"dip to 18 V for 10m, 10 W",vd=18 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6425
+"dip to 18 V for 10m, 40 W",vd=18 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.64249
+"dip to 18 V for 30m, 10 W",vd=18 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.6391
+"dip to 18 V for 30m, 40 W",vd=18 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.63909
+"dip to 18 V for 100m, 10 W",vd=18 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.62598
+"dip to 18 V for 100m, 40 W",vd=18 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.62597
+"dip to 18 V for 300m, 10 W",vd=18 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.57557
+"dip to 18 V for 300m, 40 W",vd=18 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.57554
+"dip to 20 V for 0.3m, 10 W",vd=20 td=0.3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.70094
+"dip to 20 V for 0.3m, 40 W",vd=20 td=0.3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.70092
+"dip to 20 V for 1m, 10 W",vd=20 td=1m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.70091
+"dip to 20 V for 1m, 40 W",vd=20 td=1m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.7009
+"dip to 20 V for 3m, 10 W",vd=20 td=3m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.70083
+"dip to 20 V for 3m, 40 W",vd=20 td=3m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.70082
+"dip to 20 V for 10m, 10 W",vd=20 td=10m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.70054
+"dip to 20 V for 10m, 40 W",vd=20 td=10m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.70053
+"dip to 20 V for 30m, 10 W",vd=20 td=30m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.69971
+"dip to 20 V for 30m, 40 W",vd=20 td=30m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.69969
+"dip to 20 V for 100m, 10 W",vd=20 td=100m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.69648
+"dip to 20 V for 100m, 40 W",vd=20 td=100m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.69646
+"dip to 20 V for 300m, 10 W",vd=20 td=300m pw=10 pgfv=4.2,OK,3.37374,12.0397,1.68409
+"dip to 20 V for 300m, 40 W",vd=20 td=300m pw=40 pgfv=4.2,OK,3.37374,12.0397,1.68406
+ramp 0 to 24 V in 1m,tr=1m pgfv=19 tdip=2.001 tend=3.001,OK,3.37374,12.0397,1.71741
+ramp 0 to 24 V in 30m,tr=30m pgfv=19 tdip=2.03 tend=3.03,OK,3.37374,12.0397,1.71744
+ramp 0 to 24 V in 0.3,tr=0.3 pgfv=19 tdip=2.3 tend=3.3,OK,3.37374,12.0397,1.71769
+ramp 0 to 24 V in 1,tr=1 pgfv=19 tdip=3 tend=4,OK,3.37374,12.0397,1.71825
+ramp 0 to 24 V in 3,tr=3 pgfv=19 tdip=5 tend=6,OK,3.37374,12.0397,1.71932
+ramp 0 to 24 V in 10,tr=10 pgfv=19 tdip=12 tend=13,OK,3.37374,12.0397,1.72037
+"held at 5 V for 0.1 s, then 24 V in 1m",vh=5 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 5 V for 0.1 s, then 24 V in 0.3",vh=5 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71776
+"held at 5 V for 1 s, then 24 V in 1m",vh=5 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 5 V for 1 s, then 24 V in 0.3",vh=5 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71776
+"held at 8 V for 0.1 s, then 24 V in 1m",vh=8 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 8 V for 0.1 s, then 24 V in 0.3",vh=8 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71782
+"held at 8 V for 1 s, then 24 V in 1m",vh=8 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 8 V for 1 s, then 24 V in 0.3",vh=8 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71782
+"held at 10 V for 0.1 s, then 24 V in 1m",vh=10 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 10 V for 0.1 s, then 24 V in 0.3",vh=10 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71788
+"held at 10 V for 1 s, then 24 V in 1m",vh=10 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 10 V for 1 s, then 24 V in 0.3",vh=10 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71788
+"held at 12 V for 0.1 s, then 24 V in 1m",vh=12 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 12 V for 0.1 s, then 24 V in 0.3",vh=12 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71795
+"held at 12 V for 1 s, then 24 V in 1m",vh=12 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 12 V for 1 s, then 24 V in 0.3",vh=12 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71795
+"held at 15 V for 0.1 s, then 24 V in 1m",vh=15 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 15 V for 0.1 s, then 24 V in 0.3",vh=15 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71811
+"held at 15 V for 1 s, then 24 V in 1m",vh=15 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 15 V for 1 s, then 24 V in 0.3",vh=15 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71811
+"held at 18 V for 0.1 s, then 24 V in 1m",vh=18 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 18 V for 0.1 s, then 24 V in 0.3",vh=18 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71839
+"held at 18 V for 1 s, then 24 V in 1m",vh=18 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 18 V for 1 s, then 24 V in 0.3",vh=18 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71839
+"held at 19.5 V for 0.1 s, then 24 V in 1m",vh=19.5 thold=0.1 tr2=1m pgfv=19 tdip=2.111 tend=3.111,OK,3.37374,12.0397,1.71741
+"held at 19.5 V for 0.1 s, then 24 V in 0.3",vh=19.5 thold=0.1 tr2=0.3 pgfv=19 tdip=2.41 tend=3.41,OK,3.37374,12.0397,1.71865
+"held at 19.5 V for 1 s, then 24 V in 1m",vh=19.5 thold=1 tr2=1m pgfv=19 tdip=3.011 tend=4.011,OK,3.37374,12.0397,1.71741
+"held at 19.5 V for 1 s, then 24 V in 0.3",vh=19.5 thold=1 tr2=0.3 pgfv=19 tdip=3.31 tend=4.31,OK,3.37374,12.0397,1.71865
+"dip to 0 V for 0.3m, 10 W",vd=0 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64414
+"dip to 0 V for 1m, 10 W",vd=0 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.64401
+"dip to 0 V for 3m, 10 W",vd=0 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64366
+"dip to 0 V for 10m, 10 W",vd=0 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.64252
+"dip to 0 V for 30m, 10 W",vd=0 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.63911
+"dip to 0 V for 100m, 10 W",vd=0 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.62599
+"dip to 0 V for 300m, 10 W",vd=0 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.57559
+"dip to 5 V for 0.3m, 10 W",vd=5 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64411
+"dip to 5 V for 1m, 10 W",vd=5 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.64401
+"dip to 5 V for 3m, 10 W",vd=5 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64369
+"dip to 5 V for 10m, 10 W",vd=5 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.64253
+"dip to 5 V for 30m, 10 W",vd=5 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.63913
+"dip to 5 V for 100m, 10 W",vd=5 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.62598
+"dip to 5 V for 300m, 10 W",vd=5 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.57556
+"dip to 10 V for 0.3m, 10 W",vd=10 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.6441
+"dip to 10 V for 1m, 10 W",vd=10 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.64399
+"dip to 10 V for 3m, 10 W",vd=10 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64366
+"dip to 10 V for 10m, 10 W",vd=10 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.6425
+"dip to 10 V for 30m, 10 W",vd=10 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.6391
+"dip to 10 V for 100m, 10 W",vd=10 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.62599
+"dip to 10 V for 300m, 10 W",vd=10 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.57557
+"dip to 15 V for 0.3m, 10 W",vd=15 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64412
+"dip to 15 V for 1m, 10 W",vd=15 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.644
+"dip to 15 V for 3m, 10 W",vd=15 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64366
+"dip to 15 V for 10m, 10 W",vd=15 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.6425
+"dip to 15 V for 30m, 10 W",vd=15 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.6391
+"dip to 15 V for 100m, 10 W",vd=15 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.62597
+"dip to 15 V for 300m, 10 W",vd=15 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.57557
+"dip to 18 V for 0.3m, 10 W",vd=18 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64412
+"dip to 18 V for 1m, 10 W",vd=18 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.644
+"dip to 18 V for 3m, 10 W",vd=18 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.64366
+"dip to 18 V for 10m, 10 W",vd=18 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.6425
+"dip to 18 V for 30m, 10 W",vd=18 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.6391
+"dip to 18 V for 100m, 10 W",vd=18 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.62598
+"dip to 18 V for 300m, 10 W",vd=18 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.57557
+"dip to 20 V for 0.3m, 10 W",vd=20 td=0.3m pw=10 pgfv=19,OK,3.37374,12.0397,1.70094
+"dip to 20 V for 1m, 10 W",vd=20 td=1m pw=10 pgfv=19,OK,3.37374,12.0397,1.70091
+"dip to 20 V for 3m, 10 W",vd=20 td=3m pw=10 pgfv=19,OK,3.37374,12.0397,1.70083
+"dip to 20 V for 10m, 10 W",vd=20 td=10m pw=10 pgfv=19,OK,3.37374,12.0397,1.70054
+"dip to 20 V for 30m, 10 W",vd=20 td=30m pw=10 pgfv=19,OK,3.37374,12.0397,1.69971
+"dip to 20 V for 100m, 10 W",vd=20 td=100m pw=10 pgfv=19,OK,3.37374,12.0397,1.69648
+"dip to 20 V for 300m, 10 W",vd=20 td=300m pw=10 pgfv=19,OK,3.37374,12.0397,1.68409
+"CONTROL: fan rail overloaded, must latch 12V only",rl2=1.5,LATCHED 12V,3.37374,8.6624e-06,1.71941
+"CONTROL: J8 overloaded, must latch J8 only",rl8=0.08,LATCHED J8,2.17204e-06,12.0397,1.71941

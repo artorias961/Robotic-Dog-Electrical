@@ -1,0 +1,4 @@
+(footprint "MWSA0503"(version 20260206)(generator "pcbnew")(layer "F.Cu")(attr smd)(fp_rect(start -2.85 -3.1)(end 2.85 3.1)(stroke(width .05)(type default))(fill no)(layer "F.CrtYd")(uuid "6f3e208b-c5b4-4dca-b304-0bbea5bb81e9"))
+(pad "1" smd rect(at 0 2.05)(size 2.5 1.9)(layers "F.Cu" "F.Paste" "F.Mask"))
+(pad "2" smd rect(at 0 -2.05)(size 2.5 1.9)(layers "F.Cu" "F.Paste" "F.Mask"))
+(model "${KIPRJMOD}/3D/MWSA0503.step"(offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0))))

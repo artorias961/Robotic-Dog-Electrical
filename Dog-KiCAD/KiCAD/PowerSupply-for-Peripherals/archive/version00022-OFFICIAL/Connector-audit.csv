@@ -1,0 +1,9 @@
+Connector,Use,Hardware,Pin 1,Pin 2,Assembly
+J1,24 V IN,AMASS XT60-M,/GND,/RAW,THT / secondary
+J3,5V OUT,AMASS XT60-F,/GND,/OUT3,THT / secondary
+J8,3V3 OUT,AMASS XT60-F,/GND,/OUT8,THT / secondary
+J21,Fan 1,Molex 47053-1000,/GND,"/FAN1. Pin 3 tachometer not connected, pin 4 /PWM1",THT / secondary
+J22,Fan 2,Molex 47053-1000,/GND,"/FAN2. Pin 3 tachometer not connected, pin 4 /PWM2",THT / secondary
+J23,Fan 3,Molex 47053-1000,/GND,"/FAN3. Pin 3 tachometer not connected, pin 4 /PWM3",THT / secondary
+J24,Fan 4,Molex 47053-1000,/GND,"/FAN4. Pin 3 tachometer not connected, pin 4 /PWM4",THT / secondary
+J25,Fan 5,Molex 47053-1000,/GND,"/FAN5. Pin 3 tachometer not connected, pin 4 /PWM5",THT / secondary

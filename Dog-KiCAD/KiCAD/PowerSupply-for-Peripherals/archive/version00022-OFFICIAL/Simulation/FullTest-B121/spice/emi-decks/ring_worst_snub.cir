@@ -1,0 +1,29 @@
+* buck edge
+Icharge 0 vinc DC 0
+L1 vd n1 0.682n
+L2 vd n2 1.614n
+L3 vd n3 2.412n
+K12 L1 L2 0.5204136631523085
+K13 L1 L3 0.4140127176764792
+K23 L2 L3 0.7708835834258454
+R1 n1 m1 0.015
+C1 m1 0 80n IC=25.2
+R2 n2 m2 4m
+C2 m2 0 5.5u IC=25.2
+R3 n3 m3 4m
+C3 m3 0 5.5u IC=25.2
+Lp vd vhs 0.3n
+Rp vd vhs 100
+Vg gg 0 PULSE(0 1 20n 1n 1n 300n 2u)
+BHS vhs sw I=(v(vhs)-v(sw))*(1e-6+v(gg)*v(gg)*v(gg)/26m)
+CHS vhs sw 450p
+D1 0 sw DB
+.model DB D(IS=1e-12 N=1 RS=8m TT=0n CJO=2200p VJ=0.6 M=0.4)
+IL sw 0 5
+Rs sw s1 2.2
+Ls s1 s2 .6n
+Cs s2 0 1n
+.ic v(vd)=25.2 v(vhs)=25.2 v(sw)=-0.8
+.options method=gear reltol=1e-4
+.tran 0.02n 120n 0 0.02n uic
+.end
