@@ -1,4 +1,6 @@
-# B1.22 bench bring-up
+# B1.23 bench bring-up
+
+B1.23 is B1.22 with 28 more test pads (TP30 to TP57). The steps and limits are the same.
 
 Work in order. Stop at the first failed step. No Teensy, sensor, PC or USB cable is connected until step 12.
 
@@ -45,29 +47,65 @@ Distances are in mm from the left and top edges, looking at the **front**. For b
 
 | Pad | Label | Side | From left, top | Expected when running, no load | Pass |
 |---|---|---|---|---|---|
-| TP1 | OFF | front | 39, 15 | 2.5 V | 2.3 to 2.8 V |
+| TP1 | OFF +2.5V | front | 39, 15 | 2.5 V | 2.3 to 2.8 V |
 | TP2 | GND | front | 43, 15 | reference | |
-| TP3 | PG24 | front | 47, 15 | 1.72 V after 3 s | 1.6 to 1.85 V |
-| TP4 | 24V | front | 51, 15 | input less about 10 mV | within 0.2 V of input |
-| TP5 | FLT_N | front | 25, 17 | floating, do not use | |
-| TP6 | PG1 | front | 5, 78 | 2.80 V | 2.65 to 2.95 V |
-| TP7 | 12V | front | 27, 78 | 12.06 V | 11.8 to 12.3 V |
+| TP3 | PG24 +1.7V | front | 47, 15 | 1.72 V after 3 s | 1.6 to 1.85 V |
+| TP4 | +24V | front | 51, 15 | input less about 10 mV | within 0.2 V of input |
+| TP5 | FLT_N +3.3V PULL-UP | front | 25, 17 | floating, do not use | |
+| TP6 | PG1 +2.8V | front | 5, 78 | 2.80 V | 2.65 to 2.95 V |
+| TP7 | +12V | front | 27, 78 | 12.06 V | 11.8 to 12.3 V |
 | TP8 | GND | front | 31, 69 | reference | |
-| TP9 | PG2 | front | 56, 78 | 3.04 V | 2.85 to 3.2 V |
-| TP10 | 5V | front | 78, 78 | 5.10 V | 5.00 to 5.20 V |
+| TP9 | PG2 +3.0V | front | 56, 78 | 3.04 V | 2.85 to 3.2 V |
+| TP10 | +5V | front | 78, 78 | 5.10 V | 5.00 to 5.20 V |
 | TP11 | GND | front | 82, 69 | reference | |
-| TP12 | PG3 | front | 119, 78 | 3.08 V | 2.9 to 3.2 V |
-| TP13 | 3V3 | front | 141, 78 | 3.38 V | 3.32 to 3.45 V |
+| TP12 | PG3 +3.1V | front | 119, 78 | 3.08 V | 2.9 to 3.2 V |
+| TP13 | +3V3 | front | 141, 78 | 3.38 V | 3.32 to 3.45 V |
 | TP14 | GND | front | 145, 69 | reference | |
-| TP15 | none (READY1) | back | 5, 71 | 2.8 V | 2.6 to 2.95 V |
-| TP16 | none (READY2) | back | 56, 71 | 3.0 V | 2.8 to 3.2 V |
-| TP17 | J2PG | back | 24, 80 | 2.80 V | 2.65 to 2.95 V |
+| TP15 | RDY1 +2.8V | back | 5, 71 | 2.8 V | 2.6 to 2.95 V |
+| TP16 | RDY2 +3.0V | back | 56, 71 | 3.0 V | 2.8 to 3.2 V |
+| TP17 | J2PG +2.8V | back | 24, 80 | 2.80 V | 2.65 to 2.95 V |
 | TP18 | J3PG | back | 80, 78 | needs 10 kohm to TP13 | above 3 V |
 | TP20 | J8PG | back | 139, 78 | needs 10 kohm to TP13 | above 3 V |
-| TP21 | TP21 12V / 4.57 | back | 33, 102 | 2.64 V | 2.55 to 2.70 V |
-| TP26 | CHECK | back | 73, 18 | 2.5 V | 2.4 to 2.6 V |
-| TP27 | J2UV | back | 18, 21 | 1.84 V | 1.78 to 1.92 V |
-| TP28 | J8UV | back | 137, 15 | 1.85 V | 1.78 to 1.92 V |
+| TP21 | TP21 +2.6V = 12V / 4.57 | back | 33, 102 | 2.64 V | 2.55 to 2.70 V |
+| TP26 | CHECK +2.5V | back | 73, 18 | 2.5 V | 2.4 to 2.6 V |
+| TP27 | J2UV +1.8V | back | 18, 21 | 1.84 V | 1.78 to 1.92 V |
+| TP28 | J8UV +1.8V | back | 137, 15 | 1.85 V | 1.78 to 1.92 V |
+| TP30 | +24V IN | front | 9, 30 | supply voltage | same as the supply |
+| TP31 | - GND | front | 6, 25 | reference |  |
+| TP32 | +24V FUSED | front | 30, 9 | TP30 less a few mV | within 0.2 V of TP30 |
+| TP33 | +24V U1 IN | front | 40, 26 | same as TP4 | within 0.1 V of TP4 |
+| TP34 | +24V U2 IN | front | 85, 26 | same as TP4 | within 0.1 V of TP4 |
+| TP35 | +24V U3 IN | front | 131, 26 | same as TP4 | within 0.1 V of TP4 |
+| TP36 | +12V U1 OUT | front | 19, 64 | 12.06 V | 11.8 to 12.3 V |
+| TP37 | +5V U2 OUT | front | 69, 64 | 5.10 V | 5.00 to 5.20 V |
+| TP38 | +3V3 U3 OUT | front | 133, 64 | 3.38 V | 3.32 to 3.45 V |
+| TP39 | +12V FANS | front | 21, 93 | 12.06 V | 11.8 to 12.3 V |
+| TP40 | - GND | front | 17, 96 | reference |  |
+| TP41 | +5V OUT | front | 81, 101 | 5.10 V | 5.00 to 5.20 V |
+| TP42 | - GND | front | 90, 101 | reference |  |
+| TP43 | +3V3 OUT | front | 105, 101 | 3.38 V | 3.32 to 3.45 V |
+| TP44 | +12V AUX | front | 79, 6 | about 12 V | 11.0 to 12.8 V |
+| TP45 | +2.5V REF | front | 78, 10 | 2.50 V | 2.45 to 2.55 V |
+| TP46 | TEMP1 +1.4V | front | 8, 62 | 1.38 V at 25 C | 1.24 to 1.53 V at 30 to 20 C |
+| TP47 | TEMP2 +1.5V | front | 53, 61 | 1.49 V at 25 C | 1.34 to 1.63 V at 30 to 20 C |
+| TP48 | TEMP3 +1.5V | front | 121, 63 | 1.49 V at 25 C | 1.34 to 1.63 V at 30 to 20 C |
+| TP49 | TEMP4 +1.6V | front | 94, 52 | 1.57 V at 25 C | 1.43 to 1.71 V at 30 to 20 C |
+| TP50 | RDY3 +3.0V | back | 119, 71 | 3.0 V | 2.8 to 3.2 V |
+| TP51 | +12V U15 | back | 21, 87 | 12.06 V | 11.8 to 12.3 V |
+| TP52 | J3 AMPS +0.12V/A | back | 76, 75 | near 0 V, about 0.62 V at 5 A | rises about 0.124 V per amp |
+| TP53 | - GND | back | 34, 78 | reference |  |
+| TP54 | - GND | back | 82, 73 | reference |  |
+| TP55 | - GND | back | 140, 82 | reference |  |
+| TP56 | - GND | back | 133, 15 | reference |  |
+| TP57 | - GND | back | 24, 25 | reference |  |
+
+**Using the new pads**
+
+- Black probe on a pad marked `-`, red probe on a pad marked `+`. The printed voltage is the normal reading with no fault. Measure only. Never add a pull-up, a load or a jumper to TP30 to TP57.
+- **Follow the power.** 24 V: TP30, TP32, TP4, then TP33 to TP35. 12 V: TP36, TP7, TP51, TP39. 5 V: TP37, TP10, TP41. 3.3 V: TP38, TP13, TP43. The first pad with no voltage is just after the part that is off or open.
+- **TP30, TP32 and TP33 to TP35 carry live 24 V.** Do not let the probe slip onto a neighbouring part.
+- **TP52 shows the J3 current:** amps = volts / 0.124. Use it as a check, not as a calibrated meter.
+- **TP46 to TP49 fall as the board warms.** The board shuts off near 0.39 V. Use a meter with at least 10 Mohm input.
 
 Connector pins: on J1, J3 and J8 the chamfered side is minus. Fan headers J21 to J25: pin 1 GND, pin 2 +12 V, pin 3 tach (not connected), pin 4 PWM. The square pad on the back is pin 1.
 

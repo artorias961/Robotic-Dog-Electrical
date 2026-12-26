@@ -3,7 +3,8 @@ import csv,json,subprocess,sys,tempfile
 from pathlib import Path
 base=Path(__file__).resolve().parent;d=base.parent.parent;out=base/'Results';out.mkdir(exist_ok=True)
 k='C:/Program Files/KiCad/10.0/bin/kicad-cli.exe';pcb=str(d/'PowerSupply.kicad_pcb');tmp=Path(tempfile.mkdtemp())
-if '(rev "B1.22")' not in Path(pcb).read_text(encoding='utf8'):raise SystemExit('Board is not B1.22. Review the models first.')
+# B1.23 only adds bare test pads, so the B1.22 models still apply
+if not any('(rev "%s")'%v in Path(pcb).read_text(encoding='utf8') for v in('B1.22','B1.23')):raise SystemExit('Board is not B1.22 or B1.23. Review the models first.')
 jobs={'erc':[k,'sch','erc','--severity-all','--format','json','-o',str(tmp/'erc.json'),str(d/'PowerSupply.kicad_sch')],
 'drc':[k,'pcb','drc','--refill-zones','--schematic-parity','--severity-all','--format','json','-o',str(tmp/'drc.json'),pcb]}
 jobs|={n:[sys.executable,str(base/(n+'.py'))]+a for n,a in [('Supervisor',[]),('Step',[]),('Limits',[]),('PortTI',[]),('Fan',[]),('FanSpice',[]),('Heat',[pcb]),('Copper',[pcb])]}

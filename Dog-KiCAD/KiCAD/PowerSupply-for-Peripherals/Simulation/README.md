@@ -1,5 +1,7 @@
 # B1.22 targeted checks
 
+B1.23 only adds bare test pads, so these results also apply to it. The full set was rerun on the B1.23 board: temperatures changed by 0.02 °C or less and copper losses by 0.05 mV or less.
+
 1. Open [Review.txt](B122/Results/Review.txt) and [the order hold](../Pre-order-review.md).
 2. Run Run.cmd on this PC with KiCad 10 and the existing KiPI Python environment. The script checks the board revision, runs ERC and DRC, then runs the supervisor, J3 current limit, load step, fan, thermal and copper screens in parallel. It takes one to two minutes.
 

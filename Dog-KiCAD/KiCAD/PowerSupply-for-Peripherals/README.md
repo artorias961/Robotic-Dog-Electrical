@@ -1,10 +1,29 @@
-# Robotic Dog B1.22 | Logic power supply
+# Robotic Dog B1.23 | Logic power supply
 
 **Engineering prototype. Hold the order.** See the [pre-order review](Pre-order-review.md) and [targeted checks](Simulation/B122/Results/Review.txt). Start with dummy loads and a regulated 24 V ±1% supply limited to 6 A. No servo power or battery operation. Disconnect all power and verify discharge before handling.
 
-[Open in KiCad](PowerSupply.kicad_pro) · [B1.21 archive](archive/version00021/) · [Bench plan](Simulation/B122/Bench-bring-up.md) · [History](#version-history) · [Top](Simulation/top.png) · [Bottom](Simulation/bottom.png)
+[Open in KiCad](PowerSupply.kicad_pro) · [B1.22 archive](archive/version00022-OFFICIAL/) · [Bench plan](Simulation/B122/Bench-bring-up.md) · [History](#version-history) · [Top](Simulation/top.png) · [Bottom](Simulation/bottom.png)
 
-## B1.22 changes
+## B1.23 changes
+
+**28 more test pads, and polarity and voltage printed beside every test pad.** No part, value or existing connection changed, so the B1.22 simulations still apply. Not measured.
+
+| Group | Pads | Printed |
+|---|---|---|
+| 24 V input | TP30 before the fuse, TP32 after F1 and Q1, TP33–TP35 at each converter input | +24V |
+| Converter outputs | TP36, TP37, TP38 before the breakers | +12V, +5V, +3V3 |
+| At the connectors | TP39 fans, TP41 J3, TP43 J8 | +12V, +5V, +3V3 |
+| Supervisor | TP44 supply, TP45 reference, TP50 READY3 | +12V, +2.5V, +3.0V |
+| Temperature | TP46–TP49 for RT1–RT4 | +1.4V to +1.6V at 25 °C, lower when hot |
+| 12 V switch | TP51 after U15, before Q5 | +12V |
+| J3 current | TP52 | +0.12V/A, about 0.62 V at 5 A |
+| Ground | TP31, TP40, TP42, TP53–TP57 | - GND |
+
+- Black probe on `-`, red on `+`. The voltage is the normal reading with no fault. The [bench plan](Simulation/B122/Bench-bring-up.md#test-points) lists every pad with its position and pass range.
+- The pads are bare copper. They add no parts and no assembly cost, and the BOM and placement files did not change. **B1-Gerbers.zip did change.**
+- Measure only. Do not add a pull-up or load to TP30–TP57. TP3 and TP17 must not have a pull-up either.
+
+## Retained from B1.22
 
 **Eight fixes from the [full test of B1.21](Simulation/FullTest-B121/Full-Report.md). No new circuit.** Simulation only, not measured.
 
@@ -197,7 +216,7 @@ Vout currently connects U1 pin 46 (3V3), R1–R3 and U2–U4 VIN. Leave this int
 |---|---|
 | [A1](archive/version00000/) | Original board with three Pololu converter modules. |
 | [B1.2](archive/version00001/) | Replaced the modules with three buck converters built directly on the PCB. |
-| [B1.3](archive/version00002/) | Reduced the board from 202 × 116 mm to 150 × 89 mm. |
+| [B1.3](archive/version00002-OFFICIAL/) | Reduced the board from 202 × 116 mm to 150 × 89 mm. |
 | [B1.4](archive/version00003/) | Tried a 32-layer layout with components on both sides. |
 | [B1.5](archive/version00004/) | Returned to two layers and kept double-sided assembly at 150 × 68 mm. |
 | [B1.6](archive/version00005/) | Added electronic switching at the input and on the three output rails. |
@@ -206,18 +225,19 @@ Vout currently connects U1 pin 46 (3V3), R1–R3 and U2–U4 VIN. Leave this int
 | [B1.9](archive/version00008/) | Revised the LattePanda supply to avoid manual voltage adjustment. |
 | [B1.10](archive/version00009/) | Reworked the LattePanda connection around a 20 mΩ branch resistance target. |
 | [B1.11](archive/version00010/) | Added a fourth converter so the legs and computer have separate 5 V supplies. |
-| [B1.12](archive/version00011/) | Revised cooling, startup and the 3.3 V path. This is the pre-validation copy. |
+| [B1.12](archive/version00011-OFFICIAL/) | Revised cooling, startup and the 3.3 V path. This is the pre-validation copy. |
 | [B1.12 validation](archive/version00012/) | Same revision with the simulation folder and validation results. |
 | [B1.13](archive/version00013/) | Changed J2 and J8 from XT60 sockets to fixed leads and revised the four leg branches. |
 | [B1.14](archive/version00014/) | Added a controlled 12 V startup ramp and corrected the inductor markings in the 3D view. |
 | [B1.15](archive/version00015/) | Added a 12 V short check before startup, revised the ramp and added L9 and D35. |
 | [B1.16](archive/version00016/) | Onboard capacitor banks, keyed output connectors, fourth overvoltage monitor and gate protection. |
-| [B1.17](archive/version00017/) | Added thermal and J8 shutdown, revised leg startup, cleared courtyard overlaps and supported the capacitor strip. |
+| [B1.17](archive/version00017-OFFICIAL/) | Added thermal and J8 shutdown, revised leg startup, cleared courtyard overlaps and supported the capacitor strip. |
 | [B1.18](archive/version00018/) | Fixed false shutdowns on slow starts and input dips, limited 12 V and 3.3 V faults to their own outputs and raised the thermal trips. |
 | [B1.19](archive/version00019/) | Replaced the five 5 V ports with one 5 A output and removed the leg converter. |
 | [B1.20](archive/version00020/) | Moved the 12 V and 3.3 V outputs beside the 5 V output and made all three XT60 sockets. |
 | [B1.21](archive/version00021/) | Replaced the 12 V XT60 with five 4-pin fan ports, each with its own speed dial. |
-| **B1.22** | Fixed eight faults found in the full test: overvoltage restart, reversed plug, 3.3 V short, U2 cooling, J8 spacing, soldering and labels. |
+| [B1.22](archive/version00022-OFFICIAL/) | Fixed eight faults found in the full test: overvoltage restart, reversed plug, 3.3 V short, U2 cooling, J8 spacing, soldering and labels. |
+| **B1.23** | Added 28 test pads and printed the polarity and voltage beside every test pad. |
 
 The archive goes from A1 to B1.2. There are no separate B1 or B1.1 snapshots.
 

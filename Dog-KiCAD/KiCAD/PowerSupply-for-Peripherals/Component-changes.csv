@@ -312,3 +312,31 @@ B1.22,C58,changed,1n 50V,CL10B102KB8NNNC,4n7 50V,CL10B472KB8NNNC
 B1.22,R116,changed,68k,0603WAF6802T5E,59k,0603WAF5902T5E
 B1.22,C159,added,,,47n 50V,CL10B473KB8NNNC
 B1.22,RT4,moved,NTC 100k,NCP18WF104J03RB,NTC 100k beside U2,NCP18WF104J03RB
+B1.23,TP30,added,,,24V IN,PCB test pad
+B1.23,TP31,added,,,GND,PCB test pad
+B1.23,TP32,added,,,24V FUSED,PCB test pad
+B1.23,TP33,added,,,U1 IN,PCB test pad
+B1.23,TP34,added,,,U2 IN,PCB test pad
+B1.23,TP35,added,,,U3 IN,PCB test pad
+B1.23,TP36,added,,,U1 OUT,PCB test pad
+B1.23,TP37,added,,,U2 OUT,PCB test pad
+B1.23,TP38,added,,,U3 OUT,PCB test pad
+B1.23,TP39,added,,,12V FANS,PCB test pad
+B1.23,TP40,added,,,GND,PCB test pad
+B1.23,TP41,added,,,5V OUT,PCB test pad
+B1.23,TP42,added,,,GND,PCB test pad
+B1.23,TP43,added,,,3V3 OUT,PCB test pad
+B1.23,TP44,added,,,12V AUX,PCB test pad
+B1.23,TP45,added,,,2V5 REF,PCB test pad
+B1.23,TP46,added,,,TEMP1,PCB test pad
+B1.23,TP47,added,,,TEMP2,PCB test pad
+B1.23,TP48,added,,,TEMP3,PCB test pad
+B1.23,TP49,added,,,TEMP4,PCB test pad
+B1.23,TP50,added,,,READY3,PCB test pad
+B1.23,TP51,added,,,U15 OUT,PCB test pad
+B1.23,TP52,added,,,J3 AMPS,PCB test pad
+B1.23,TP53,added,,,GND,PCB test pad
+B1.23,TP54,added,,,GND,PCB test pad
+B1.23,TP55,added,,,GND,PCB test pad
+B1.23,TP56,added,,,GND,PCB test pad
+B1.23,TP57,added,,,GND,PCB test pad

@@ -1,10 +1,10 @@
-# B1.22 | Hold production and assembly
+# B1.23 | Hold production and assembly
 
-[Targeted checks](Simulation/B122/Results/Review.txt) · [ERC](ERC.txt) · [DRC](DRC.txt) · [Bench plan](Simulation/B122/Bench-bring-up.md) · [Full test of B1.21](Simulation/FullTest-B121/Full-Report.md) · [B1.21 baseline](archive/version00021/Pre-order-review.md)
+[Targeted checks](Simulation/B122/Results/Review.txt) · [ERC](ERC.txt) · [DRC](DRC.txt) · [Bench plan](Simulation/B122/Bench-bring-up.md) · [Full test of B1.21](Simulation/FullTest-B121/Full-Report.md) · [B1.22 baseline](archive/version00022-OFFICIAL/Pre-order-review.md)
 
 ## Layout and assembly
 
-B1.22 changes four part values, adds C159, moves RT4 next to U2 and corrects copper and labels. The 150 × 115 mm outline and two copper layers remain. KiCad reports zero violations, unconnected pads or schematic differences. No existing pin changed net, and only RT4 moved. Confirm 70 µm copper and minimum features with the assembler. Review rotations, polarity and X-ray access. JLC-CPL.csv now has 25 rotations and two positions (Q1, Q5) corrected to JLCPCB's rules, so the rotation list in the full test is out of date. JLCPCB has changed its back-side rule before, so still compare pin 1 of every chip and diode in the preview. The archive contains the previous release files.
+B1.23 only adds 28 bare test pads and prints the polarity and voltage beside every test pad. Everything else is B1.22, so its checks still apply. B1.22 changes four part values, adds C159, moves RT4 next to U2 and corrects copper and labels. The 150 × 115 mm outline and two copper layers remain. KiCad reports zero violations, unconnected pads or schematic differences. No existing pin changed net, and only RT4 moved. Confirm 70 µm copper and minimum features with the assembler. Review rotations, polarity and X-ray access. JLC-CPL.csv now has 25 rotations and two positions (Q1, Q5) corrected to JLCPCB's rules, so the rotation list in the full test is out of date. JLCPCB has changed its back-side rule before, so still compare pin 1 of every chip and diode in the preview. The archive contains the previous release files.
 
 - **J3 (5 V) and J8 (3.3 V) accept the same plug.** The board now prints a warning between them. Decide on labels, colors or a different connector for one of them before release.
 - The fan ports sit side by side with 0.06 mm between courtyards. Check that five fan plugs fit together and that a screwdriver reaches every dial. Keep the screw head at (58.5, 119) to 6 mm or less.

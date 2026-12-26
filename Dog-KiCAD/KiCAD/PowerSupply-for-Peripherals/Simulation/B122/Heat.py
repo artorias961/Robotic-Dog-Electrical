@@ -3,7 +3,7 @@ import re,sys,uuid,csv,math
 # Run with Python, NumPy, SciPy, PyAMG, Pillow. Only for the B1.22 layout.
 b=Path(sys.argv[1]).read_text(encoding='utf8')
 import hashlib
-assert '(rev "B1.22")' in b
+assert '(rev "B1.22")' in b or '(rev "B1.23")' in b # B1.23 only adds bare test pads
 def blocks(s,t):return re.findall(r'(?ms)^\t\('+t+r'\s.*?^\t\)',s)
 def xy(t):return tuple(map(float,re.search(r'\(at ([-.0-9]+) ([-.0-9]+)',t).groups()))
 def ref(f):return re.search(r'property "Reference" "([^"]*)"',f)[1]
